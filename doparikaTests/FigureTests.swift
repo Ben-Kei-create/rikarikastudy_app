@@ -66,6 +66,18 @@ final class FigureTests: XCTestCase {
         XCTAssertEqual(names, Figure.diagramNames, "every built-in diagram is used by at least one question")
     }
 
+    func testLongTableHeadersAndCellsWrapInsteadOfUsingOneLineHeight() throws {
+        func height(_ figure: Figure) throws -> CGFloat {
+            let renderer = ImageRenderer(content: FigureView(figure: figure).frame(width: 295))
+            return try XCTUnwrap(renderer.uiImage).size.height
+        }
+        let short = table([["P", "40"]], headers: ["領域", "数"])
+        let longHeader = table([["P", "40"]], headers: ["領域", "同じ大きさ以上のクレーター数"])
+        let longCell = table([["P", "周囲の海水に近い温度の流体が湧き出す場所"]], headers: ["領域", "特徴"])
+        XCTAssertGreaterThan(try height(longHeader), try height(short) + 10)
+        XCTAssertGreaterThan(try height(longCell), try height(short) + 10)
+    }
+
     func testFigureQuestionsBelongToSeaOrSpaceAndIDsStayUnique() {
         let repo = QuestionRepository()
         XCTAssertEqual(Set(repo.questions.map(\.id)).count, repo.questions.count)

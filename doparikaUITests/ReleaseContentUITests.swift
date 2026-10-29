@@ -3,9 +3,11 @@ import XCTest
 final class ReleaseContentUITests: XCTestCase {
     override func setUp() { continueAfterFailure = false }
 
-    private func launch(ids: [String], large: Bool = false) -> XCUIApplication {
+    private func launch(ids: [String], large: Bool = false, xp: Int = 13220,
+                        allStages: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "13220", "-debugCorrectIsA", "YES",
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", String(xp), "-debugCorrectIsA", "YES",
+                               "-debugStages", allStages ? "YES" : "NO",
                                "-debugQuestionIDs", ids.joined(separator: ","),
                                "-UIPreferredContentSizeCategoryName", large ? "UICTContentSizeCategoryAccessibilityXXXL" : "UICTContentSizeCategoryL"]
         app.launch()
@@ -69,5 +71,22 @@ final class ReleaseContentUITests: XCTestCase {
         XCTAssertTrue(app.buttons["とじる"].isHittable)
         app.buttons["とじる"].tap()
         XCTAssertTrue(open.waitForExistence(timeout: 5))
+    }
+
+    func testExpansionTablesAndChartsRemainUsableAtLargestText() {
+        let runs: [([String], Int, Bool)] = [
+            (["01224", "01248", "01260", "01264"], 13220, false),
+            (["01276", "01283", "01292"], 20000, true)
+        ]
+        for (ids, xp, allStages) in runs {
+            let app = launch(ids: ids, large: true, xp: xp, allStages: allStages)
+            app.buttons["スタート"].tap()
+            for id in ids {
+                XCTAssertTrue(app.staticTexts["question-\(id)"].waitForExistence(timeout: 5))
+                capture(app, "expansion-large-\(id)")
+                answer(app, id: id)
+            }
+            app.terminate()
+        }
     }
 }

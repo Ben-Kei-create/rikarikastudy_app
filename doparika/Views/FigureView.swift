@@ -11,6 +11,7 @@ struct FigureView: View {
             if let caption = figure.caption {
                 Text(caption).font(.mplus(.caption, .bold)).foregroundStyle(Theme.ink.opacity(0.7))
                     .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
         .environment(\.colorScheme, .light)
@@ -35,22 +36,26 @@ private struct TableFigure: View {
     let rows: [[String]]
 
     var body: some View {
-        Grid(horizontalSpacing: 0, verticalSpacing: 0) {
-            GridRow {
+        VStack(spacing: 0) {
+            HStack(spacing: 0) {
                 ForEach(Array(headers.enumerated()), id: \.offset) { _, h in
                     Text(h).font(.mplus(.footnote, .bold)).foregroundStyle(.white)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                         .frame(maxWidth: .infinity).padding(.vertical, 7).padding(.horizontal, 4)
-                        .background(Theme.ink.opacity(0.85))
                 }
             }
+            .background(Theme.ink.opacity(0.85))
             ForEach(Array(rows.enumerated()), id: \.offset) { i, row in
-                GridRow {
+                HStack(spacing: 0) {
                     ForEach(Array(row.enumerated()), id: \.offset) { _, cell in
                         Text(cell).font(.mplus(.footnote, .bold)).foregroundStyle(Theme.ink)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
                             .frame(maxWidth: .infinity).padding(.vertical, 7).padding(.horizontal, 4)
-                            .background(i % 2 == 0 ? Color.white.opacity(0.75) : Color.white.opacity(0.4))
                     }
                 }
+                .background(i % 2 == 0 ? Color.white.opacity(0.75) : Color.white.opacity(0.4))
             }
         }
         .clipShape(RoundedRectangle(cornerRadius: 10))

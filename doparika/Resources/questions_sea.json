@@ -1628,5 +1628,1089 @@
       "name": "water_pressure",
       "caption": "水そうの水圧（A〜C）"
     }
+  },
+  {
+    "id": "01268",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この図で1000mに届く有機物は、200mの何割？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8割"
+      },
+      {
+        "id": "B",
+        "text": "2割"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "200mで100、1000mで20なので20÷100＝0.2です。深海へ届く量は、上の層を通る間に減ることがあります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "200m",
+        "500m",
+        "1000m"
+      ],
+      "values": [
+        100,
+        50,
+        20
+      ],
+      "yLabel": "沈む有機物の量の比",
+      "caption": "同じ面積・同じ時間の模式値"
+    }
+  },
+  {
+    "id": "01269",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "マリンスノーに含まれるものとして適切なのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "凍った海水だけ"
+      },
+      {
+        "id": "B",
+        "text": "生物の死骸や排出物など"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "マリンスノーは、死骸や排出物などが集まって沈む粒です。名前に雪とあっても、氷の雪とは違います。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "200m",
+        "500m",
+        "1000m"
+      ],
+      "values": [
+        100,
+        50,
+        20
+      ],
+      "yLabel": "沈む有機物の量の比",
+      "caption": "同じ面積・同じ時間の模式値"
+    }
+  },
+  {
+    "id": "01270",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "沈む有機物が途中で減る理由の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "生物に食べられたり分解されたりする"
+      },
+      {
+        "id": "B",
+        "text": "深い場所ほど光合成で消える"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "沈む粒は、水中の動物に食べられたり微生物に分解されたりします。全量が海底へ届くわけではありません。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "200m",
+        "500m",
+        "1000m"
+      ],
+      "values": [
+        100,
+        50,
+        20
+      ],
+      "yLabel": "沈む有機物の量の比",
+      "caption": "同じ面積・同じ時間の模式値"
+    }
+  },
+  {
+    "id": "01271",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "表層から沈む有機物が、暗い深海で果たす役割は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "太陽光そのものに変わる"
+      },
+      {
+        "id": "B",
+        "text": "生物の食物やエネルギー源になる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "表層でつくられた有機物は、沈むことで深海の生物へ食物やエネルギーを運びます。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "200m",
+        "500m",
+        "1000m"
+      ],
+      "values": [
+        100,
+        50,
+        20
+      ],
+      "yLabel": "沈む有機物の量の比",
+      "caption": "同じ面積・同じ時間の模式値"
+    }
+  },
+  {
+    "id": "01272",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "深海に沈んだ鯨の周りに、生物が集まる理由の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大きな食物資源が届くから"
+      },
+      {
+        "id": "B",
+        "text": "鯨の骨が日光を出すから"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "食物の少ない深海に大きな死骸が届くと、多くの生物に利用される資源になります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察",
+        "主に使われるもの"
+      ],
+      "rows": [
+        [
+          "初期の例",
+          "残った肉"
+        ],
+        [
+          "後の例",
+          "骨に残る有機物"
+        ]
+      ],
+      "caption": "海底に沈んだ鯨の模式的な経過"
+    }
+  },
+  {
+    "id": "01273",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "肉がなくなると、鯨の骨を利用する生態系は必ずすぐ終わる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ずその瞬間に終わる"
+      },
+      {
+        "id": "B",
+        "text": "すぐ終わるとは限らない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "骨に残る有機物や、骨という足場を利用する生物もいます。鯨の死骸は長期間、生態系を支えることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察",
+        "主に使われるもの"
+      ],
+      "rows": [
+        [
+          "初期の例",
+          "残った肉"
+        ],
+        [
+          "後の例",
+          "骨に残る有機物"
+        ]
+      ],
+      "caption": "海底に沈んだ鯨の模式的な経過"
+    }
+  },
+  {
+    "id": "01274",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "鯨の骨の有機物の分解に伴って生じる硫化物を、利用できるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "化学合成を行う微生物"
+      },
+      {
+        "id": "B",
+        "text": "光を必要とする植物だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "骨の有機物の分解に伴う硫化物を、化学合成のエネルギー源として利用する微生物がいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察",
+        "主に使われるもの"
+      ],
+      "rows": [
+        [
+          "初期の例",
+          "残った肉"
+        ],
+        [
+          "後の例",
+          "骨に残る有機物"
+        ]
+      ],
+      "caption": "海底に沈んだ鯨の模式的な経過"
+    }
+  },
+  {
+    "id": "01275",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "鯨の死骸の周りで、時間とともに生物の種類が変わり得るのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "利用できる資源が変わるから"
+      },
+      {
+        "id": "B",
+        "text": "全ての生物が同時に同じ物だけを食べるから"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "肉、周囲の堆積物、骨など、利用される資源が変わるため、生物群集も移り変わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察",
+        "主に使われるもの"
+      ],
+      "rows": [
+        [
+          "初期の例",
+          "残った肉"
+        ],
+        [
+          "後の例",
+          "骨に残る有機物"
+        ]
+      ],
+      "caption": "海底に沈んだ鯨の模式的な経過"
+    }
+  },
+  {
+    "id": "01276",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "350℃の熱水が、深海ですぐ沸騰しないことがある主な理由は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水はどこでも100℃以上になれない"
+      },
+      {
+        "id": "B",
+        "text": "高い圧力がかかっている"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "沸騰する温度は圧力によって変わります。深海の高い圧力の下では、高温の熱水も液体で存在できます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "採水位置",
+        "水温の例"
+      ],
+      "rows": [
+        [
+          "噴出口",
+          "350℃"
+        ],
+        [
+          "少し離れた水",
+          "2℃"
+        ]
+      ],
+      "caption": "熱水域の模式値・深海の高圧下"
+    }
+  },
+  {
+    "id": "01277",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "ブラックスモーカーの黒い煙のようなものの正体は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "細かい鉱物の粒"
+      },
+      {
+        "id": "B",
+        "text": "燃えた石炭の煙"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "高温の熱水と冷たい海水が混ざると、硫化物などの細かな鉱物粒子が生じ、黒く見えます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "採水位置",
+        "水温の例"
+      ],
+      "rows": [
+        [
+          "噴出口",
+          "350℃"
+        ],
+        [
+          "少し離れた水",
+          "2℃"
+        ]
+      ],
+      "caption": "熱水域の模式値・深海の高圧下"
+    }
+  },
+  {
+    "id": "01278",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "図の噴出口の水温を、周囲の海全体の水温だと考えてよい？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "よくない"
+      },
+      {
+        "id": "B",
+        "text": "海全体が350℃という意味"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "高温なのは局所的な熱水です。少し離れた海水は冷たいことがあり、噴出口と周囲を区別する必要があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "採水位置",
+        "水温の例"
+      ],
+      "rows": [
+        [
+          "噴出口",
+          "350℃"
+        ],
+        [
+          "少し離れた水",
+          "2℃"
+        ]
+      ],
+      "caption": "熱水域の模式値・深海の高圧下"
+    }
+  },
+  {
+    "id": "01279",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "熱水噴出孔の煙突状の構造を、つくるものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "沈殿して積み重なる鉱物"
+      },
+      {
+        "id": "B",
+        "text": "海水が燃えた灰だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "熱水に含まれる成分が冷たい海水と混ざり、鉱物として沈殿して積もることで、煙突状の構造ができます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "採水位置",
+        "水温の例"
+      ],
+      "rows": [
+        [
+          "噴出口",
+          "350℃"
+        ],
+        [
+          "少し離れた水",
+          "2℃"
+        ]
+      ],
+      "caption": "熱水域の模式値・深海の高圧下"
+    }
+  },
+  {
+    "id": "01280",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "冷湧水の「冷」は、必ず氷点下という意味？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "その通り"
+      },
+      {
+        "id": "B",
+        "text": "違う"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "熱水噴出孔と比べて高温ではなく、周囲の海水に近い温度の流体が湧くことを指します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "出てくる水の特徴"
+      ],
+      "rows": [
+        [
+          "熱水噴出孔",
+          "高温の水"
+        ],
+        [
+          "冷湧水",
+          "周囲の水温に近い水"
+        ]
+      ],
+      "caption": "冷湧水にはメタンなどを含む例がある"
+    }
+  },
+  {
+    "id": "01281",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "冷湧水に含まれるメタンなどの化学反応を、食物生産に使うのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "化学合成をする微生物"
+      },
+      {
+        "id": "B",
+        "text": "海底に届いた太陽光だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "冷湧水では、メタンや硫化水素などに関わる化学反応を利用する微生物が、生態系を支えることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "出てくる水の特徴"
+      ],
+      "rows": [
+        [
+          "熱水噴出孔",
+          "高温の水"
+        ],
+        [
+          "冷湧水",
+          "周囲の水温に近い水"
+        ]
+      ],
+      "caption": "冷湧水にはメタンなどを含む例がある"
+    }
+  },
+  {
+    "id": "01282",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "暗い熱水域と冷湧水域に共通し得る、生態系の基礎は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "微生物の化学合成"
+      },
+      {
+        "id": "B",
+        "text": "海底の樹木の光合成"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "どちらにも、化学反応のエネルギーを利用して有機物をつくる微生物に支えられた生態系があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "出てくる水の特徴"
+      ],
+      "rows": [
+        [
+          "熱水噴出孔",
+          "高温の水"
+        ],
+        [
+          "冷湧水",
+          "周囲の水温に近い水"
+        ]
+      ],
+      "caption": "冷湧水にはメタンなどを含む例がある"
+    }
+  },
+  {
+    "id": "01283",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "冷湧水の生物群集を調べるとき、水温だけでなく測りたいものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水中の星座の数"
+      },
+      {
+        "id": "B",
+        "text": "メタンや硫化物などの成分"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "流体に含まれる成分は、微生物が利用できるエネルギーや生物群集と関係します。温度だけでは環境を捉えきれません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "出てくる水の特徴"
+      ],
+      "rows": [
+        [
+          "熱水噴出孔",
+          "高温の水"
+        ],
+        [
+          "冷湧水",
+          "周囲の水温に近い水"
+        ]
+      ],
+      "caption": "冷湧水にはメタンなどを含む例がある"
+    }
+  },
+  {
+    "id": "01284",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "Pのような生物発光で、直接光を生む仕組みは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "太陽光を鏡のように反射するだけ"
+      },
+      {
+        "id": "B",
+        "text": "化学反応"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "生物発光は化学反応で光を生みます。外から来た光を反射することとは区別します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察対象",
+        "外から照らす光なしで発光"
+      ],
+      "rows": [
+        [
+          "P",
+          "あり"
+        ],
+        [
+          "Q",
+          "なし"
+        ]
+      ],
+      "caption": "観察した時間内での記録例"
+    }
+  },
+  {
+    "id": "01285",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "Qが観察中に光らなかった。この記録だけで言えるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "この時間内には発光を確認できなかった"
+      },
+      {
+        "id": "B",
+        "text": "この生物は絶対に発光できない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "発光の有無は刺激や時間などの条件でも変わり得ます。短い観察で能力そのものがないとは断定できません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察対象",
+        "外から照らす光なしで発光"
+      ],
+      "rows": [
+        [
+          "P",
+          "あり"
+        ],
+        [
+          "Q",
+          "なし"
+        ]
+      ],
+      "caption": "観察した時間内での記録例"
+    }
+  },
+  {
+    "id": "01286",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "深海の生物発光の働きは、全て同じと断定してよい？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "よくない"
+      },
+      {
+        "id": "B",
+        "text": "全て照明のためだけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "獲物の誘引や防御など、異なる働きが考えられます。種や状況によって異なり、不明な点も残っています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察対象",
+        "外から照らす光なしで発光"
+      ],
+      "rows": [
+        [
+          "P",
+          "あり"
+        ],
+        [
+          "Q",
+          "なし"
+        ]
+      ],
+      "caption": "観察した時間内での記録例"
+    }
+  },
+  {
+    "id": "01287",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "生物本来の弱い発光を観察する方法として適切なのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "常に最大の照明を当てるだけ"
+      },
+      {
+        "id": "B",
+        "text": "強い照明を抑え、暗所に対応した撮影"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "強い照明は弱い発光を見えにくくし、生物の行動も変え得ます。観察条件が結果に影響します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察対象",
+        "外から照らす光なしで発光"
+      ],
+      "rows": [
+        [
+          "P",
+          "あり"
+        ],
+        [
+          "Q",
+          "なし"
+        ]
+      ],
+      "caption": "観察した時間内での記録例"
+    }
+  },
+  {
+    "id": "01288",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "ケーブルで映像を見ながら、船から機体を操作する方式は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ROV"
+      },
+      {
+        "id": "B",
+        "text": "AUV"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "ROVは船などとケーブルでつながり、遠隔操作で観察や作業を行います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "機体",
+        "船とのケーブル",
+        "運用"
+      ],
+      "rows": [
+        [
+          "ROV",
+          "あり",
+          "船から遠隔操作"
+        ],
+        [
+          "AUV",
+          "なし",
+          "自律航行"
+        ]
+      ],
+      "caption": "基本的な方式の比較"
+    }
+  },
+  {
+    "id": "01289",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "船と物理的なケーブルでつながらず、自律的に調査する方式は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "AUV"
+      },
+      {
+        "id": "B",
+        "text": "ROV"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "AUVは自律型の無人潜水機です。設定した計画などに基づき、ケーブルにつながらずに航行できます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "機体",
+        "船とのケーブル",
+        "運用"
+      ],
+      "rows": [
+        [
+          "ROV",
+          "あり",
+          "船から遠隔操作"
+        ],
+        [
+          "AUV",
+          "なし",
+          "自律航行"
+        ]
+      ],
+      "caption": "基本的な方式の比較"
+    }
+  },
+  {
+    "id": "01290",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "海底の地形を、音の反射を使って測る機器は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光学顕微鏡"
+      },
+      {
+        "id": "B",
+        "text": "ソナー"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "ソナーは音の反射を利用します。海底の深さや地形を調べる方法として使われます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "機体",
+        "船とのケーブル",
+        "運用"
+      ],
+      "rows": [
+        [
+          "ROV",
+          "あり",
+          "船から遠隔操作"
+        ],
+        [
+          "AUV",
+          "なし",
+          "自律航行"
+        ]
+      ],
+      "caption": "基本的な方式の比較"
+    }
+  },
+  {
+    "id": "01291",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "潜水機が記録した場所の深さを知りたい。必要な測定器は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "星の明るさだけを測るセンサー"
+      },
+      {
+        "id": "B",
+        "text": "深度センサー"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "深度センサーは機体がいる深さを測ります。画像に深さの記録を組み合わせると、生物の分布も調べられます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "機体",
+        "船とのケーブル",
+        "運用"
+      ],
+      "rows": [
+        [
+          "ROV",
+          "あり",
+          "船から遠隔操作"
+        ],
+        [
+          "AUV",
+          "なし",
+          "自律航行"
+        ]
+      ],
+      "caption": "基本的な方式の比較"
+    }
+  },
+  {
+    "id": "01292",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "表の海水のpHは、20年間でどう変わった？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "下がった"
+      },
+      {
+        "id": "B",
+        "text": "上がった"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "pHは8.2から8.0へ下がっています。海洋酸性化は、長期的にpHが低下する変化を指します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "経過時間",
+        "pH"
+      ],
+      "rows": [
+        [
+          "0年",
+          "8.2"
+        ],
+        [
+          "10年",
+          "8.1"
+        ],
+        [
+          "20年",
+          "8.0"
+        ]
+      ],
+      "caption": "模式値・実測ではない"
+    }
+  },
+  {
+    "id": "01293",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "pH8.2から8.0への変化は、pH7未満になっていなくても酸性化と呼べる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "呼べる"
+      },
+      {
+        "id": "B",
+        "text": "呼べない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "酸性化は、必ずしも酸性の液体になる意味ではありません。弱アルカリ性の海水でも、pHが下がる変化を指します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "経過時間",
+        "pH"
+      ],
+      "rows": [
+        [
+          "0年",
+          "8.2"
+        ],
+        [
+          "10年",
+          "8.1"
+        ],
+        [
+          "20年",
+          "8.0"
+        ]
+      ],
+      "caption": "模式値・実測ではない"
+    }
+  },
+  {
+    "id": "01294",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "この模式データを、特定の海で実際に測った結果として紹介してよい？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "よくない"
+      },
+      {
+        "id": "B",
+        "text": "そのまま実測値と呼んでよい"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "表は変化を読むための模式値です。実測値と説明用のデータを区別する必要があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "経過時間",
+        "pH"
+      ],
+      "rows": [
+        [
+          "0年",
+          "8.2"
+        ],
+        [
+          "10年",
+          "8.1"
+        ],
+        [
+          "20年",
+          "8.0"
+        ]
+      ],
+      "caption": "模式値・実測ではない"
+    }
+  },
+  {
+    "id": "01295",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "海水が吸収し、長期的な海洋酸性化の主因となる気体は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "窒素だけ"
+      },
+      {
+        "id": "B",
+        "text": "二酸化炭素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海水に二酸化炭素が溶けると、化学反応によってpHが低下する方向へ変化します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "経過時間",
+        "pH"
+      ],
+      "rows": [
+        [
+          "0年",
+          "8.2"
+        ],
+        [
+          "10年",
+          "8.1"
+        ],
+        [
+          "20年",
+          "8.0"
+        ]
+      ],
+      "caption": "模式値・実測ではない"
+    }
   }
 ]
