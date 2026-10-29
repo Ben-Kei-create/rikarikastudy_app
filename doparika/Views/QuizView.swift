@@ -351,6 +351,7 @@ private struct QuizContent: View {
                 .font(.mplus(.title3, .bold))
                 .foregroundStyle(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("question-\(engine.current.id)")
             if let figure = engine.current.figure { FigureView(figure: figure) }
             ForEach(engine.current.choices) { c in
                 ChoiceButton(choice: c, phase: engine.phase, correctID: engine.current.correctChoiceId) {

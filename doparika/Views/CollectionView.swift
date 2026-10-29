@@ -4,6 +4,8 @@ struct CollectionView: View {
     let model: AppModel
     @State private var stage: Stage = .mountain
     @State private var stats: [SubjectStat] = []
+    @Environment(\.dynamicTypeSize) private var typeSize
+    @State private var showStats = false
 
     var body: some View {
         let rows = CollectionService.rows(for: stage, questions: model.repository.questions,
@@ -29,7 +31,16 @@ struct CollectionView: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            AnswerStatsView(stats: stats)
+            if typeSize.isAccessibilitySize {
+                Button("回答の集計を見る") { showStats = true }
+                    .font(.mplus(.headline, .bold))
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .padding(12)
+                    .background(Theme.parchment)
+                    .accessibilityIdentifier("open-answer-stats")
+            } else {
+                AnswerStatsView(stats: stats)
+            }
         }
         .onAppear { stats = model.subjectStats() }
         .foregroundStyle(Theme.ink)
@@ -37,6 +48,21 @@ struct CollectionView: View {
         .navigationTitle("コレクション")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.light, for: .navigationBar)
+        .sheet(isPresented: $showStats) {
+            NavigationStack {
+                ScrollView { AnswerStatsView(stats: model.subjectStats()).padding(.vertical) }
+                    .background(Theme.parchment.ignoresSafeArea())
+                    .navigationTitle("回答の集計")
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("とじる") { showStats = false }
+                        }
+                    }
+            }
+            .presentationDetents([.large])
+            .preferredColorScheme(.light)
+        }
     }
 
     private func rowLabel(id: String, text: String) -> some View {

@@ -13,6 +13,10 @@ final class StageUnlockUITests: XCTestCase {
         XCTAssertTrue(app.buttons["せってい"].waitForExistence(timeout: 8))
         app.buttons["せってい"].tap()
         let reset = app.buttons["進行状況を初期化"]
+        for _ in 0..<5 {
+            if reset.exists && reset.isHittable { break }
+            app.swipeUp()
+        }
         XCTAssertTrue(reset.waitForExistence(timeout: 4)); reset.tap()
         let confirm = app.buttons["初期化する"]
         XCTAssertTrue(confirm.waitForExistence(timeout: 4)); confirm.tap()
@@ -59,8 +63,8 @@ final class StageUnlockUITests: XCTestCase {
     func testReachingLevel60ShowsTheTopLevel() {
         resetProgress()
         let app = XCUIApplication()
-        // 10 XP below the Lv.60 threshold (34,692).
-        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "34682", "-debugCorrectIsA", "YES",
+        // 10 XP below the Lv.60 threshold (18,220).
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "18210", "-debugCorrectIsA", "YES",
                                "-settings.bgm", "NO", "-settings.sfx", "NO", "-settings.effects", "NO", "-settings.haptics", "NO"]
         app.launch()
         app.buttons["スタート"].tap()
@@ -75,12 +79,14 @@ final class StageUnlockUITests: XCTestCase {
         XCTAssertTrue(app.buttons["もう一度挑戦"].waitForExistence(timeout: 6))
         XCTAssertTrue(app.staticTexts["Lv.60"].exists)
         XCTAssertTrue(app.staticTexts["最高レベルです!"].exists)
+        XCTAssertTrue(app.descendants(matching: .any)["space-clear"].exists, "arrival celebrates on the result screen")
         XCTAssertFalse(app.buttons["go-new-stage"].exists, "no further stage is shipped")
     }
 
     func testSpaceStageIsPlayableFromLevel35() {
+        resetProgress()
         let app = XCUIApplication()
-        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "15000", "-debugCorrectIsA", "YES", "-debugFigureFirst", "YES",
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "13220", "-debugCorrectIsA", "YES", "-debugFigureFirst", "YES",
                                "-settings.bgm", "NO", "-settings.sfx", "NO", "-settings.effects", "NO", "-settings.haptics", "NO"]
         app.launch()
         app.buttons["スタート"].tap()

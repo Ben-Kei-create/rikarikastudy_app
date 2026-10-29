@@ -122,7 +122,7 @@ struct ResultView: View {
         }
         .scrollBounceBehavior(.basedOnSize)
         .onAppear {
-            spaceCleared = model.claimSpaceClear(startLevel: startLevel)
+            if !spaceCleared { spaceCleared = model.claimSpaceClear() }
             guard animate else { shown = true; return }
             withAnimation(.spring(response: 0.55, dampingFraction: 0.55).delay(0.25)) { shown = true }
         }

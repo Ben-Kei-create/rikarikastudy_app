@@ -21,10 +21,9 @@ struct TestEnv {
         container = try ModelContainer(
             for: PlayerProgress.self, QuestionRecord.self,
             configurations: ModelConfiguration(isStoredInMemoryOnly: true))
-        model = AppModel(context: container.mainContext)
-        model.flags = UserDefaults(suiteName: "flags-test-\(UUID().uuidString)")!
-        if xp > 0 { model.store.addXP(xp) }
-        model.reloadFromStore()
+        if xp > 0 { PlayerProgressStore(context: container.mainContext).addXP(xp) }
+        model = AppModel(context: container.mainContext,
+                         flags: UserDefaults(suiteName: "flags-test-\(UUID().uuidString)")!)
     }
 
     func session(clock: FakeClock, carry: Double? = nil) -> QuizSession {

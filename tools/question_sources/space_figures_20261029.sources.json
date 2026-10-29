@@ -1,0 +1,1229 @@
+[
+  {
+    "topic": "平均密度",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "地球",
+        "火星",
+        "木星",
+        "土星"
+      ],
+      "values": [
+        5.51,
+        3.93,
+        1.33,
+        0.69
+      ],
+      "yLabel": "平均密度(g/cm³)",
+      "caption": "天体全体の平均密度（概数）"
+    },
+    "question": "グラフの4惑星で、同じ体積あたりの質量が最も大きいのは？",
+    "correct": "地球",
+    "wrong": "木星",
+    "explanation": "密度は同じ体積あたりの質量です。地球は約5.51g/cm³で、この4惑星では最も大きい値です。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "平均密度",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "地球",
+        "火星",
+        "木星",
+        "土星"
+      ],
+      "values": [
+        5.51,
+        3.93,
+        1.33,
+        0.69
+      ],
+      "yLabel": "平均密度(g/cm³)",
+      "caption": "天体全体の平均密度（概数）"
+    },
+    "question": "水の密度を1g/cm³とすると、平均密度が水より小さいのは？",
+    "correct": "土星",
+    "wrong": "火星",
+    "explanation": "土星全体の平均密度は約0.69g/cm³です。表面の一部分の密度ではなく、天体全体で比べた値です。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "平均密度",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "惑星",
+        "平均密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "地球",
+          "5.51"
+        ],
+        [
+          "火星",
+          "3.93"
+        ],
+        [
+          "木星",
+          "1.33"
+        ],
+        [
+          "土星",
+          "0.69"
+        ]
+      ],
+      "caption": "平均密度（概数）"
+    },
+    "question": "表の木星の平均密度は、土星のおよそ何倍ですか。",
+    "correct": "約2倍",
+    "wrong": "約8倍",
+    "explanation": "1.33÷0.69は約1.9です。木星は土星の約2倍の平均密度ですが、半径が2倍という意味ではありません。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "平均密度",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "惑星",
+        "平均密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "地球",
+          "5.51"
+        ],
+        [
+          "火星",
+          "3.93"
+        ],
+        [
+          "木星",
+          "1.33"
+        ],
+        [
+          "土星",
+          "0.69"
+        ]
+      ],
+      "caption": "平均密度（概数）"
+    },
+    "question": "表の土星と同じ平均密度の模型10cm³の質量は？",
+    "correct": "6.9g",
+    "wrong": "69g",
+    "explanation": "模型の密度を0.69g/cm³と仮定すると、質量は密度×体積です。0.69×10＝6.9gになります。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "質量と重力",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "質量(kg)",
+        "重力(N)"
+      ],
+      "rows": [
+        [
+          "地球の地表",
+          "10",
+          "98"
+        ],
+        [
+          "月の表面",
+          "10",
+          "16"
+        ],
+        [
+          "火星の表面",
+          "10",
+          "37"
+        ]
+      ],
+      "caption": "同じ物体の質量と重力（概数）"
+    },
+    "question": "この物体を地球から月へ運ぶと、質量と重力はどうなりますか。",
+    "correct": "質量は同じで重力は小さくなる",
+    "wrong": "質量も重力も小さくなる",
+    "explanation": "質量は物体そのものの量なので変わりません。はたらく重力の大きさは、置かれた天体によって変わります。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "質量と重力",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "質量(kg)",
+        "重力(N)"
+      ],
+      "rows": [
+        [
+          "地球の地表",
+          "10",
+          "98"
+        ],
+        [
+          "月の表面",
+          "10",
+          "16"
+        ],
+        [
+          "火星の表面",
+          "10",
+          "37"
+        ]
+      ],
+      "caption": "同じ物体の質量と重力（概数）"
+    },
+    "question": "表の物体にはたらく月の重力は、地球のおよそ何分の1ですか。",
+    "correct": "約6分の1",
+    "wrong": "約60分の1",
+    "explanation": "地球では98N、月では16Nです。16÷98は約0.16なので、およそ6分の1です。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "質量と重力",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "地球",
+        "月",
+        "火星"
+      ],
+      "values": [
+        98,
+        16,
+        37
+      ],
+      "yLabel": "重力(N)",
+      "caption": "質量10kgの物体にはたらく重力（概数）"
+    },
+    "question": "この物体を月から火星へ運ぶと、はたらく重力はどうなりますか。",
+    "correct": "大きくなる",
+    "wrong": "小さくなる",
+    "explanation": "月では約16N、火星では約37Nです。同じ物体でも、火星の表面では月より大きな重力がはたらきます。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "質量と重力",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "地球",
+        "月",
+        "火星"
+      ],
+      "values": [
+        98,
+        16,
+        37
+      ],
+      "yLabel": "重力(N)",
+      "caption": "質量10kgの物体にはたらく重力（概数）"
+    },
+    "question": "地球で質量10kgの物体を、同じ場所で20kgにすると重力は約何N？",
+    "correct": "196N",
+    "wrong": "98N",
+    "explanation": "同じ場所では重力の大きさは質量に比例します。質量が2倍なので、98N×2で約196Nです。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "公転周期",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "惑星",
+        "公転周期(日)"
+      ],
+      "rows": [
+        [
+          "水星",
+          "88"
+        ],
+        [
+          "金星",
+          "225"
+        ],
+        [
+          "地球",
+          "365"
+        ],
+        [
+          "火星",
+          "687"
+        ]
+      ],
+      "caption": "太陽を1周する日数（概数）"
+    },
+    "question": "地球が太陽を1周する間に、水星はおよそ何周しますか。",
+    "correct": "約4周",
+    "wrong": "約半周",
+    "explanation": "365日を88日で割ると約4.1です。水星は地球の1年の間に、太陽のまわりを約4周します。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "公転周期",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "惑星",
+        "公転周期(日)"
+      ],
+      "rows": [
+        [
+          "水星",
+          "88"
+        ],
+        [
+          "金星",
+          "225"
+        ],
+        [
+          "地球",
+          "365"
+        ],
+        [
+          "火星",
+          "687"
+        ]
+      ],
+      "caption": "太陽を1周する日数（概数）"
+    },
+    "question": "表の金星は、450日で太陽のまわりをおよそ何周しますか。",
+    "correct": "約2周",
+    "wrong": "約4周",
+    "explanation": "金星の公転周期は約225日です。450÷225＝2なので、約2周します。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "公転周期",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "水星",
+        "金星",
+        "地球",
+        "火星"
+      ],
+      "values": [
+        88,
+        225,
+        365,
+        687
+      ],
+      "yLabel": "公転周期(日)",
+      "caption": "太陽を1周する日数（概数）"
+    },
+    "question": "グラフの火星で1年が過ぎる時間は、地球の何年に近いですか。",
+    "correct": "約2年",
+    "wrong": "約半年",
+    "explanation": "火星の1年は約687日です。地球の365日と比べると約1.9倍で、地球の約2年に近い長さです。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "公転周期",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "水星",
+        "金星",
+        "地球",
+        "火星"
+      ],
+      "values": [
+        88,
+        225,
+        365,
+        687
+      ],
+      "yLabel": "公転周期(日)",
+      "caption": "太陽を1周する日数（概数）"
+    },
+    "question": "同時に観測を始めて88日後、1周を終えているのはどちらですか。",
+    "correct": "水星",
+    "wrong": "金星",
+    "explanation": "水星の周期は約88日、金星は約225日です。88日では水星が約1周し、金星はまだ1周していません。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "光と通信",
+    "source": "https://science.nasa.gov/universe/cosmic-distances/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ys": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "xLabel": "時間(秒)",
+      "yLabel": "距離(万km)",
+      "caption": "真空中の光（速さ約30万km/秒の模式値）"
+    },
+    "question": "このグラフで、光が60万km進むのに必要な時間は？",
+    "correct": "約2秒",
+    "wrong": "約20秒",
+    "explanation": "光は真空中を1秒で約30万km進みます。60万kmでは60÷30＝2なので、約2秒です。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "光と通信",
+    "source": "https://science.nasa.gov/universe/cosmic-distances/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ys": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "xLabel": "時間(秒)",
+      "yLabel": "距離(万km)",
+      "caption": "真空中の光（速さ約30万km/秒の模式値）"
+    },
+    "question": "グラフの光が、1秒から3秒までの間に進む距離は？",
+    "correct": "約60万km",
+    "wrong": "約90万km",
+    "explanation": "3秒で90万km、1秒で30万kmです。この間に進んだ距離は差の60万kmです。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "光と通信",
+    "source": "https://science.nasa.gov/universe/cosmic-distances/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "片道の距離",
+        "信号の片道時間"
+      ],
+      "rows": [
+        [
+          "30万km",
+          "約1秒"
+        ],
+        [
+          "60万km",
+          "約2秒"
+        ],
+        [
+          "90万km",
+          "約3秒"
+        ]
+      ],
+      "caption": "真空中の光・電波の模式値"
+    },
+    "question": "60万km先へ電波を送り、すぐ返信されたとき、往復で約何秒？",
+    "correct": "約4秒",
+    "wrong": "約2秒",
+    "explanation": "真空中では電波も光と同じ速さで進みます。片道約2秒なので、処理時間を無視した往復は約4秒です。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "光と通信",
+    "source": "https://science.nasa.gov/universe/cosmic-distances/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "片道の距離",
+        "信号の片道時間"
+      ],
+      "rows": [
+        [
+          "30万km",
+          "約1秒"
+        ],
+        [
+          "60万km",
+          "約2秒"
+        ],
+        [
+          "90万km",
+          "約3秒"
+        ]
+      ],
+      "caption": "真空中の光・電波の模式値"
+    },
+    "question": "同じ真空中で信号の片道距離を3倍にすると、届くまでの時間は？",
+    "correct": "3倍",
+    "wrong": "9倍",
+    "explanation": "真空中の光や電波の速さは一定です。同じ速さで進むので、距離が3倍なら時間も3倍です。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "望遠鏡の集光",
+    "source": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "口径(cm)",
+        "集める光の量"
+      ],
+      "rows": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "6",
+          "9"
+        ]
+      ],
+      "caption": "同じ条件の円形開口（口径2cmを1）"
+    },
+    "question": "表で口径を2cmから4cmにすると、集める光は何倍ですか。",
+    "correct": "4倍",
+    "wrong": "2倍",
+    "explanation": "円の面積は直径の2乗に比例します。効率などが同じなら、口径2倍で受ける光は約4倍になります。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "望遠鏡の集光",
+    "source": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "口径(cm)",
+        "集める光の量"
+      ],
+      "rows": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "6",
+          "9"
+        ]
+      ],
+      "caption": "同じ条件の円形開口（口径2cmを1）"
+    },
+    "question": "同じ時間に、より多くの星の光を集める開口はどちらですか。",
+    "correct": "口径6cm",
+    "wrong": "口径4cm",
+    "explanation": "表では口径6cmが9、4cmが4です。星や観測時間などの条件が同じなら、6cmのほうが多くの光を集めます。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "望遠鏡の集光",
+    "source": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "口径2cm",
+        "口径4cm",
+        "口径6cm"
+      ],
+      "values": [
+        1,
+        4,
+        9
+      ],
+      "yLabel": "光の量(相対値)",
+      "caption": "同じ条件の円形開口（口径2cmを1）"
+    },
+    "question": "グラフの口径6cmの開口は、2cmの開口の何倍の光を集めますか。",
+    "correct": "9倍",
+    "wrong": "3倍",
+    "explanation": "口径は3倍ですが、光を受ける面積は3×3で9倍です。これは倍率の比較ではなく、光の量の比較です。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "望遠鏡の集光",
+    "source": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "口径2cm",
+        "口径4cm",
+        "口径6cm"
+      ],
+      "values": [
+        1,
+        4,
+        9
+      ],
+      "yLabel": "光の量(相対値)",
+      "caption": "同じ条件の円形開口（口径2cmを1）"
+    },
+    "question": "グラフと同じ条件で、口径2cmで2秒集めた光は、1秒の何倍ですか。",
+    "correct": "2倍",
+    "wrong": "4倍",
+    "explanation": "同じ明るさの星から同じ開口へ入る光は、観測時間を2倍にすると量も2倍になります。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "緯度と星の高度",
+    "source": "https://www.nayoro-star.jp/kitasubaru/astro/photogallery/star/other/polaris-gallery.html",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "ys": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "xLabel": "北緯(度)",
+      "yLabel": "天の北極の高度(度)",
+      "caption": "地平線を0度・頭上を90度とする模式図"
+    },
+    "question": "グラフで北緯30度の地点から見た、天の北極の高度は？",
+    "correct": "30度",
+    "wrong": "60度",
+    "explanation": "天の北極は地軸を北へ延ばした方向です。その高度は観測地の北緯に等しく、北極星もその近くに見えます。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "緯度と星の高度",
+    "source": "https://www.nayoro-star.jp/kitasubaru/astro/photogallery/star/other/polaris-gallery.html",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "ys": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "xLabel": "北緯(度)",
+      "yLabel": "天の北極の高度(度)",
+      "caption": "地平線を0度・頭上を90度とする模式図"
+    },
+    "question": "北緯30度から北緯60度へ移動すると、天の北極の高度は何度増える？",
+    "correct": "30度",
+    "wrong": "60度",
+    "explanation": "高度は30度から60度へ変わります。増えた角度は60−30＝30度です。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "緯度と星の高度",
+    "source": "https://www.nayoro-star.jp/kitasubaru/astro/photogallery/star/other/polaris-gallery.html",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "北緯",
+        "天の北極の高度"
+      ],
+      "rows": [
+        [
+          "P",
+          "0度",
+          "0度"
+        ],
+        [
+          "Q",
+          "45度",
+          "45度"
+        ],
+        [
+          "R",
+          "90度",
+          "90度"
+        ]
+      ],
+      "caption": "地平線を0度・頭上を90度とする模式値"
+    },
+    "question": "表で天の北極が頭の真上に見える地点は？",
+    "correct": "R",
+    "wrong": "P",
+    "explanation": "高度90度は頭の真上です。北極点に当たるRでは、天の北極が頭上に来ます。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "緯度と星の高度",
+    "source": "https://www.nayoro-star.jp/kitasubaru/astro/photogallery/star/other/polaris-gallery.html",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "北緯",
+        "天の北極の高度"
+      ],
+      "rows": [
+        [
+          "P",
+          "0度",
+          "0度"
+        ],
+        [
+          "Q",
+          "45度",
+          "45度"
+        ],
+        [
+          "R",
+          "90度",
+          "90度"
+        ]
+      ],
+      "caption": "地平線を0度・頭上を90度とする模式値"
+    },
+    "question": "PからQへ移動したとき、天の北極はどのように見えますか。",
+    "correct": "地平線より高くなる",
+    "wrong": "地平線より低くなる",
+    "explanation": "Pでは高度0度で地平線の方向、Qでは45度です。北へ移動するにつれて、天の北極は高く見えます。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "太陽高度と影",
+    "source": "独自の幾何モデル：影の長さ＝棒の高さ÷tan(光の高度)",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        30,
+        45,
+        60
+      ],
+      "ys": [
+        1.73,
+        1.0,
+        0.58
+      ],
+      "xLabel": "光の高度(度)",
+      "yLabel": "影の長さ(m)",
+      "caption": "水平な地面・垂直な棒1mの模式値"
+    },
+    "question": "グラフで、光の高度が60度のときの影の長さは約何mですか。",
+    "correct": "0.58m",
+    "wrong": "1.73m",
+    "explanation": "水平な地面に垂直な棒を立てると、光の高度が高いほど影は短くなります。60度の値は約0.58mです。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "太陽高度と影",
+    "source": "独自の幾何モデル：影の長さ＝棒の高さ÷tan(光の高度)",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        30,
+        45,
+        60
+      ],
+      "ys": [
+        1.73,
+        1.0,
+        0.58
+      ],
+      "xLabel": "光の高度(度)",
+      "yLabel": "影の長さ(m)",
+      "caption": "水平な地面・垂直な棒1mの模式値"
+    },
+    "question": "光の高度が30度から60度へ上がると、この棒の影はどうなりますか。",
+    "correct": "短くなる",
+    "wrong": "長くなる",
+    "explanation": "グラフでは約1.73mから約0.58mになります。光が上から当たるほど、地面にできる影は短くなります。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": true
+  },
+  {
+    "topic": "太陽高度と影",
+    "source": "独自の幾何モデル：影の長さ＝棒の高さ÷tan(光の高度)",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "棒の高さ",
+        "光の高度",
+        "影の長さ"
+      ],
+      "rows": [
+        [
+          "1m",
+          "45度",
+          "1m"
+        ],
+        [
+          "2m",
+          "45度",
+          "2m"
+        ],
+        [
+          "3m",
+          "45度",
+          "3m"
+        ]
+      ],
+      "caption": "水平な地面・垂直な棒の模式値"
+    },
+    "question": "表の条件で、棒を1mから3mにすると、影の長さは何倍ですか。",
+    "correct": "3倍",
+    "wrong": "9倍",
+    "explanation": "光の高度が同じなら、影の長さは棒の高さに比例します。棒が3倍になると、影も3倍になります。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "太陽高度と影",
+    "source": "独自の幾何モデル：影の長さ＝棒の高さ÷tan(光の高度)",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "棒の高さ",
+        "光の高度",
+        "影の長さ"
+      ],
+      "rows": [
+        [
+          "1m",
+          "45度",
+          "1m"
+        ],
+        [
+          "2m",
+          "45度",
+          "2m"
+        ],
+        [
+          "3m",
+          "45度",
+          "3m"
+        ]
+      ],
+      "caption": "水平な地面・垂直な棒の模式値"
+    },
+    "question": "表の45度の光で、影が2mだったとき、棒の高さは何mですか。",
+    "correct": "2m",
+    "wrong": "4m",
+    "explanation": "光の高度45度では、垂直な棒の高さと水平な地面上の影の長さが等しくなります。影2mなら棒も2mです。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "惑星による減光",
+    "source": "https://science.nasa.gov/asset/webb/exoplanet-phase-curve-diagram/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ys": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "xLabel": "時間(時)",
+      "yLabel": "減光率(％)",
+      "caption": "通常の明るさから減った割合（模擬データ）"
+    },
+    "question": "グラフの減光率が大きい2〜4時に、何が起きた可能性がありますか。",
+    "correct": "惑星が恒星の手前を通った",
+    "wrong": "恒星が必ず消滅した",
+    "explanation": "惑星が恒星の手前を通ると、光の一部をさえぎることがあります。ただし、減光だけで惑星の存在が確定するわけではありません。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "惑星による減光",
+    "source": "https://science.nasa.gov/asset/webb/exoplanet-phase-curve-diagram/",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ys": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "xLabel": "時間(時)",
+      "yLabel": "減光率(％)",
+      "caption": "通常の明るさから減った割合（模擬データ）"
+    },
+    "question": "この模擬グラフで最も暗いとき、通常の明るさから何％減っていますか。",
+    "correct": "1％",
+    "wrong": "10％",
+    "explanation": "縦軸は、通常の明るさから減った割合です。最も大きい減光率が1％なので、通常の99％の明るさです。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "惑星による減光",
+    "source": "https://science.nasa.gov/asset/webb/exoplanet-phase-curve-diagram/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観測日",
+        "0日",
+        "3日",
+        "6日"
+      ],
+      "rows": [
+        [
+          "減光の有無",
+          "あり",
+          "あり",
+          "あり"
+        ]
+      ],
+      "caption": "同じ惑星による規則的な減光を仮定した模式値"
+    },
+    "question": "同じ惑星が1周ごとに減光を起こすと仮定すると、公転周期は約何日？",
+    "correct": "3日",
+    "wrong": "6日",
+    "explanation": "0日と3日、3日と6日の間隔はどちらも3日です。1周ごとに同じ配置になるなら、周期は約3日です。",
+    "field": "地学",
+    "difficulty": 3,
+    "model": true
+  },
+  {
+    "topic": "惑星による減光",
+    "source": "https://science.nasa.gov/asset/webb/exoplanet-phase-curve-diagram/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "惑星",
+        "減光前",
+        "減光中"
+      ],
+      "rows": [
+        [
+          "P",
+          "100",
+          "99"
+        ],
+        [
+          "Q",
+          "100",
+          "96"
+        ]
+      ],
+      "caption": "同じ恒星の中央を通る暗い円形の惑星を仮定"
+    },
+    "question": "表で恒星の光をより大きな面積でさえぎったと考えられるのは？",
+    "correct": "Q",
+    "wrong": "P",
+    "explanation": "Pでは1、Qでは4だけ暗くなっています。同じ恒星と通り道などを仮定すれば、より大きく減光したQのほうが広く光をさえぎります。",
+    "field": "地学",
+    "difficulty": 3,
+    "model": true
+  },
+  {
+    "topic": "月の位置",
+    "source": "https://science.nasa.gov/moon/moon-phases/",
+    "figure": {
+      "kind": "diagram",
+      "name": "moon_phases",
+      "caption": "太陽光は右から。北極側から見た月の位置（模式図）"
+    },
+    "question": "図のBの位置に月があるとき、地球から見える明るい部分は？",
+    "correct": "半分より小さい",
+    "wrong": "ほぼ円全体",
+    "explanation": "Bは新月のAと上弦のCの間です。地球からは細く光る月に見え、明るい部分は半分より小さくなります。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "月の位置",
+    "source": "https://science.nasa.gov/moon/moon-phases/",
+    "figure": {
+      "kind": "diagram",
+      "name": "moon_phases",
+      "caption": "太陽光は右から。北極側から見た月の位置（模式図）"
+    },
+    "question": "図のDの位置にある月は、どちらの形に近いですか。",
+    "correct": "満月に近いふくらんだ月",
+    "wrong": "新月に近い細い月",
+    "explanation": "Dは上弦のCと満月のEの間です。地球から見える明るい部分は半分をこえ、満月に近づいています。",
+    "field": "地学",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "月の位置",
+    "source": "https://science.nasa.gov/moon/moon-phases/",
+    "figure": {
+      "kind": "diagram",
+      "name": "moon_phases",
+      "caption": "太陽光は右から。北極側から見た月の位置（模式図）"
+    },
+    "question": "月が図のFからGへ進む間、地球から見える明るい部分は？",
+    "correct": "小さくなる",
+    "wrong": "大きくなる",
+    "explanation": "満月のEを過ぎた月は、下弦のGへ向かって欠けていきます。FからGでは明るい部分が小さくなります。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "月の位置",
+    "source": "https://science.nasa.gov/moon/moon-phases/",
+    "figure": {
+      "kind": "diagram",
+      "name": "moon_phases",
+      "caption": "太陽光は右から。北極側から見た月の位置（模式図）"
+    },
+    "question": "図のHの月が次にAへ進むと、地球からの見え方はどう変わりますか。",
+    "correct": "明るい部分が減って新月になる",
+    "wrong": "明るい部分が増えて満月になる",
+    "explanation": "Hは下弦のGと新月のAの間です。太陽側のAへ近づくにつれ、地球から見える明るい部分が減ります。",
+    "field": "地学",
+    "difficulty": 2,
+    "model": false
+  },
+  {
+    "topic": "真空と波",
+    "source": "https://science.nasa.gov/ems/02_anatomy/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "周囲の環境",
+        "音",
+        "光"
+      ],
+      "rows": [
+        [
+          "空気がある",
+          "伝わる",
+          "伝わる"
+        ],
+        [
+          "真空",
+          "伝わらない",
+          "伝わる"
+        ]
+      ],
+      "caption": "離れた相手へ周囲の空間を通して届く場合"
+    },
+    "question": "宇宙船の外で離れた相手に声を届けるとき、通信機器が必要なのは？",
+    "correct": "周囲の真空を音が伝わらないため",
+    "wrong": "真空では光も電波も進めないため",
+    "explanation": "音は空気などの物質の振動として伝わります。宇宙船の外では電波などで信号を送り、受信機で音に変えます。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "真空と波",
+    "source": "https://science.nasa.gov/ems/02_anatomy/",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "周囲の環境",
+        "音",
+        "光"
+      ],
+      "rows": [
+        [
+          "空気がある",
+          "伝わる",
+          "伝わる"
+        ],
+        [
+          "真空",
+          "伝わらない",
+          "伝わる"
+        ]
+      ],
+      "caption": "離れた相手へ周囲の空間を通して届く場合"
+    },
+    "question": "太陽と地球の間に空気がほとんどなくても、太陽が見えるのは？",
+    "correct": "光は真空中も伝わるため",
+    "wrong": "光には必ず空気が必要なため",
+    "explanation": "音と違い、光は真空中を伝わります。太陽からの光は、空気のほとんどない宇宙空間を進んで地球へ届きます。",
+    "field": "物理",
+    "difficulty": 1,
+    "model": false
+  },
+  {
+    "topic": "宇宙船内の運動",
+    "source": "https://iss.jaxa.jp/kiboexp/field/character/microgravity.html",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "状態",
+        "空気",
+        "手を離した物体"
+      ],
+      "rows": [
+        [
+          "地上の室内",
+          "ある",
+          "床へ落ちる"
+        ],
+        [
+          "ISSの船内",
+          "ある",
+          "近くに浮かぶ"
+        ]
+      ],
+      "caption": "物体をそっと手放したときの模式的な比較"
+    },
+    "question": "空気があるISS船内で物体が浮く主な理由は？",
+    "correct": "ISSと物体が一緒に落下しているため",
+    "wrong": "空気が重力を完全に消しているため",
+    "explanation": "ISSも船内の物体も地球の重力を受けて、地球のまわりを落下し続けています。船内からは物体が浮いて見えます。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  },
+  {
+    "topic": "宇宙船内の運動",
+    "source": "https://iss.jaxa.jp/kiboexp/field/character/microgravity.html",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "状態",
+        "空気",
+        "手を離した物体"
+      ],
+      "rows": [
+        [
+          "地上の室内",
+          "ある",
+          "床へ落ちる"
+        ],
+        [
+          "ISSの船内",
+          "ある",
+          "近くに浮かぶ"
+        ]
+      ],
+      "caption": "物体をそっと手放したときの模式的な比較"
+    },
+    "question": "ISS船内で人が浮いているときも、地球からの重力は？",
+    "correct": "はたらいている",
+    "wrong": "完全にゼロになっている",
+    "explanation": "浮いて見えることと、重力がゼロであることは同じではありません。ISSの軌道でも地球の重力がはたらいています。",
+    "field": "物理",
+    "difficulty": 2,
+    "model": true
+  }
+]

@@ -134,15 +134,14 @@ final class SpaceCurveAndNoticeTests: XCTestCase {
         let top = try TestEnv(xp: LevelCalculator.xpThreshold(for: 60))
         XCTAssertEqual(top.model.pendingUpdateNotice(), .spaceCleared)
         top.model.dismissUpdateNotice()
-        XCTAssertFalse(top.model.claimSpaceClear(startLevel: 59), "already told: no surprise celebration")
+        XCTAssertFalse(top.model.claimSpaceClear(), "already told: no surprise celebration")
     }
 
     func testSpaceClearCelebratesOnlyOnce() throws {
         FeatureFlags.testOverride = nil
         let env = try TestEnv(xp: LevelCalculator.xpThreshold(for: 60))
-        XCTAssertFalse(env.model.claimSpaceClear(startLevel: 60), "not crossed in this run")
-        XCTAssertTrue(env.model.claimSpaceClear(startLevel: 59))
-        XCTAssertFalse(env.model.claimSpaceClear(startLevel: 59))
+        XCTAssertTrue(env.model.claimSpaceClear(), "an unclaimed arrival survives into the next run")
+        XCTAssertFalse(env.model.claimSpaceClear())
         env.model.resetProgress()
         XCTAssertNil(env.model.pendingUpdateNotice())
     }

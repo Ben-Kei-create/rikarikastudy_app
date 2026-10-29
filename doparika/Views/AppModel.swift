@@ -10,14 +10,15 @@ final class AppModel {
     var ads: AdManaging = NoopAdManager()
     var adScheduler = AdScheduler()
     /// One-time flags (update notice, space-clear celebration). Cleared by a progress reset.
-    var flags: UserDefaults = .standard
+    let flags: UserDefaults
 
     private(set) var totalXP: Int
     private(set) var unlockedIDs: Set<String>
 
-    init(context: ModelContext, repository: QuestionRepository? = nil) {
+    init(context: ModelContext, repository: QuestionRepository? = nil, flags: UserDefaults = .standard) {
         self.repository = repository ?? QuestionRepository()
         self.store = PlayerProgressStore(context: context)
+        self.flags = flags
         #if DEBUG
         // QA aid: `-debugPlays <n>` raises the finished-plays counter to n (e.g. 9: the next finished run is the 10th).
         let plays = UserDefaults.standard.integer(forKey: "debugPlays")
@@ -35,6 +36,7 @@ final class AppModel {
         #endif
         self.totalXP = store.totalXP
         self.unlockedIDs = Set(store.records().map(\.questionID))
+        excludeNewPlayerFromUpdateNotice()
     }
 
     func reloadFromStore() {
@@ -66,6 +68,13 @@ final class AppModel {
     private static let clearKey = "spaceClearCelebrated"
     static var spaceClearLevel: Int { Stage.sky.config.levels.upperBound }
 
+    /// Decide at launch, before the first answer can make a new installation look like an upgrade.
+    private func excludeNewPlayerFromUpdateNotice() {
+        guard FeatureFlags.availableStages.contains(.sky), flags.object(forKey: Self.noticeKey) == nil,
+              totalXP == 0, store.sessionsCompleted == 0, unlockedIDs.isEmpty else { return }
+        flags.set(true, forKey: Self.noticeKey)
+    }
+
     enum UpdateNotice: Equatable {
         case coming(levelsToGo: Int)    // below Lv.30
         case atEarthEnd(xpToGo: Int)    // Lv.30 reached, space not yet
@@ -78,7 +87,7 @@ final class AppModel {
     func pendingUpdateNotice() -> UpdateNotice? {
         guard FeatureFlags.availableStages.contains(.sky), repository.isPlayable(.sky),
               !flags.bool(forKey: Self.noticeKey) else { return nil }
-        if totalXP == 0 && store.sessionsCompleted == 0 { return nil }
+        if totalXP == 0 && store.sessionsCompleted == 0 && unlockedIDs.isEmpty { return nil }
         let level = levelInfo.level
         if level >= Self.spaceClearLevel { return .spaceCleared }
         if level >= Stage.sky.config.levels.lowerBound { return .spaceOpen }
@@ -94,9 +103,10 @@ final class AppModel {
         flags.set(true, forKey: Self.noticeKey)
     }
 
-    /// True once, when a run takes the player to the top of space (Lv.60).
-    func claimSpaceClear(startLevel: Int) -> Bool {
-        guard startLevel < Self.spaceClearLevel, levelInfo.level >= Self.spaceClearLevel,
+    /// Saved XP is also the pending milestone: leaving before results must not lose the celebration.
+    func claimSpaceClear() -> Bool {
+        guard FeatureFlags.availableStages.contains(.sky), repository.isPlayable(.sky),
+              levelInfo.level >= Self.spaceClearLevel,
               !flags.bool(forKey: Self.clearKey) else { return false }
         flags.set(true, forKey: Self.clearKey)
         return true
@@ -115,6 +125,7 @@ final class AppModel {
         adScheduler.reset()
         store.resetAll()
         reloadFromStore()
+        excludeNewPlayerFromUpdateNotice()
     }
 
     var levelInfo: LevelCalculator.Info { LevelCalculator.info(forXP: totalXP) }
@@ -184,6 +195,14 @@ final class AppModel {
         var picked = QuestionSelector.select(all: repository.questions(for: stage), history: history,
                                              currentLevel: levelInfo.level, size: length, fallback: fallback)
         #if DEBUG
+        // Deterministic content QA: requested questions lead the run, without changing release selection.
+        if let ids = UserDefaults.standard.string(forKey: "debugQuestionIDs") {
+            let own = Dictionary(uniqueKeysWithValues: repository.questions(for: stage).map { ($0.id, $0) })
+            var seen = Set<String>()
+            let front = ids.split(separator: ",").map(String.init).compactMap { own[$0] }
+                .filter { seen.insert($0.id).inserted }
+            picked = Array((front + picked.filter { !seen.contains($0.id) }).prefix(length))
+        }
         // QA aid: `-debugCorrectIsA YES` always makes choice A the right one, so UI tests can answer correctly.
         if UserDefaults.standard.bool(forKey: "debugCorrectIsA") {
             picked = picked.map { q in
