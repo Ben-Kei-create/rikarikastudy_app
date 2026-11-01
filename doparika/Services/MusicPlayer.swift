@@ -8,7 +8,7 @@ final class MusicPlayer {
     enum Track: String, CaseIterable {
         case home = "bgm_home"
         case earth = "bgm_earth", earth2 = "bgm_earth2"
-        case space1 = "bgm_space1", space2 = "bgm_space2"   // space stage (not wired yet)
+        case space1 = "bgm_space1", space2 = "bgm_space2"
 
         /// The earth stage alternates between its two tracks from run to run.
         static var earthStage: [Track] { [.earth, .earth2] }

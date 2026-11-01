@@ -5,6 +5,8 @@ import CoreGraphics
 /// section positions, scroll distance, or the motion controller's coordinate system.
 @MainActor
 enum WorldSectionLayout {
+    static let sectionAspect: Double = 3
+    static let overlapFraction: Double = 0.12
     static func frame(index: Int, position: Double, width: Double,
                       sectionHeight height: Double, overlap: Double, displayScale: Double) -> CGRect {
         let scale = max(displayScale, 1)

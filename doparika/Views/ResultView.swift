@@ -12,6 +12,7 @@ struct ResultView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var shown = false
     @State private var spaceCleared = false
+    @State private var seaCleared = false
 
     /// A stage that opened because of this run (e.g. space at Lv.31).
     private var newlyOpenedStage: Stage? {
@@ -66,7 +67,7 @@ struct ResultView: View {
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("ランク \(rank.letter)")
             .accessibilityIdentifier("rank")
-            if spaceCleared {
+            if spaceCleared && !seaCleared {
                 VStack(spacing: 4) {
                     Text("宇宙ステージ クリア！").font(.mplus(.title3, .black)).foregroundStyle(.white)
                         .shadow(color: .black, radius: 3)
@@ -75,6 +76,18 @@ struct ResultView: View {
                 }
                 .multilineTextAlignment(.center)
                 .accessibilityIdentifier("space-clear")
+            }
+            if seaCleared {
+                VStack(spacing: 4) {
+                    Text("深海ステージ クリア！").font(.mplus(.title3, .black)).foregroundStyle(.white)
+                    Text("Lv.\(AppModel.seaClearLevel) 到達。地球・宇宙・深海を踏破しました！")
+                        .font(.mplus(.caption, .bold)).foregroundStyle(.white.opacity(0.9))
+                    Text("これからも、好きなステージで学習を続けられます。")
+                        .font(.mplus(.caption)).foregroundStyle(.white.opacity(0.9))
+                }
+                .shadow(color: .black, radius: 3)
+                .multilineTextAlignment(.center)
+                .accessibilityIdentifier("sea-clear")
             }
             if let stage = newlyOpenedStage {
                 stageUnlockBanner(stage)
@@ -92,7 +105,7 @@ struct ResultView: View {
                 Divider()
                 Text("獲得XP").font(.mplus(.caption, .bold))
                 Text("+\(engine.earnedXP)").font(.mplus(fixed: 30, .black))
-                    .foregroundStyle(Theme.ember)
+                    .foregroundStyle(Theme.emberDark)
                 HStack {
                     Text("最大コンボ").font(.mplus(.caption, .bold))
                     Spacer()
@@ -123,6 +136,7 @@ struct ResultView: View {
         .scrollBounceBehavior(.basedOnSize)
         .onAppear {
             if !spaceCleared { spaceCleared = model.claimSpaceClear() }
+            if !seaCleared { seaCleared = model.claimSeaClear() }
             guard animate else { shown = true; return }
             withAnimation(.spring(response: 0.55, dampingFraction: 0.55).delay(0.25)) { shown = true }
         }

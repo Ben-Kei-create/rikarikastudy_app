@@ -1,11 +1,9 @@
 import Foundation
 
-/// Release switches: which stages this build ships. Release 1 shipped Earth only; the next release adds
-/// space (宇宙, Lv.31-60); the deep sea (深海, Lv.61-100) is implemented but still hidden.
+/// This release includes Earth, space and the deep sea (Lv.1-100).
 enum FeatureFlags {
-    /// To ship the deep sea later, add `.sea` here (nothing else is needed): the level cap, stage list,
-    /// stage select and collection tabs all follow this list.
-    static let shippedStages: [Stage] = [.mountain, .sky]
+    /// The level cap, stage list, stage select and collection tabs follow this list.
+    static let shippedStages: [Stage] = [.mountain, .sky, .sea]
 
     /// Tests force the stage list: true = every stage, false = Earth only; nil = follow `shippedStages`.
     static var testOverride: Bool?

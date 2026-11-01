@@ -4,6 +4,22 @@ import SwiftUI
 
 @MainActor
 final class FontAndTouchTests: XCTestCase {
+    func testEarnedXPTextHasContrastOnTheTranslucentResultPanel() {
+        func components(_ color: Color) -> [Double] {
+            var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+            XCTAssertTrue(UIColor(color).getRed(&r, green: &g, blue: &b, alpha: &a))
+            return [Double(r), Double(g), Double(b)]
+        }
+        func luminance(_ rgb: [Double]) -> Double {
+            let linear = rgb.map { $0 <= 0.04045 ? $0 / 12.92 : pow(($0 + 0.055) / 1.055, 2.4) }
+            return zip(linear, [0.2126, 0.7152, 0.0722]).reduce(0) { $0 + $1.0 * $1.1 }
+        }
+        let text = luminance(components(Theme.emberDark))
+        // Even with a black scene behind the panel's 92% parchment fill, the text remains distinct.
+        let darkestPanel = luminance(components(Theme.parchment).map { $0 * 0.92 })
+        XCTAssertGreaterThanOrEqual((darkestPanel + 0.05) / (text + 0.05), 4.5)
+    }
+
     func testBundledFontsLoadUnderTheirPostScriptNames() {
         for w: Font.Weight in [.regular, .bold, .black] {
             let name = AppFont.postScriptName(for: w)

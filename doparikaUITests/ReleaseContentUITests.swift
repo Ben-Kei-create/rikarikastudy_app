@@ -6,6 +6,19 @@ final class ReleaseContentUITests: XCTestCase {
     private func launch(ids: [String], large: Bool = false, xp: Int = 13220,
                         allStages: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
+        // A previous test may have reached Lv.100; debugXP deliberately never lowers saved XP.
+        app.launchArguments = ["-debugNoAds", "YES", "-settings.effects", "NO"]
+        app.launch()
+        if app.alerts.firstMatch.waitForExistence(timeout: 2) { app.alerts.firstMatch.buttons["OK"].tap() }
+        app.buttons["せってい"].tap()
+        let reset = app.buttons["進行状況を初期化"]
+        for _ in 0..<5 {
+            if reset.exists && reset.isHittable { break }
+            app.swipeUp()
+        }
+        reset.tap()
+        app.buttons["初期化する"].tap()
+        app.terminate()
         app.launchArguments = ["-debugNoAds", "YES", "-debugXP", String(xp), "-debugCorrectIsA", "YES",
                                "-debugStages", allStages ? "YES" : "NO",
                                "-debugQuestionIDs", ids.joined(separator: ","),

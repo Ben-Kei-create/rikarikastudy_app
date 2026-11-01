@@ -23,7 +23,7 @@ final class ReleaseRegressionTests: XCTestCase {
         // This store already existed before the update, but has no XP or finished sessions.
         let flags = UserDefaults(suiteName: "legacy-flags-\(UUID().uuidString)")!
         let upgraded = AppModel(context: env.container.mainContext, flags: flags)
-        XCTAssertEqual(upgraded.pendingUpdateNotice(), .coming(levelsToGo: 30))
+        XCTAssertEqual(upgraded.pendingUpdateNotice(), .seaComing(levelsToGo: 60))
         upgraded.dismissUpdateNotice()
         let reopened = AppModel(context: env.container.mainContext, flags: flags)
         XCTAssertNil(reopened.pendingUpdateNotice())
@@ -31,7 +31,7 @@ final class ReleaseRegressionTests: XCTestCase {
 
     func testResetDoesNotCreateAnotherUpdateNotice() throws {
         let env = try TestEnv(xp: 15000)
-        XCTAssertEqual(env.model.pendingUpdateNotice(), .spaceOpen)
+        XCTAssertEqual(env.model.pendingUpdateNotice(), .seaComing(levelsToGo: 18))
         env.model.resetProgress()
         env.model.record(question: env.model.repository.questions(for: .mountain)[0], correct: true)
         env.model.finishSession()

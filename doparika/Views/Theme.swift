@@ -5,6 +5,7 @@ enum Theme {
     static let parchmentDark = Color(red: 0.86, green: 0.78, blue: 0.62)
     static let ink = Color(red: 0.24, green: 0.15, blue: 0.09)
     static let ember = Color(red: 1.0, green: 0.62, blue: 0.16)
+    static let emberDark = Color(red: 0.55, green: 0.27, blue: 0)
     /// Darker variants for text on the parchment panels (the bright ones are for fills).
     static let goodDark = Color(red: 0.05, green: 0.42, blue: 0.14)
     static let badDark = Color(red: 0.70, green: 0.10, blue: 0.08)

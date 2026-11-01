@@ -2,22 +2,22 @@ import XCTest
 import UIKit
 @testable import doparika
 
-/// 宇宙 / 深海: implemented, but hidden until the release-2 flag is on.
+/// Public stage configuration, progression, resources and replay behavior.
 @MainActor
 final class StageTests: XCTestCase {
     override func tearDown() { FeatureFlags.testOverride = nil }
 
     // MARK: release 1 (flag off)
 
-    func testThisReleaseShipsEarthAndSpaceButNotTheDeepSea() {
+    func testThisReleaseShipsAllThreeStages() {
         FeatureFlags.testOverride = nil
-        XCTAssertEqual(FeatureFlags.shippedStages, [.mountain, .sky])
-        XCTAssertEqual(FeatureFlags.availableStages, [.mountain, .sky])
-        XCTAssertFalse(FeatureFlags.availableStages.contains(.sea), "the deep sea stays hidden")
-        XCTAssertEqual(LevelCalculator.maxLevel, 60)
+        XCTAssertEqual(FeatureFlags.shippedStages, Stage.allCases)
+        XCTAssertEqual(FeatureFlags.availableStages, Stage.allCases)
+        XCTAssertTrue(FeatureFlags.availableStages.contains(.sea))
+        XCTAssertEqual(LevelCalculator.maxLevel, 100)
     }
 
-    func testSpaceOpensAtLevel31AndTheCapIs60() throws {
+    func testSpaceOpensAtLevel31AndTheCapIs100() throws {
         FeatureFlags.testOverride = nil
         let at30 = try TestEnv(xp: LevelCalculator.xpThreshold(for: 30))
         XCTAssertEqual(at30.model.unlockedStages, [.mountain])
@@ -25,8 +25,8 @@ final class StageTests: XCTestCase {
         XCTAssertEqual(at31.model.currentStage, .sky)
         XCTAssertEqual(at31.model.unlockedStages, [.mountain, .sky])
         let beyond = try TestEnv(xp: 10_000_000)
-        XCTAssertEqual(beyond.model.levelInfo.level, 60)
-        XCTAssertEqual(beyond.model.currentStage, .sky, "never into the hidden deep sea")
+        XCTAssertEqual(beyond.model.levelInfo.level, 100)
+        XCTAssertEqual(beyond.model.currentStage, .sea)
         XCTAssertTrue(beyond.model.levelInfo.isMax)
     }
 

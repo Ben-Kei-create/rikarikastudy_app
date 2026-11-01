@@ -12,11 +12,14 @@ enum LevelCalculator {
 
     /// Lv.31...60 (space) cost this much each: 29 levels = 290 correct answers, within reach of the space bank.
     static let spaceXPPerLevel = 200
+    static let deepSeaXPPerLevel = 200
 
     /// XP needed to go from `level` to `level + 1`. Earth is tuned so Lv.30 takes roughly 600 correct
-    /// answers (20 XP each): about two thirds of the ~900 questions. Space is a flat 200 per level.
+    /// answers (20 XP each): about two thirds of the ~900 questions. Space and the deep sea cost 200 per level.
     static func xpToNext(from level: Int) -> Int {
         if (31..<60).contains(level) { return spaceXPPerLevel }
+        // Includes the Lv.60 -> 61 handoff, so opening the deep sea also costs ten normal answers.
+        if (60..<100).contains(level) { return deepSeaXPPerLevel }
         return 240 + 12 * (level - 1)
     }
 

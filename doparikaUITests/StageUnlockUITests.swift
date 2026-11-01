@@ -10,6 +10,7 @@ final class StageUnlockUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["-debugNoAds", "YES", "-settings.bgm", "NO", "-settings.sfx", "NO", "-settings.effects", "NO", "-settings.haptics", "NO"]
         app.launch()
+        if app.alerts.firstMatch.waitForExistence(timeout: 2) { app.alerts.firstMatch.buttons["OK"].tap() }
         XCTAssertTrue(app.buttons["せってい"].waitForExistence(timeout: 8))
         app.buttons["せってい"].tap()
         let reset = app.buttons["進行状況を初期化"]
@@ -59,8 +60,8 @@ final class StageUnlockUITests: XCTestCase {
         XCTAssertTrue(app.buttons["stage-sky"].isEnabled)
     }
 
-    /// Lv.59 -> Lv.60 is the end of the shipped game: the cap is shown and the run still completes.
-    func testReachingLevel60ShowsTheTopLevel() {
+    /// Finishing space celebrates Lv.60, while the newly shipped deep sea keeps progress open.
+    func testReachingLevel60CelebratesSpaceWithoutCappingProgress() {
         resetProgress()
         let app = XCUIApplication()
         // 10 XP below the Lv.60 threshold (18,220).
@@ -71,16 +72,16 @@ final class StageUnlockUITests: XCTestCase {
         var n = 0
         while !app.buttons["もう一度挑戦"].exists && n < 30 {
             n += 1
-            let a = app.buttons.matching(NSPredicate(format: "label CONTAINS 'A'")).firstMatch
+            let a = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", n == 1 ? "A" : "B")).firstMatch
             XCTAssertTrue(a.waitForExistence(timeout: 6)); a.tap()
             let next = app.buttons.matching(NSPredicate(format: "label == '次の問題へ' OR label == '結果を見る'")).firstMatch
             XCTAssertTrue(next.waitForExistence(timeout: 6)); next.tap()
         }
         XCTAssertTrue(app.buttons["もう一度挑戦"].waitForExistence(timeout: 6))
         XCTAssertTrue(app.staticTexts["Lv.60"].exists)
-        XCTAssertTrue(app.staticTexts["最高レベルです!"].exists)
+        XCTAssertFalse(app.staticTexts["最高レベルです!"].exists)
         XCTAssertTrue(app.descendants(matching: .any)["space-clear"].exists, "arrival celebrates on the result screen")
-        XCTAssertFalse(app.buttons["go-new-stage"].exists, "no further stage is shipped")
+        XCTAssertFalse(app.buttons["go-new-stage"].exists, "deep sea opens at Lv.61, not Lv.60")
     }
 
     func testSpaceStageIsPlayableFromLevel35() {
@@ -97,5 +98,85 @@ final class StageUnlockUITests: XCTestCase {
         XCTAssertTrue(figure.waitForExistence(timeout: 4), "the first space question carries a figure")
         let a = app.buttons.matching(NSPredicate(format: "label CONTAINS 'A'")).firstMatch
         XCTAssertTrue(a.isHittable)
+    }
+
+    func testSavedSpacePlayerSeesDeepSeaUpdateOnlyOnce() {
+        resetProgress()
+        let app = XCUIApplication()
+        let base = ["-debugNoAds", "YES", "-debugXP", "20000", "-settings.effects", "NO"]
+        app.launchArguments = base + ["-spaceUpdateNoticeSeen", "YES", "-seaUpdateNoticeSeen", "NO"]
+        app.launch()
+        let alert = app.alerts["深海ステージが登場！"]
+        XCTAssertTrue(alert.waitForExistence(timeout: 5))
+        XCTAssertTrue(alert.staticTexts.matching(NSPredicate(format: "label CONTAINS 'XP'")).firstMatch.exists)
+        let image = XCTAttachment(screenshot: app.screenshot())
+        image.name = "deep-sea-update-notice"; image.lifetime = .keepAlways; add(image)
+        alert.buttons["OK"].tap()
+        app.terminate()
+        // Remove the argument override so the flag written by OK is read from saved preferences.
+        app.launchArguments = base
+        app.launch()
+        XCTAssertFalse(app.alerts.firstMatch.waitForExistence(timeout: 2))
+        XCTAssertTrue(app.buttons["スタート"].waitForExistence(timeout: 5))
+    }
+
+    func testSpaceRunOpensPublicDeepSeaAndCollectionDefaultsToIt() {
+        resetProgress()
+        let app = XCUIApplication()
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "18410", "-debugCorrectIsA", "YES",
+                               "-settings.effects", "NO", "-settings.bgm", "NO", "-settings.sfx", "NO"]
+        app.launch()
+        app.buttons["スタート"].tap()
+        for _ in 0..<20 {
+            let a = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'A'")).firstMatch
+            XCTAssertTrue(a.waitForExistence(timeout: 5)); a.tap()
+            let next = app.buttons.matching(NSPredicate(format: "label == '次の問題へ' OR label == '結果を見る'")).firstMatch
+            XCTAssertTrue(next.waitForExistence(timeout: 5)); next.tap()
+        }
+        let banner = app.descendants(matching: .any)["stage-unlocked"]
+        XCTAssertTrue(banner.waitForExistence(timeout: 5))
+        XCTAssertTrue(banner.label.contains("深海"))
+        let go = app.buttons["go-new-stage"]
+        for _ in 0..<4 { if go.isHittable { break }; app.swipeUp() }
+        XCTAssertTrue(go.isHittable); go.tap()
+        XCTAssertTrue(app.staticTexts["progress"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["progress"].label.hasSuffix("/ 20問"))
+        app.buttons["pause"].tap()
+        app.buttons["ホームへもどる"].tap()
+        app.buttons["コレクション"].tap()
+        let sea = app.segmentedControls.buttons["深海"]
+        XCTAssertTrue(sea.waitForExistence(timeout: 5)); XCTAssertTrue(sea.isSelected)
+        let image = XCTAttachment(screenshot: app.screenshot())
+        image.name = "public-deep-sea-collection"; image.lifetime = .keepAlways; add(image)
+    }
+
+    func testLevel100FinishesTheDeepSeaAndCanRestart() {
+        resetProgress()
+        let app = XCUIApplication()
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "26210", "-debugCorrectIsA", "YES",
+                               "-settings.effects", "NO", "-settings.bgm", "NO", "-settings.sfx", "NO"]
+        app.launch()
+        app.buttons["スタート"].tap()
+        XCTAssertTrue(app.staticTexts["progress"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["progress"].label.hasSuffix("/ 30問"))
+        for _ in 0..<30 {
+            let a = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'A'")).firstMatch
+            XCTAssertTrue(a.waitForExistence(timeout: 5)); a.tap()
+            let next = app.buttons.matching(NSPredicate(format: "label == '次の問題へ' OR label == '結果を見る'")).firstMatch
+            XCTAssertTrue(next.waitForExistence(timeout: 5)); next.tap()
+        }
+        XCTAssertTrue(app.descendants(matching: .any)["sea-clear"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.descendants(matching: .any)["space-clear"].exists,
+                       "the final milestone replaces the older space banner")
+        XCTAssertTrue(app.staticTexts["Lv.100"].exists)
+        XCTAssertTrue(app.staticTexts["最高レベルです!"].exists)
+        XCTAssertFalse(app.buttons["go-new-stage"].exists)
+        let restart = app.buttons["もう一度挑戦"]
+        for _ in 0..<5 { if restart.isHittable { break }; app.swipeUp() }
+        let image = XCTAttachment(screenshot: app.screenshot())
+        image.name = "deep-sea-level-100"; image.lifetime = .keepAlways; add(image)
+        XCTAssertTrue(restart.isHittable); restart.tap()
+        XCTAssertTrue(app.staticTexts["progress"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["progress"].label.hasPrefix("第1問"))
     }
 }

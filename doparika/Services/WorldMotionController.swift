@@ -15,10 +15,10 @@ final class WorldMotionController {
     static let imageCount = 20
     /// The artwork is 1:3, so each image is 3x the screen width tall: art is never cropped at the joins,
     /// whatever the device width. Depths are stored as pt and rescaled if the width changes.
-    static let sectionAspect: Double = 3
+    static let sectionAspect = WorldSectionLayout.sectionAspect
     /// Neighbouring images overlap by this fraction of their height; the overlap is cross-faded,
     /// so the join between two artworks is a soft dissolve instead of a hard edge.
-    static let overlapFraction: Double = 0.12
+    static let overlapFraction = WorldSectionLayout.overlapFraction
     /// Most the world drifts back toward the surface during one question of thinking (pt).
     static let maxThinkingDrift: Double = 320
     /// Drop toward the surface on a wrong answer / time-out (pt).

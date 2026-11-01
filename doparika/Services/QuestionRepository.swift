@@ -10,7 +10,11 @@ final class QuestionRepository {
 
     /// A stage needs at least this many valid questions before it can be played.
     static func minimumQuestions(for stage: Stage) -> Int {
-        stage == .mountain ? QuestionSelector.sessionSize : 20
+        switch stage {
+        case .mountain: return QuestionSelector.sessionSize
+        case .sky: return 20
+        case .sea: return 30  // Lv.81+ needs a complete thirty-question run.
+        }
     }
 
     /// `loader` returns a stage's raw JSON (nil = file missing). The Earth file is mandatory for the app;

@@ -7,6 +7,11 @@ struct CollectionView: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var showStats = false
 
+    init(model: AppModel) {
+        self.model = model
+        _stage = State(initialValue: model.currentStage)
+    }
+
     var body: some View {
         let rows = CollectionService.rows(for: stage, questions: model.repository.questions,
                                           unlockedIDs: model.unlockedIDs)
@@ -17,6 +22,7 @@ struct CollectionView: View {
                     ForEach(FeatureFlags.availableStages, id: \.self) { Text($0.title).tag($0) }
                 }
                 .pickerStyle(.segmented)
+                .environment(\.colorScheme, .light)
                 .padding()
             }
             List(rows) { row in

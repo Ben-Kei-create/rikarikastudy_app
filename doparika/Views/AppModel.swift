@@ -66,13 +66,20 @@ final class AppModel {
 
     private static let noticeKey = "spaceUpdateNoticeSeen"
     private static let clearKey = "spaceClearCelebrated"
+    private static let seaNoticeKey = "seaUpdateNoticeSeen"
+    private static let seaClearKey = "seaClearCelebrated"
     static var spaceClearLevel: Int { Stage.sky.config.levels.upperBound }
+    static var seaClearLevel: Int { Stage.sea.config.levels.upperBound }
 
     /// Decide at launch, before the first answer can make a new installation look like an upgrade.
     private func excludeNewPlayerFromUpdateNotice() {
-        guard FeatureFlags.availableStages.contains(.sky), flags.object(forKey: Self.noticeKey) == nil,
-              totalXP == 0, store.sessionsCompleted == 0, unlockedIDs.isEmpty else { return }
-        flags.set(true, forKey: Self.noticeKey)
+        guard totalXP == 0, store.sessionsCompleted == 0, unlockedIDs.isEmpty else { return }
+        if FeatureFlags.availableStages.contains(.sky), flags.object(forKey: Self.noticeKey) == nil {
+            flags.set(true, forKey: Self.noticeKey)
+        }
+        if FeatureFlags.availableStages.contains(.sea), flags.object(forKey: Self.seaNoticeKey) == nil {
+            flags.set(true, forKey: Self.seaNoticeKey)
+        }
     }
 
     enum UpdateNotice: Equatable {
@@ -80,15 +87,35 @@ final class AppModel {
         case atEarthEnd(xpToGo: Int)    // Lv.30 reached, space not yet
         case spaceOpen                  // already inside space
         case spaceCleared               // already at the top of space
+        case seaComing(levelsToGo: Int)
+        case atSpaceEnd(xpToGo: Int)
+        case seaOpen
+        case seaCleared
+
+        var title: String {
+            switch self {
+            case .seaComing, .atSpaceEnd, .seaOpen, .seaCleared: return "深海ステージが登場！"
+            default: return "宇宙ステージが登場！"
+            }
+        }
     }
 
     /// The "space has arrived" message for a player who had saved progress before this update; nil for new
     /// players and once it has been dismissed.
     func pendingUpdateNotice() -> UpdateNotice? {
-        guard FeatureFlags.availableStages.contains(.sky), repository.isPlayable(.sky),
-              !flags.bool(forKey: Self.noticeKey) else { return nil }
         if totalXP == 0 && store.sessionsCompleted == 0 && unlockedIDs.isEmpty { return nil }
         let level = levelInfo.level
+        if FeatureFlags.availableStages.contains(.sea), repository.isPlayable(.sea),
+           !flags.bool(forKey: Self.seaNoticeKey) {
+            if level >= Self.seaClearLevel { return .seaCleared }
+            if level >= Stage.sea.config.levels.lowerBound { return .seaOpen }
+            if level >= Self.spaceClearLevel {
+                return .atSpaceEnd(xpToGo: LevelCalculator.xpThreshold(for: Stage.sea.config.levels.lowerBound) - totalXP)
+            }
+            return .seaComing(levelsToGo: Stage.sea.config.levels.lowerBound - level)
+        }
+        guard FeatureFlags.availableStages.contains(.sky), repository.isPlayable(.sky),
+              !flags.bool(forKey: Self.noticeKey) else { return nil }
         if level >= Self.spaceClearLevel { return .spaceCleared }
         if level >= Stage.sky.config.levels.lowerBound { return .spaceOpen }
         if level >= Stage.mountain.config.levels.upperBound {
@@ -98,6 +125,12 @@ final class AppModel {
     }
 
     func dismissUpdateNotice() {
+        switch pendingUpdateNotice() {
+        case .seaComing?, .atSpaceEnd?, .seaOpen?, .seaCleared?:
+            flags.set(true, forKey: Self.seaNoticeKey)
+            if levelInfo.level >= Self.seaClearLevel { flags.set(true, forKey: Self.seaClearKey) }
+        default: break
+        }
         // A player who is already at the top of space has been told; no surprise celebration later.
         if levelInfo.level >= Self.spaceClearLevel { flags.set(true, forKey: Self.clearKey) }
         flags.set(true, forKey: Self.noticeKey)
@@ -112,6 +145,14 @@ final class AppModel {
         return true
     }
 
+    func claimSeaClear() -> Bool {
+        guard FeatureFlags.availableStages.contains(.sea), repository.isPlayable(.sea),
+              levelInfo.level >= Self.seaClearLevel,
+              !flags.bool(forKey: Self.seaClearKey) else { return false }
+        flags.set(true, forKey: Self.seaClearKey)
+        return true
+    }
+
     /// Correct / wrong answers per field, from the saved records.
     func subjectStats() -> [SubjectStat] {
         var counts: [String: (correct: Int, wrong: Int)] = [:]
@@ -122,6 +163,8 @@ final class AppModel {
     func resetProgress() {
         flags.removeObject(forKey: Self.noticeKey)
         flags.removeObject(forKey: Self.clearKey)
+        flags.removeObject(forKey: Self.seaNoticeKey)
+        flags.removeObject(forKey: Self.seaClearKey)
         adScheduler.reset()
         store.resetAll()
         reloadFromStore()

@@ -46,7 +46,7 @@ struct HomeView: View {
                             .shadow(color: .black.opacity(0.6), radius: 4, y: 2)
                             .opacity(rest)
                         logo
-                        Text("問題で、世界をうごかす地球アプリ")
+                        Text("問題で、世界をうごかす理科アプリ")
                             .font(.mplus(.footnote, .semibold))
                             .foregroundStyle(.white.opacity(0.85))
                             .opacity(rest)
@@ -93,7 +93,7 @@ struct HomeView: View {
             .accessibilityLabel("せってい")
         }
         .sheet(isPresented: $showSettings) { SettingsView(model: model) }
-        .alert("宇宙ステージが登場！", isPresented: Binding(get: { updateNotice != nil }, set: { _ in })) {
+        .alert(updateNotice?.title ?? "ステージ更新", isPresented: Binding(get: { updateNotice != nil }, set: { _ in })) {
             Button("OK") { model.dismissUpdateNotice(); updateNotice = nil }
         } message: {
             Text(Self.noticeText(updateNotice))
@@ -115,6 +115,10 @@ struct HomeView: View {
         case .atEarthEnd(let xp)?: return "地球ステージを走りきりました！あと \(xp) XP で、宇宙ステージが開きます。"
         case .spaceOpen?: return "Lv.31 に届いているので、宇宙ステージで遊べます。ステージ一覧から選んでください。"
         case .spaceCleared?: return "宇宙ステージも最高レベルに届いています。すごい！"
+        case .seaComing(let levels)?: return "深海ステージを追加しました。Lv.61 から遊べます。あと \(levels) レベルです。これまでのXPとコレクションは引き継いでいます。"
+        case .atSpaceEnd(let xp)?: return "宇宙ステージを走りきりました！あと \(xp) XP で深海が開きます。これまでのXPはそのまま引き継いでいます。"
+        case .seaOpen?: return "保存していたXPを引き継ぎ、深海ステージが遊べるようになりました。ホームのステージ一覧から選べます。"
+        case .seaCleared?: return "保存していたXPを引き継ぎ、Lv.100 に到達しています。地球・宇宙・深海の全ステージで学習を続けられます。"
         case nil: return ""
         }
     }
