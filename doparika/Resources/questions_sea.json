@@ -2712,5 +2712,8687 @@
       ],
       "caption": "模式値・実測ではない"
     }
+  },
+  {
+    "id": "01296",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "Pの質量パーセント濃度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30%"
+      },
+      {
+        "id": "B",
+        "text": "3%"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "3÷100×100＝3%です。分母は、水だけでなく水溶液全体の質量です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "水溶液の質量",
+        "塩類の質量"
+      ],
+      "rows": [
+        [
+          "P",
+          "100g",
+          "3g"
+        ],
+        [
+          "Q",
+          "200g",
+          "6g"
+        ],
+        [
+          "R",
+          "100g",
+          "5g"
+        ]
+      ],
+      "caption": "説明用の模式値"
+    }
+  },
+  {
+    "id": "01297",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "PとQの濃度を比べると？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "同じ"
+      },
+      {
+        "id": "B",
+        "text": "Qが2倍"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "Qは6÷200×100＝3%。塩類と水溶液の質量が両方2倍なので濃度は同じです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "水溶液の質量",
+        "塩類の質量"
+      ],
+      "rows": [
+        [
+          "P",
+          "100g",
+          "3g"
+        ],
+        [
+          "Q",
+          "200g",
+          "6g"
+        ],
+        [
+          "R",
+          "100g",
+          "5g"
+        ]
+      ],
+      "caption": "説明用の模式値"
+    }
+  },
+  {
+    "id": "01298",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "PとRで、同じ質量の水溶液に含まれる塩類が多いのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "R"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "どちらも100gですが、Pは3g、Rは5gの塩類を含みます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "水溶液の質量",
+        "塩類の質量"
+      ],
+      "rows": [
+        [
+          "P",
+          "100g",
+          "3g"
+        ],
+        [
+          "Q",
+          "200g",
+          "6g"
+        ],
+        [
+          "R",
+          "100g",
+          "5g"
+        ]
+      ],
+      "caption": "説明用の模式値"
+    }
+  },
+  {
+    "id": "01299",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "Qに含まれる水だけの質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "194g"
+      },
+      {
+        "id": "B",
+        "text": "206g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水溶液全体200gから塩類6gを引くと、水は194gです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "水溶液の質量",
+        "塩類の質量"
+      ],
+      "rows": [
+        [
+          "P",
+          "100g",
+          "3g"
+        ],
+        [
+          "Q",
+          "200g",
+          "6g"
+        ],
+        [
+          "R",
+          "100g",
+          "5g"
+        ]
+      ],
+      "caption": "説明用の模式値"
+    }
+  },
+  {
+    "id": "01300",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "Pと同じ濃度の水溶液を300g用意すると、塩類は何g？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "9g"
+      },
+      {
+        "id": "B",
+        "text": "3g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "3%の300gなので、300×0.03＝9gの塩類が含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "水溶液の質量",
+        "塩類の質量"
+      ],
+      "rows": [
+        [
+          "P",
+          "100g",
+          "3g"
+        ],
+        [
+          "Q",
+          "200g",
+          "6g"
+        ],
+        [
+          "R",
+          "100g",
+          "5g"
+        ]
+      ],
+      "caption": "説明用の模式値"
+    }
+  },
+  {
+    "id": "01301",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "Pをよく混ぜて半分取り出すと、取り出した液の濃度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3%"
+      },
+      {
+        "id": "B",
+        "text": "1.5%"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "均一な水溶液なら、取り出す量が半分でも濃度は変わりません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "水溶液の質量",
+        "塩類の質量"
+      ],
+      "rows": [
+        [
+          "P",
+          "100g",
+          "3g"
+        ],
+        [
+          "Q",
+          "200g",
+          "6g"
+        ],
+        [
+          "R",
+          "100g",
+          "5g"
+        ]
+      ],
+      "caption": "説明用の模式値"
+    }
+  },
+  {
+    "id": "01302",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "元の液にPを行うと、液全体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "200g"
+      },
+      {
+        "id": "B",
+        "text": "104g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "元の100gに水100gを加えるので、全体は200gです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "操作",
+        "加える・失うもの"
+      ],
+      "rows": [
+        [
+          "P",
+          "水100gを加える"
+        ],
+        [
+          "Q",
+          "水50gが蒸発"
+        ]
+      ],
+      "caption": "元の液100g・塩類4g。塩類は残る"
+    }
+  },
+  {
+    "id": "01303",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "Pの後、液に含まれる塩類の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8g"
+      },
+      {
+        "id": "B",
+        "text": "4g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水だけを加えても、塩類の量は4gのままです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "操作",
+        "加える・失うもの"
+      ],
+      "rows": [
+        [
+          "P",
+          "水100gを加える"
+        ],
+        [
+          "Q",
+          "水50gが蒸発"
+        ]
+      ],
+      "caption": "元の液100g・塩類4g。塩類は残る"
+    }
+  },
+  {
+    "id": "01304",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "水だけを100g加えた後、濃度は元の何倍？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2倍"
+      },
+      {
+        "id": "B",
+        "text": "半分"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "塩類の量は同じで、液全体が100gから200gへ2倍になるため、濃度は半分です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "操作",
+        "加える・失うもの"
+      ],
+      "rows": [
+        [
+          "P",
+          "水100gを加える"
+        ],
+        [
+          "Q",
+          "水50gが蒸発"
+        ]
+      ],
+      "caption": "元の液100g・塩類4g。塩類は残る"
+    }
+  },
+  {
+    "id": "01305",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "元の液にQだけを行うと、残る液の濃度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2%"
+      },
+      {
+        "id": "B",
+        "text": "8%"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "液は50gになり、塩類4gが残ります。4÷50×100＝8%です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "操作",
+        "加える・失うもの"
+      ],
+      "rows": [
+        [
+          "P",
+          "水100gを加える"
+        ],
+        [
+          "Q",
+          "水50gが蒸発"
+        ]
+      ],
+      "caption": "元の液100g・塩類4g。塩類は残る"
+    }
+  },
+  {
+    "id": "01306",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "河口で海水に川の水が混ざると、一般に塩分はどうなる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "低くなる"
+      },
+      {
+        "id": "B",
+        "text": "高くなる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "塩類の少ない川の水が混ざると、海水は薄まります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "操作",
+        "加える・失うもの"
+      ],
+      "rows": [
+        [
+          "P",
+          "水100gを加える"
+        ],
+        [
+          "Q",
+          "水50gが蒸発"
+        ]
+      ],
+      "caption": "元の液100g・塩類4g。塩類は残る"
+    }
+  },
+  {
+    "id": "01307",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "雨のない海域で水だけの蒸発が進むと、残る海水の塩分は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "高くなる"
+      },
+      {
+        "id": "B",
+        "text": "低くなる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "塩類を残して水が失われるため、残る海水の塩分は高くなる方向に変わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "操作",
+        "加える・失うもの"
+      ],
+      "rows": [
+        [
+          "P",
+          "水100gを加える"
+        ],
+        [
+          "Q",
+          "水50gが蒸発"
+        ]
+      ],
+      "caption": "元の液100g・塩類4g。塩類は残る"
+    }
+  },
+  {
+    "id": "01308",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "同じ体積なら最も質量が大きい水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "R"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "質量＝密度×体積です。同じ体積では、密度が最大のRが最も重くなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水",
+        "密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "P",
+          "1.020"
+        ],
+        [
+          "Q",
+          "1.025"
+        ],
+        [
+          "R",
+          "1.028"
+        ]
+      ],
+      "caption": "同じ圧力での模式値"
+    }
+  },
+  {
+    "id": "01309",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "3種類を静かに重ね、混ざらないとすると、一番下になるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "R"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "密度の大きい水ほど下に入り、安定した重なりになります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水",
+        "密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "P",
+          "1.020"
+        ],
+        [
+          "Q",
+          "1.025"
+        ],
+        [
+          "R",
+          "1.028"
+        ]
+      ],
+      "caption": "同じ圧力での模式値"
+    }
+  },
+  {
+    "id": "01310",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "PとQのうち、密度が小さいのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Q"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "Pは1.020、Qは1.025g/cm³です。小数点以下の桁をそろえて比べます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水",
+        "密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "P",
+          "1.020"
+        ],
+        [
+          "Q",
+          "1.025"
+        ],
+        [
+          "R",
+          "1.028"
+        ]
+      ],
+      "caption": "同じ圧力での模式値"
+    }
+  },
+  {
+    "id": "01311",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "Qを100cm³取ったときの質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "102.5g"
+      },
+      {
+        "id": "B",
+        "text": "10.25g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "1.025×100＝102.5gです。体積と密度から質量を求められます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水",
+        "密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "P",
+          "1.020"
+        ],
+        [
+          "Q",
+          "1.025"
+        ],
+        [
+          "R",
+          "1.028"
+        ]
+      ],
+      "caption": "同じ圧力での模式値"
+    }
+  },
+  {
+    "id": "01312",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "同じ圧力・塩分の通常の海水を冷やすと、一般に密度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大きくなる"
+      },
+      {
+        "id": "B",
+        "text": "小さくなる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "通常の海水は冷えると密度が大きくなります。真水の4℃付近の性質とは区別します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水",
+        "密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "P",
+          "1.020"
+        ],
+        [
+          "Q",
+          "1.025"
+        ],
+        [
+          "R",
+          "1.028"
+        ]
+      ],
+      "caption": "同じ圧力での模式値"
+    }
+  },
+  {
+    "id": "01313",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海水の密度を比べるとき、温度と一緒に確かめるものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "観測船の色だけ"
+      },
+      {
+        "id": "B",
+        "text": "塩分と圧力"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海水の密度は温度だけでなく、塩分や圧力にも左右されます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水",
+        "密度(g/cm³)"
+      ],
+      "rows": [
+        [
+          "P",
+          "1.020"
+        ],
+        [
+          "Q",
+          "1.025"
+        ],
+        [
+          "R",
+          "1.028"
+        ]
+      ],
+      "caption": "同じ圧力での模式値"
+    }
+  },
+  {
+    "id": "01314",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "Pにかかる内外の圧力差による力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "100N"
+      },
+      {
+        "id": "B",
+        "text": "1000N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "100000×0.01＝1000Nです。Paは1m²あたりのNを表します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "窓",
+        "面積"
+      ],
+      "rows": [
+        [
+          "P",
+          "0.01m²"
+        ],
+        [
+          "Q",
+          "0.02m²"
+        ]
+      ],
+      "caption": "内外の圧力差100000Pa。力＝圧力差×面積"
+    }
+  },
+  {
+    "id": "01315",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "同じ圧力差で、Qにかかる力はPの何倍？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2倍"
+      },
+      {
+        "id": "B",
+        "text": "半分"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "Qの面積はPの2倍です。圧力差が同じなら、面積に比例して力も2倍です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "窓",
+        "面積"
+      ],
+      "rows": [
+        [
+          "P",
+          "0.01m²"
+        ],
+        [
+          "Q",
+          "0.02m²"
+        ]
+      ],
+      "caption": "内外の圧力差100000Pa。力＝圧力差×面積"
+    }
+  },
+  {
+    "id": "01316",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "同じ窓で圧力差が2倍になると、力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2倍"
+      },
+      {
+        "id": "B",
+        "text": "変わらない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "面積が一定なら、力は圧力差に比例します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "窓",
+        "面積"
+      ],
+      "rows": [
+        [
+          "P",
+          "0.01m²"
+        ],
+        [
+          "Q",
+          "0.02m²"
+        ]
+      ],
+      "caption": "内外の圧力差100000Pa。力＝圧力差×面積"
+    }
+  },
+  {
+    "id": "01317",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "窓への正味の力を考えるとき、外の圧力だけでなく必要なのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "窓の材質だけ"
+      },
+      {
+        "id": "B",
+        "text": "内側の圧力"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "内側からも圧力がかかります。正味の力には、内外の圧力差を使います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "窓",
+        "面積"
+      ],
+      "rows": [
+        [
+          "P",
+          "0.01m²"
+        ],
+        [
+          "Q",
+          "0.02m²"
+        ]
+      ],
+      "caption": "内外の圧力差100000Pa。力＝圧力差×面積"
+    }
+  },
+  {
+    "id": "01318",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "深海の耐圧容器に球形が使われる理由の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水圧がなくなる"
+      },
+      {
+        "id": "B",
+        "text": "外圧を分散しやすい"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "球形は外からの圧力に耐える設計に適しています。形を変えても水圧自体はなくなりません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "窓",
+        "面積"
+      ],
+      "rows": [
+        [
+          "P",
+          "0.01m²"
+        ],
+        [
+          "Q",
+          "0.02m²"
+        ]
+      ],
+      "caption": "内外の圧力差100000Pa。力＝圧力差×面積"
+    }
+  },
+  {
+    "id": "01319",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "同じ深さの小さな窓と大きな窓。面積が違うだけで外の水圧は変わる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大きい窓だけ水圧が高い"
+      },
+      {
+        "id": "B",
+        "text": "変わらない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水圧は深さなどで決まります。同じ圧力でも、広い面には大きい力がかかります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "窓",
+        "面積"
+      ],
+      "rows": [
+        [
+          "P",
+          "0.01m²"
+        ],
+        [
+          "Q",
+          "0.02m²"
+        ]
+      ],
+      "caption": "内外の圧力差100000Pa。力＝圧力差×面積"
+    }
+  },
+  {
+    "id": "01320",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "放した直後、Pにはたらく合力の向きは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "下向き"
+      },
+      {
+        "id": "B",
+        "text": "上向き"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "浮力12Nが重力10Nを上回るので、合力は上向き2Nです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "物体",
+        "下向きの重力",
+        "上向きの浮力"
+      ],
+      "rows": [
+        [
+          "P",
+          "10N",
+          "12N"
+        ],
+        [
+          "Q",
+          "10N",
+          "10N"
+        ],
+        [
+          "R",
+          "10N",
+          "8N"
+        ]
+      ],
+      "caption": "静止から放す瞬間。他の力を無視"
+    }
+  },
+  {
+    "id": "01321",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "Qの重力と浮力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "つり合っている"
+      },
+      {
+        "id": "B",
+        "text": "下向きに2N余る"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "重力も浮力も10Nで反対向きなので、合力は0Nです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "物体",
+        "下向きの重力",
+        "上向きの浮力"
+      ],
+      "rows": [
+        [
+          "P",
+          "10N",
+          "12N"
+        ],
+        [
+          "Q",
+          "10N",
+          "10N"
+        ],
+        [
+          "R",
+          "10N",
+          "8N"
+        ]
+      ],
+      "caption": "静止から放す瞬間。他の力を無視"
+    }
+  },
+  {
+    "id": "01322",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "Rを放した直後の合力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "上向き2N"
+      },
+      {
+        "id": "B",
+        "text": "下向き2N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "重力10Nから浮力8Nを引くと、下向きに2Nです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "物体",
+        "下向きの重力",
+        "上向きの浮力"
+      ],
+      "rows": [
+        [
+          "P",
+          "10N",
+          "12N"
+        ],
+        [
+          "Q",
+          "10N",
+          "10N"
+        ],
+        [
+          "R",
+          "10N",
+          "8N"
+        ]
+      ],
+      "caption": "静止から放す瞬間。他の力を無視"
+    }
+  },
+  {
+    "id": "01323",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "完全に水中にある硬い物体の体積を増やすと、押しのける水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "増える"
+      },
+      {
+        "id": "B",
+        "text": "減る"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "完全に水中なら、物体の体積だけ水を押しのけます。体積が増えると浮力も増えます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "物体",
+        "下向きの重力",
+        "上向きの浮力"
+      ],
+      "rows": [
+        [
+          "P",
+          "10N",
+          "12N"
+        ],
+        [
+          "Q",
+          "10N",
+          "10N"
+        ],
+        [
+          "R",
+          "10N",
+          "8N"
+        ]
+      ],
+      "caption": "静止から放す瞬間。他の力を無視"
+    }
+  },
+  {
+    "id": "01324",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "船が水に浮いて静止しているとき、浮力の大きさは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "船の重力より常に大きい"
+      },
+      {
+        "id": "B",
+        "text": "船全体の重力と等しい"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "他の鉛直方向の力がなければ、浮力と船全体の重力がつり合います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "物体",
+        "下向きの重力",
+        "上向きの浮力"
+      ],
+      "rows": [
+        [
+          "P",
+          "10N",
+          "12N"
+        ],
+        [
+          "Q",
+          "10N",
+          "10N"
+        ],
+        [
+          "R",
+          "10N",
+          "8N"
+        ]
+      ],
+      "caption": "静止から放す瞬間。他の力を無視"
+    }
+  },
+  {
+    "id": "01325",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "同じ硬い物体を完全に沈める。真水より密度の大きい液では浮力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "小さい"
+      },
+      {
+        "id": "B",
+        "text": "大きい"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "同じ体積を押しのけても、密度の大きい液の方が押しのけた液の重さは大きくなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "物体",
+        "下向きの重力",
+        "上向きの浮力"
+      ],
+      "rows": [
+        [
+          "P",
+          "10N",
+          "12N"
+        ],
+        [
+          "Q",
+          "10N",
+          "10N"
+        ],
+        [
+          "R",
+          "10N",
+          "8N"
+        ]
+      ],
+      "caption": "静止から放す瞬間。他の力を無視"
+    }
+  },
+  {
+    "id": "01326",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "Pの海底までの深さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "1500m"
+      },
+      {
+        "id": "B",
+        "text": "3000m"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "音は往復で3000m進みます。片道の深さは1500×2÷2＝1500mです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "音の往復時間"
+      ],
+      "rows": [
+        [
+          "P",
+          "2秒"
+        ],
+        [
+          "Q",
+          "4秒"
+        ],
+        [
+          "R",
+          "6秒"
+        ]
+      ],
+      "caption": "音速1500m/秒。真下へ往復する例"
+    }
+  },
+  {
+    "id": "01327",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "Qで音速を1600m/秒に変えて計算すると、往復4秒に対応する深さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3200m"
+      },
+      {
+        "id": "B",
+        "text": "3000m"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "1600×4÷2＝3200mです。元の1500m/秒を使う場合とは求まる深さが変わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "音の往復時間"
+      ],
+      "rows": [
+        [
+          "P",
+          "2秒"
+        ],
+        [
+          "Q",
+          "4秒"
+        ],
+        [
+          "R",
+          "6秒"
+        ]
+      ],
+      "caption": "音速1500m/秒。真下へ往復する例"
+    }
+  },
+  {
+    "id": "01328",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "RとPの深さの差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3000m"
+      },
+      {
+        "id": "B",
+        "text": "6000m"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "Rは4500m、Pは1500mなので、深さの差は3000mです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "音の往復時間"
+      ],
+      "rows": [
+        [
+          "P",
+          "2秒"
+        ],
+        [
+          "Q",
+          "4秒"
+        ],
+        [
+          "R",
+          "6秒"
+        ]
+      ],
+      "caption": "音速1500m/秒。真下へ往復する例"
+    }
+  },
+  {
+    "id": "01329",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "同じ音速なら、往復時間が長いほど海底までの距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "短い"
+      },
+      {
+        "id": "B",
+        "text": "長い"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝音速×往復時間÷2です。同じ音速なら時間が長いほど遠くなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "音の往復時間"
+      ],
+      "rows": [
+        [
+          "P",
+          "2秒"
+        ],
+        [
+          "Q",
+          "4秒"
+        ],
+        [
+          "R",
+          "6秒"
+        ]
+      ],
+      "caption": "音速1500m/秒。真下へ往復する例"
+    }
+  },
+  {
+    "id": "01330",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "反射音の測距で、時間を2で割る理由は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "音速が途中で必ず半分になるから"
+      },
+      {
+        "id": "B",
+        "text": "行きと帰りの時間だから"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "測る時間には海底までの行きと戻りの両方が含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "音の往復時間"
+      ],
+      "rows": [
+        [
+          "P",
+          "2秒"
+        ],
+        [
+          "Q",
+          "4秒"
+        ],
+        [
+          "R",
+          "6秒"
+        ]
+      ],
+      "caption": "音速1500m/秒。真下へ往復する例"
+    }
+  },
+  {
+    "id": "01331",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "実際の海で正確な音響測距をするため、調べたい条件は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "船の名前だけ"
+      },
+      {
+        "id": "B",
+        "text": "水温・塩分・圧力"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海中の音速は水温・塩分・圧力で変わります。一定値だけでは誤差が生じることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "音の往復時間"
+      ],
+      "rows": [
+        [
+          "P",
+          "2秒"
+        ],
+        [
+          "Q",
+          "4秒"
+        ],
+        [
+          "R",
+          "6秒"
+        ]
+      ],
+      "caption": "音速1500m/秒。真下へ往復する例"
+    }
+  },
+  {
+    "id": "01332",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "表で最もよく残る光は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "赤"
+      },
+      {
+        "id": "B",
+        "text": "青"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "青は70%、赤は10%です。この例では青い光が最も多く残っています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "光",
+        "水深20mに残る割合"
+      ],
+      "rows": [
+        [
+          "赤",
+          "10%"
+        ],
+        [
+          "緑",
+          "40%"
+        ],
+        [
+          "青",
+          "70%"
+        ]
+      ],
+      "caption": "入射光を各100とした模式値"
+    }
+  },
+  {
+    "id": "01333",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "赤い光は、入った量の何割が残る？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "9割"
+      },
+      {
+        "id": "B",
+        "text": "1割"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "残る割合は10%なので1割です。失われた割合90%と取り違えないようにします。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "光",
+        "水深20mに残る割合"
+      ],
+      "rows": [
+        [
+          "赤",
+          "10%"
+        ],
+        [
+          "緑",
+          "40%"
+        ],
+        [
+          "青",
+          "70%"
+        ]
+      ],
+      "caption": "入射光を各100とした模式値"
+    }
+  },
+  {
+    "id": "01334",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "緑と青で、残る割合の差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30ポイント"
+      },
+      {
+        "id": "B",
+        "text": "30倍"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "70−40＝30パーセントポイントです。割合の差と倍率は違います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "光",
+        "水深20mに残る割合"
+      ],
+      "rows": [
+        [
+          "赤",
+          "10%"
+        ],
+        [
+          "緑",
+          "40%"
+        ],
+        [
+          "青",
+          "70%"
+        ]
+      ],
+      "caption": "入射光を各100とした模式値"
+    }
+  },
+  {
+    "id": "01335",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "赤い生物に赤い光がほとんど届かないと、見え方は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "自動的に赤く光る"
+      },
+      {
+        "id": "B",
+        "text": "暗く見えやすい"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "反射する赤い光が少ないため、赤い体も暗く見えます。体色と発光は別です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "光",
+        "水深20mに残る割合"
+      ],
+      "rows": [
+        [
+          "赤",
+          "10%"
+        ],
+        [
+          "緑",
+          "40%"
+        ],
+        [
+          "青",
+          "70%"
+        ]
+      ],
+      "caption": "入射光を各100とした模式値"
+    }
+  },
+  {
+    "id": "01336",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "深海の生物を白色光で撮ると、自然光の下と色が違って見えることは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ある"
+      },
+      {
+        "id": "B",
+        "text": "ない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "照明が加わると反射できる光が変わり、暗所では見えなかった色が現れます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "光",
+        "水深20mに残る割合"
+      ],
+      "rows": [
+        [
+          "赤",
+          "10%"
+        ],
+        [
+          "緑",
+          "40%"
+        ],
+        [
+          "青",
+          "70%"
+        ]
+      ],
+      "caption": "入射光を各100とした模式値"
+    }
+  },
+  {
+    "id": "01337",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "海の光の届き方を比べるとき、水深以外に調べたいものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "観察者の身長だけ"
+      },
+      {
+        "id": "B",
+        "text": "にごり"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水中の粒子などが光を吸収・散乱します。深さだけで光の量は決まりません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "光",
+        "水深20mに残る割合"
+      ],
+      "rows": [
+        [
+          "赤",
+          "10%"
+        ],
+        [
+          "緑",
+          "40%"
+        ],
+        [
+          "青",
+          "70%"
+        ]
+      ],
+      "caption": "入射光を各100とした模式値"
+    }
+  },
+  {
+    "id": "01338",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "水1Lあたりの酸素が最も少ない地点は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "R"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "Rは2mg/L、Pは8mg/Lです。水に溶けている酸素の濃度を比べています。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "values": [
+        8,
+        4,
+        2
+      ],
+      "yLabel": "溶存酸素(mg/L)",
+      "caption": "同じ時刻の仮想的な3地点"
+    }
+  },
+  {
+    "id": "01339",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "Pの酸素濃度はQの何倍？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4倍"
+      },
+      {
+        "id": "B",
+        "text": "2倍"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "8÷4＝2倍です。水の量をそろえた濃度で比べます。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "values": [
+        8,
+        4,
+        2
+      ],
+      "yLabel": "溶存酸素(mg/L)",
+      "caption": "同じ時刻の仮想的な3地点"
+    }
+  },
+  {
+    "id": "01340",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "魚が水から呼吸で取り入れる酸素は、主にどの状態？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水分子を分解した酸素"
+      },
+      {
+        "id": "B",
+        "text": "水に溶けた酸素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "魚は主に水に溶けている酸素を利用します。水そのものの分解ではありません。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "values": [
+        8,
+        4,
+        2
+      ],
+      "yLabel": "溶存酸素(mg/L)",
+      "caption": "同じ時刻の仮想的な3地点"
+    }
+  },
+  {
+    "id": "01341",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "同じ気圧・塩分なら、酸素が溶ける最大量は一般にどちらが多い？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "冷たい水"
+      },
+      {
+        "id": "B",
+        "text": "暖かい水"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "一般に、冷たい水の方が多くの酸素を溶かせます。実際の濃度は呼吸や混合などでも変わります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "values": [
+        8,
+        4,
+        2
+      ],
+      "yLabel": "溶存酸素(mg/L)",
+      "caption": "同じ時刻の仮想的な3地点"
+    }
+  },
+  {
+    "id": "01342",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "微生物による有機物の好気的な分解が進むと、使われるものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光だけ"
+      },
+      {
+        "id": "B",
+        "text": "酸素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "好気的な分解では酸素が使われます。供給が追いつかないと溶存酸素が減ります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "values": [
+        8,
+        4,
+        2
+      ],
+      "yLabel": "溶存酸素(mg/L)",
+      "caption": "同じ時刻の仮想的な3地点"
+    }
+  },
+  {
+    "id": "01343",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "深い海には酸素が全くない、と一律に考えてよい？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "よくない"
+      },
+      {
+        "id": "B",
+        "text": "必ず全くない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "深海にも酸素を含む水が運ばれます。酸素濃度は海域や深さで異なります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "bar",
+      "categories": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "values": [
+        8,
+        4,
+        2
+      ],
+      "yLabel": "溶存酸素(mg/L)",
+      "caption": "同じ時刻の仮想的な3地点"
+    }
+  },
+  {
+    "id": "01344",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "下層の水が表層へ上がる現象は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "湧昇"
+      },
+      {
+        "id": "B",
+        "text": "海水の蒸発"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "湧昇は下の層の水が上がる現象です。水が気体になる蒸発とは違います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水の層",
+        "水温",
+        "栄養塩の相対量"
+      ],
+      "rows": [
+        [
+          "表層",
+          "20℃",
+          "少"
+        ],
+        [
+          "下層",
+          "5℃",
+          "多"
+        ]
+      ],
+      "caption": "湧昇を考える模式例"
+    }
+  },
+  {
+    "id": "01345",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "この例で下層の水が表層へ来ると、水温はどうなる方向？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "上がる"
+      },
+      {
+        "id": "B",
+        "text": "下がる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "5℃の水が20℃の表層に加わるため、冷やす方向にはたらきます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水の層",
+        "水温",
+        "栄養塩の相対量"
+      ],
+      "rows": [
+        [
+          "表層",
+          "20℃",
+          "少"
+        ],
+        [
+          "下層",
+          "5℃",
+          "多"
+        ]
+      ],
+      "caption": "湧昇を考える模式例"
+    }
+  },
+  {
+    "id": "01346",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "この例の湧昇で表層に供給されるものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "日光そのもの"
+      },
+      {
+        "id": "B",
+        "text": "栄養塩"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "下層の栄養塩が表層へ運ばれ、植物プランクトンの生産を支えることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水の層",
+        "水温",
+        "栄養塩の相対量"
+      ],
+      "rows": [
+        [
+          "表層",
+          "20℃",
+          "少"
+        ],
+        [
+          "下層",
+          "5℃",
+          "多"
+        ]
+      ],
+      "caption": "湧昇を考える模式例"
+    }
+  },
+  {
+    "id": "01347",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "表層に栄養塩が増えても、光がなければ光合成は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず活発になる"
+      },
+      {
+        "id": "B",
+        "text": "進められない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光合成には光も必要です。栄養塩だけで必ず生産量が増えるわけではありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水の層",
+        "水温",
+        "栄養塩の相対量"
+      ],
+      "rows": [
+        [
+          "表層",
+          "20℃",
+          "少"
+        ],
+        [
+          "下層",
+          "5℃",
+          "多"
+        ]
+      ],
+      "caption": "湧昇を考える模式例"
+    }
+  },
+  {
+    "id": "01348",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海流が運ぶのは水だけで、熱は運ばない？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "熱も運ぶ"
+      },
+      {
+        "id": "B",
+        "text": "熱は運ばない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "暖かい水や冷たい水が移動すると、熱も運ばれます。海流は気候に関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水の層",
+        "水温",
+        "栄養塩の相対量"
+      ],
+      "rows": [
+        [
+          "表層",
+          "20℃",
+          "少"
+        ],
+        [
+          "下層",
+          "5℃",
+          "多"
+        ]
+      ],
+      "caption": "湧昇を考える模式例"
+    }
+  },
+  {
+    "id": "01349",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "密度の大きい表層水が沈むと、表層で溶け込んだ何も深く運べる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "太陽の光線そのもの"
+      },
+      {
+        "id": "B",
+        "text": "酸素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水の沈み込みは、表層の酸素などを深い海へ運ぶ経路になります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "水の層",
+        "水温",
+        "栄養塩の相対量"
+      ],
+      "rows": [
+        [
+          "表層",
+          "20℃",
+          "少"
+        ],
+        [
+          "下層",
+          "5℃",
+          "多"
+        ]
+      ],
+      "caption": "湧昇を考える模式例"
+    }
+  },
+  {
+    "id": "01350",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "模型で潮位が最も低い時刻は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0時"
+      },
+      {
+        "id": "B",
+        "text": "6時"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "6時に潮位0mで、図の中では最も低くなっています。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "ys": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "潮位(m)",
+      "caption": "周期12時間とした単純な模型"
+    }
+  },
+  {
+    "id": "01351",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "この模型の満潮と干潮の潮位差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6m"
+      },
+      {
+        "id": "B",
+        "text": "2m"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "最高2m、最低0mなので、その差は2mです。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "ys": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "潮位(m)",
+      "caption": "周期12時間とした単純な模型"
+    }
+  },
+  {
+    "id": "01352",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "この模型で0時から次の最高潮位までの時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "12時間"
+      },
+      {
+        "id": "B",
+        "text": "6時間"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "0時と12時で潮位が最高です。6時間後は最も低くなっています。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "ys": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "潮位(m)",
+      "caption": "周期12時間とした単純な模型"
+    }
+  },
+  {
+    "id": "01353",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "実際の潮位は、全ての海岸でこの模型と同じになる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全て同じになる"
+      },
+      {
+        "id": "B",
+        "text": "ならない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "潮位の周期や大きさは場所や時期で異なります。模型をそのまま全海岸に当てはめられません。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "ys": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "潮位(m)",
+      "caption": "周期12時間とした単純な模型"
+    }
+  },
+  {
+    "id": "01354",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "大潮が起きやすい月の形の組合せは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "新月と満月"
+      },
+      {
+        "id": "B",
+        "text": "上弦と下弦"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "太陽・地球・月がほぼ一直線になる新月や満月のころ、潮位差が大きくなりやすくなります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "ys": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "潮位(m)",
+      "caption": "周期12時間とした単純な模型"
+    }
+  },
+  {
+    "id": "01355",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "小潮の特徴として適切なのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "満潮が全くなくなる"
+      },
+      {
+        "id": "B",
+        "text": "満潮と干潮の差が小さめ"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "小潮は潮位差が小さめになる時期です。潮の満ち引きがなくなる意味ではありません。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "ys": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "潮位(m)",
+      "caption": "周期12時間とした単純な模型"
+    }
+  },
+  {
+    "id": "01356",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "朝から昼の温度上昇が大きいのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海面"
+      },
+      {
+        "id": "B",
+        "text": "陸地"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "陸地は10℃、海面は3℃上昇しています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "朝",
+        "昼"
+      ],
+      "rows": [
+        [
+          "陸地",
+          "20℃",
+          "30℃"
+        ],
+        [
+          "海面",
+          "20℃",
+          "23℃"
+        ]
+      ],
+      "caption": "晴れた海岸の模式値"
+    }
+  },
+  {
+    "id": "01357",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "同じ朝の温度から、昼に高温になったのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海面"
+      },
+      {
+        "id": "B",
+        "text": "陸地"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "昼は陸地30℃、海面23℃です。この例では陸地が強く暖まっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "朝",
+        "昼"
+      ],
+      "rows": [
+        [
+          "陸地",
+          "20℃",
+          "30℃"
+        ],
+        [
+          "海面",
+          "20℃",
+          "23℃"
+        ]
+      ],
+      "caption": "晴れた海岸の模式値"
+    }
+  },
+  {
+    "id": "01358",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "昼に暖まった陸の上で、空気はどちらへ動きやすい？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "上昇"
+      },
+      {
+        "id": "B",
+        "text": "下降だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "暖められた空気は膨張して密度が小さくなり、上昇しやすくなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "朝",
+        "昼"
+      ],
+      "rows": [
+        [
+          "陸地",
+          "20℃",
+          "30℃"
+        ],
+        [
+          "海面",
+          "20℃",
+          "23℃"
+        ]
+      ],
+      "caption": "晴れた海岸の模式値"
+    }
+  },
+  {
+    "id": "01359",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "晴れた夜に陸が海より冷えると、地表付近の風は一般に？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "陸から海へ"
+      },
+      {
+        "id": "B",
+        "text": "海から陸へ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "夜は陸が冷えやすく、陸から海へ吹く陸風が生じることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "朝",
+        "昼"
+      ],
+      "rows": [
+        [
+          "陸地",
+          "20℃",
+          "30℃"
+        ],
+        [
+          "海面",
+          "20℃",
+          "23℃"
+        ]
+      ],
+      "caption": "晴れた海岸の模式値"
+    }
+  },
+  {
+    "id": "01360",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海水の温度が急に変わりにくい性質は、海沿いの気温にどう関わる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず毎日同じ気温にする"
+      },
+      {
+        "id": "B",
+        "text": "変化を和らげることがある"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海は熱を蓄えたり放出したりして、周辺の気温変化を和らげることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "朝",
+        "昼"
+      ],
+      "rows": [
+        [
+          "陸地",
+          "20℃",
+          "30℃"
+        ],
+        [
+          "海面",
+          "20℃",
+          "23℃"
+        ]
+      ],
+      "caption": "晴れた海岸の模式値"
+    }
+  },
+  {
+    "id": "01361",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海陸風の向きは、この温度表だけでどんな天気でも断定できる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず断定できる"
+      },
+      {
+        "id": "B",
+        "text": "できない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "広い範囲の風や雲なども影響します。単純な模型と実際の天気を区別します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "場所",
+        "朝",
+        "昼"
+      ],
+      "rows": [
+        [
+          "陸地",
+          "20℃",
+          "30℃"
+        ],
+        [
+          "海面",
+          "20℃",
+          "23℃"
+        ]
+      ],
+      "caption": "晴れた海岸の模式値"
+    }
+  },
+  {
+    "id": "01362",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "同じ地点で次の山が来るまで長くかかるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Q"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "周期は同じ地点で波の山から次の山までの時間です。Qの周期が長くなっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "波",
+        "周期",
+        "波長"
+      ],
+      "rows": [
+        [
+          "P",
+          "10秒",
+          "100m"
+        ],
+        [
+          "Q",
+          "600秒",
+          "60000m"
+        ]
+      ],
+      "caption": "説明用の仮想的な波"
+    }
+  },
+  {
+    "id": "01363",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "Qの周期600秒は何分？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "60分"
+      },
+      {
+        "id": "B",
+        "text": "10分"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "600÷60＝10分です。波の周期では秒と分の単位を確かめます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "波",
+        "周期",
+        "波長"
+      ],
+      "rows": [
+        [
+          "P",
+          "10秒",
+          "100m"
+        ],
+        [
+          "Q",
+          "600秒",
+          "60000m"
+        ]
+      ],
+      "caption": "説明用の仮想的な波"
+    }
+  },
+  {
+    "id": "01364",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "隣り合う波の山の距離が長いのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Q"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "波長は隣り合う山どうしの距離です。Qは60000mでPより長くなっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "波",
+        "周期",
+        "波長"
+      ],
+      "rows": [
+        [
+          "P",
+          "10秒",
+          "100m"
+        ],
+        [
+          "Q",
+          "600秒",
+          "60000m"
+        ]
+      ],
+      "caption": "説明用の仮想的な波"
+    }
+  },
+  {
+    "id": "01365",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "Qの波の速さを波長÷周期で求めると？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10m/秒"
+      },
+      {
+        "id": "B",
+        "text": "100m/秒"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "60000÷600＝100m/秒です。模式値から計算しています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "波",
+        "周期",
+        "波長"
+      ],
+      "rows": [
+        [
+          "P",
+          "10秒",
+          "100m"
+        ],
+        [
+          "Q",
+          "600秒",
+          "60000m"
+        ]
+      ],
+      "caption": "説明用の仮想的な波"
+    }
+  },
+  {
+    "id": "01366",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "津波が深い海から浅い海へ進むと、一般に速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "遅くなる"
+      },
+      {
+        "id": "B",
+        "text": "速くなる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "津波の速さは水深に関わり、浅い場所へ進むと遅くなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "波",
+        "周期",
+        "波長"
+      ],
+      "rows": [
+        [
+          "P",
+          "10秒",
+          "100m"
+        ],
+        [
+          "Q",
+          "600秒",
+          "60000m"
+        ]
+      ],
+      "caption": "説明用の仮想的な波"
+    }
+  },
+  {
+    "id": "01367",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "沖合で波の高さが小さい津波でも、沿岸の高さは同じと言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず同じ"
+      },
+      {
+        "id": "B",
+        "text": "言えない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "浅くなることや地形の影響で、沿岸では波の高さが変わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "波",
+        "周期",
+        "波長"
+      ],
+      "rows": [
+        [
+          "P",
+          "10秒",
+          "100m"
+        ],
+        [
+          "Q",
+          "600秒",
+          "60000m"
+        ]
+      ],
+      "caption": "説明用の仮想的な波"
+    }
+  },
+  {
+    "id": "01368",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "この模型で最も新しい岩石があるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海嶺の中心"
+      },
+      {
+        "id": "B",
+        "text": "40km離れた所"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "海嶺では新しい海洋地殻が生まれ、中心から離れるにつれて年齢が大きくなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海嶺からの距離",
+        "岩石の年齢"
+      ],
+      "rows": [
+        [
+          "0km",
+          "0百万年"
+        ],
+        [
+          "20km",
+          "1百万年"
+        ],
+        [
+          "40km",
+          "2百万年"
+        ]
+      ],
+      "caption": "片側を一定速度で拡大させた模型"
+    }
+  },
+  {
+    "id": "01369",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "模型で1百万年間に片側の海底が動く距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "40km"
+      },
+      {
+        "id": "B",
+        "text": "20km"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "0kmから20kmまで移動するのに1百万年かかっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海嶺からの距離",
+        "岩石の年齢"
+      ],
+      "rows": [
+        [
+          "0km",
+          "0百万年"
+        ],
+        [
+          "20km",
+          "1百万年"
+        ],
+        [
+          "40km",
+          "2百万年"
+        ]
+      ],
+      "caption": "片側を一定速度で拡大させた模型"
+    }
+  },
+  {
+    "id": "01370",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "この模型で海嶺から60km離れた岩石の年齢は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6百万年"
+      },
+      {
+        "id": "B",
+        "text": "3百万年"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "20kmごとに1百万年なので、60÷20＝3百万年です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海嶺からの距離",
+        "岩石の年齢"
+      ],
+      "rows": [
+        [
+          "0km",
+          "0百万年"
+        ],
+        [
+          "20km",
+          "1百万年"
+        ],
+        [
+          "40km",
+          "2百万年"
+        ]
+      ],
+      "caption": "片側を一定速度で拡大させた模型"
+    }
+  },
+  {
+    "id": "01371",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "両側に同じ速度で広がる模型で、1百万年後の両側間の増加距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20km"
+      },
+      {
+        "id": "B",
+        "text": "40km"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "片側20kmずつなので、両側を合わせた増加は40kmです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海嶺からの距離",
+        "岩石の年齢"
+      ],
+      "rows": [
+        [
+          "0km",
+          "0百万年"
+        ],
+        [
+          "20km",
+          "1百万年"
+        ],
+        [
+          "40km",
+          "2百万年"
+        ]
+      ],
+      "caption": "片側を一定速度で拡大させた模型"
+    }
+  },
+  {
+    "id": "01372",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "海底の磁気の縞模様が記録しているものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "形成時の地磁気の向き"
+      },
+      {
+        "id": "B",
+        "text": "海水の色だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "冷えた岩石の磁性鉱物に、形成時の地磁気の向きが記録されます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海嶺からの距離",
+        "岩石の年齢"
+      ],
+      "rows": [
+        [
+          "0km",
+          "0百万年"
+        ],
+        [
+          "20km",
+          "1百万年"
+        ],
+        [
+          "40km",
+          "2百万年"
+        ]
+      ],
+      "caption": "片側を一定速度で拡大させた模型"
+    }
+  },
+  {
+    "id": "01373",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 3,
+    "question": "磁気の縞が海嶺の両側に対応して並ぶことは、何の証拠になる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全ての海底が同時にできたこと"
+      },
+      {
+        "id": "B",
+        "text": "海底が左右へ拡大したこと"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海底の形成と拡大、地磁気の反転を組み合わせて縞模様を説明できます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海嶺からの距離",
+        "岩石の年齢"
+      ],
+      "rows": [
+        [
+          "0km",
+          "0百万年"
+        ],
+        [
+          "20km",
+          "1百万年"
+        ],
+        [
+          "40km",
+          "2百万年"
+        ]
+      ],
+      "caption": "片側を一定速度で拡大させた模型"
+    }
+  },
+  {
+    "id": "01374",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "模型で最も古い試料は、どの深さ？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20cm"
+      },
+      {
+        "id": "B",
+        "text": "0cm"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "下へ順に積もった記録なので、深い20cmの試料が最も古くなっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海底面からの深さ",
+        "年代"
+      ],
+      "rows": [
+        [
+          "0cm",
+          "現在"
+        ],
+        [
+          "10cm",
+          "1000年前"
+        ],
+        [
+          "20cm",
+          "2000年前"
+        ]
+      ],
+      "caption": "乱れず一定速度で積もった模型"
+    }
+  },
+  {
+    "id": "01375",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "模型で5cmの堆積にかかる時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5000年"
+      },
+      {
+        "id": "B",
+        "text": "500年"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "10cmに1000年なので、その半分の5cmには500年かかります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海底面からの深さ",
+        "年代"
+      ],
+      "rows": [
+        [
+          "0cm",
+          "現在"
+        ],
+        [
+          "10cm",
+          "1000年前"
+        ],
+        [
+          "20cm",
+          "2000年前"
+        ]
+      ],
+      "caption": "乱れず一定速度で積もった模型"
+    }
+  },
+  {
+    "id": "01376",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "同じ速さで積もると、30cmの年代は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "300年前"
+      },
+      {
+        "id": "B",
+        "text": "3000年前"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "10cmごとに1000年なので、30cmは3000年前に対応します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海底面からの深さ",
+        "年代"
+      ],
+      "rows": [
+        [
+          "0cm",
+          "現在"
+        ],
+        [
+          "10cm",
+          "1000年前"
+        ],
+        [
+          "20cm",
+          "2000年前"
+        ]
+      ],
+      "caption": "乱れず一定速度で積もった模型"
+    }
+  },
+  {
+    "id": "01377",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "実際の海底コアの年代を、常に深さだけで正確に決められる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "決められない"
+      },
+      {
+        "id": "B",
+        "text": "必ず決められる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "堆積速度の変化や層の乱れがあるため、年代測定など別の情報も使います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海底面からの深さ",
+        "年代"
+      ],
+      "rows": [
+        [
+          "0cm",
+          "現在"
+        ],
+        [
+          "10cm",
+          "1000年前"
+        ],
+        [
+          "20cm",
+          "2000年前"
+        ]
+      ],
+      "caption": "乱れず一定速度で積もった模型"
+    }
+  },
+  {
+    "id": "01378",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海底の堆積物を柱状に採る利点は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全ての粒が同じ年代になる"
+      },
+      {
+        "id": "B",
+        "text": "上下の並びを残して調べられる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "柱状のコアは層の順番を保ち、時代ごとの変化を調べる手がかりになります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海底面からの深さ",
+        "年代"
+      ],
+      "rows": [
+        [
+          "0cm",
+          "現在"
+        ],
+        [
+          "10cm",
+          "1000年前"
+        ],
+        [
+          "20cm",
+          "2000年前"
+        ]
+      ],
+      "caption": "乱れず一定速度で積もった模型"
+    }
+  },
+  {
+    "id": "01379",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "コアの微化石や成分を調べると、何の手がかりになる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "過去の海の環境"
+      },
+      {
+        "id": "B",
+        "text": "未来の天気の確定値"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "残された微化石や化学成分には、過去の海水や生物の情報が含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "海底面からの深さ",
+        "年代"
+      ],
+      "rows": [
+        [
+          "0cm",
+          "現在"
+        ],
+        [
+          "10cm",
+          "1000年前"
+        ],
+        [
+          "20cm",
+          "2000年前"
+        ]
+      ],
+      "caption": "乱れず一定速度で積もった模型"
+    }
+  },
+  {
+    "id": "01380",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "CTDのTが示す測定対象は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水温"
+      },
+      {
+        "id": "B",
+        "text": "海底の年代"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "TはTemperatureを指し、水温を測定します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "記号",
+        "測定対象"
+      ],
+      "rows": [
+        [
+          "C",
+          "電気伝導度"
+        ],
+        [
+          "T",
+          "水温"
+        ],
+        [
+          "D",
+          "深さ"
+        ]
+      ],
+      "caption": "基本的なCTDの構成"
+    }
+  },
+  {
+    "id": "01381",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "CTDのCは、直接何を測る？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "電気伝導度"
+      },
+      {
+        "id": "B",
+        "text": "海水の透明度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "CはConductivityです。電流の通りやすさを表す電気伝導度を測ります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "記号",
+        "測定対象"
+      ],
+      "rows": [
+        [
+          "C",
+          "電気伝導度"
+        ],
+        [
+          "T",
+          "水温"
+        ],
+        [
+          "D",
+          "深さ"
+        ]
+      ],
+      "caption": "基本的なCTDの構成"
+    }
+  },
+  {
+    "id": "01382",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "CTDの電気伝導度と水温などから推定する海水の性質は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "塩分"
+      },
+      {
+        "id": "B",
+        "text": "魚の総個体数"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "塩分は電気伝導度と関係します。水温や圧力も考慮して求めます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "記号",
+        "測定対象"
+      ],
+      "rows": [
+        [
+          "C",
+          "電気伝導度"
+        ],
+        [
+          "T",
+          "水温"
+        ],
+        [
+          "D",
+          "深さ"
+        ]
+      ],
+      "caption": "基本的なCTDの構成"
+    }
+  },
+  {
+    "id": "01383",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "深さを推定するために、CTDで使う測定は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "空の明るさ"
+      },
+      {
+        "id": "B",
+        "text": "圧力"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水圧と深さの関係を使って深さを求めます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "記号",
+        "測定対象"
+      ],
+      "rows": [
+        [
+          "C",
+          "電気伝導度"
+        ],
+        [
+          "T",
+          "水温"
+        ],
+        [
+          "D",
+          "深さ"
+        ]
+      ],
+      "caption": "基本的なCTDの構成"
+    }
+  },
+  {
+    "id": "01384",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "水温を深さごとに記録すると、調べられるものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "岩石の結晶の形だけ"
+      },
+      {
+        "id": "B",
+        "text": "海水の鉛直構造"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海水の性質が深さとともにどう変わるかを調べられます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "記号",
+        "測定対象"
+      ],
+      "rows": [
+        [
+          "C",
+          "電気伝導度"
+        ],
+        [
+          "T",
+          "水温"
+        ],
+        [
+          "D",
+          "深さ"
+        ]
+      ],
+      "caption": "基本的なCTDの構成"
+    }
+  },
+  {
+    "id": "01385",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "CTDに採水ボトルを組み合わせる利点は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "測定した深さの水を分析できる"
+      },
+      {
+        "id": "B",
+        "text": "全てのセンサーが不要になる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "センサーの記録と採った水の分析を組み合わせ、環境を詳しく調べます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "記号",
+        "測定対象"
+      ],
+      "rows": [
+        [
+          "C",
+          "電気伝導度"
+        ],
+        [
+          "T",
+          "水温"
+        ],
+        [
+          "D",
+          "深さ"
+        ]
+      ],
+      "caption": "基本的なCTDの構成"
+    }
+  },
+  {
+    "id": "01386",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "3つの装置を同時に使うと、合計の消費電力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "150W"
+      },
+      {
+        "id": "B",
+        "text": "110W"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "100＋40＋10＝150Wです。稼働する装置の消費電力を足します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "装置",
+        "消費電力"
+      ],
+      "rows": [
+        [
+          "推進器",
+          "100W"
+        ],
+        [
+          "照明",
+          "40W"
+        ],
+        [
+          "センサー",
+          "10W"
+        ]
+      ],
+      "caption": "仮想機体・電力量＝電力×時間"
+    }
+  },
+  {
+    "id": "01387",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "照明を2時間使うと、消費する電力量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20Wh"
+      },
+      {
+        "id": "B",
+        "text": "80Wh"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "40W×2時間＝80Whです。WとWhは表す量が異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "装置",
+        "消費電力"
+      ],
+      "rows": [
+        [
+          "推進器",
+          "100W"
+        ],
+        [
+          "照明",
+          "40W"
+        ],
+        [
+          "センサー",
+          "10W"
+        ]
+      ],
+      "caption": "仮想機体・電力量＝電力×時間"
+    }
+  },
+  {
+    "id": "01388",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "300Whの電池で3装置を使える時間は、損失なしなら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5時間"
+      },
+      {
+        "id": "B",
+        "text": "2時間"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "300Wh÷150W＝2時間です。実機では余裕や損失も考えます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "装置",
+        "消費電力"
+      ],
+      "rows": [
+        [
+          "推進器",
+          "100W"
+        ],
+        [
+          "照明",
+          "40W"
+        ],
+        [
+          "センサー",
+          "10W"
+        ]
+      ],
+      "caption": "仮想機体・電力量＝電力×時間"
+    }
+  },
+  {
+    "id": "01389",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "照明だけを消すと、合計の消費電力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "110W"
+      },
+      {
+        "id": "B",
+        "text": "50W"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "推進器100Wとセンサー10Wの合計で110Wです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "装置",
+        "消費電力"
+      ],
+      "rows": [
+        [
+          "推進器",
+          "100W"
+        ],
+        [
+          "照明",
+          "40W"
+        ],
+        [
+          "センサー",
+          "10W"
+        ]
+      ],
+      "caption": "仮想機体・電力量＝電力×時間"
+    }
+  },
+  {
+    "id": "01390",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "この例の装置で最も電力を使うものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "推進器"
+      },
+      {
+        "id": "B",
+        "text": "センサー"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "推進器は100Wで、表の3装置の中では最大です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "装置",
+        "消費電力"
+      ],
+      "rows": [
+        [
+          "推進器",
+          "100W"
+        ],
+        [
+          "照明",
+          "40W"
+        ],
+        [
+          "センサー",
+          "10W"
+        ]
+      ],
+      "caption": "仮想機体・電力量＝電力×時間"
+    }
+  },
+  {
+    "id": "01391",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 2,
+    "question": "電池が尽きるぎりぎりまで海底調査を続けてよいと、この表だけで判断できる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "できる"
+      },
+      {
+        "id": "B",
+        "text": "できない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "帰還に必要なエネルギーなども見積もる必要があり、装置の合計だけでは決められません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "装置",
+        "消費電力"
+      ],
+      "rows": [
+        [
+          "推進器",
+          "100W"
+        ],
+        [
+          "照明",
+          "40W"
+        ],
+        [
+          "センサー",
+          "10W"
+        ]
+      ],
+      "caption": "仮想機体・電力量＝電力×時間"
+    }
+  },
+  {
+    "id": "01392",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "単位面積あたりの個体数が多いのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Q"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "Pは2個体/m²、Qは1.5個体/m²です。面積をそろえて比較します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "撮影した面積",
+        "見つけた個体"
+      ],
+      "rows": [
+        [
+          "P",
+          "10m²",
+          "20"
+        ],
+        [
+          "Q",
+          "20m²",
+          "30"
+        ]
+      ],
+      "caption": "同じ撮影・計数方法の模式値"
+    }
+  },
+  {
+    "id": "01393",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "Pを同じ密度で20m²調べると、個体数の見積もりは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "40個体"
+      },
+      {
+        "id": "B",
+        "text": "20個体"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "1m²あたり2個体なので、20m²では40個体と見積もれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "撮影した面積",
+        "見つけた個体"
+      ],
+      "rows": [
+        [
+          "P",
+          "10m²",
+          "20"
+        ],
+        [
+          "Q",
+          "20m²",
+          "30"
+        ]
+      ],
+      "caption": "同じ撮影・計数方法の模式値"
+    }
+  },
+  {
+    "id": "01394",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "Qの1m²あたりの個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15個体"
+      },
+      {
+        "id": "B",
+        "text": "1.5個体"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "30÷20＝1.5個体/m²です。総数だけでは密度を比較できません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "撮影した面積",
+        "見つけた個体"
+      ],
+      "rows": [
+        [
+          "P",
+          "10m²",
+          "20"
+        ],
+        [
+          "Q",
+          "20m²",
+          "30"
+        ]
+      ],
+      "caption": "同じ撮影・計数方法の模式値"
+    }
+  },
+  {
+    "id": "01395",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "Pで1個体も写らない写真が1枚あったら、その海域には絶対いない？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "絶対いない"
+      },
+      {
+        "id": "B",
+        "text": "そうは言えない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "写した範囲や観測時間は限られます。未検出と不存在は同じではありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "撮影した面積",
+        "見つけた個体"
+      ],
+      "rows": [
+        [
+          "P",
+          "10m²",
+          "20"
+        ],
+        [
+          "Q",
+          "20m²",
+          "30"
+        ]
+      ],
+      "caption": "同じ撮影・計数方法の模式値"
+    }
+  },
+  {
+    "id": "01396",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "地点の差を確かめるため、追加したい観測は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Pだけ別の倍率で1枚撮る"
+      },
+      {
+        "id": "B",
+        "text": "各地点の複数の場所で同条件の撮影"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "同じ方法で複数の場所を調べ、偏りやばらつきを確かめます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "撮影した面積",
+        "見つけた個体"
+      ],
+      "rows": [
+        [
+          "P",
+          "10m²",
+          "20"
+        ],
+        [
+          "Q",
+          "20m²",
+          "30"
+        ]
+      ],
+      "caption": "同じ撮影・計数方法の模式値"
+    }
+  },
+  {
+    "id": "01397",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "餌を置いたカメラだけで、全生物の割合をそのまま推定できる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず正確にできる"
+      },
+      {
+        "id": "B",
+        "text": "難しい"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "餌に寄る種類が多く写るなど、観測方法による偏りがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "撮影した面積",
+        "見つけた個体"
+      ],
+      "rows": [
+        [
+          "P",
+          "10m²",
+          "20"
+        ],
+        [
+          "Q",
+          "20m²",
+          "30"
+        ]
+      ],
+      "caption": "同じ撮影・計数方法の模式値"
+    }
+  },
+  {
+    "id": "01398",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "生産者から一次消費者へ渡る割合は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "90%"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "100÷1000×100＝10%です。この模型で設定した割合を読んでいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "段階",
+        "利用できるエネルギーの比"
+      ],
+      "rows": [
+        [
+          "生産者",
+          "1000"
+        ],
+        [
+          "一次消費者",
+          "100"
+        ],
+        [
+          "二次消費者",
+          "10"
+        ]
+      ],
+      "caption": "次の段階へ10%渡るとした模型"
+    }
+  },
+  {
+    "id": "01399",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "二次消費者のエネルギーは生産者の何分の1？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10分の1"
+      },
+      {
+        "id": "B",
+        "text": "100分の1"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "10÷1000＝0.01で、100分の1です。2段階の移動を考えます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "段階",
+        "利用できるエネルギーの比"
+      ],
+      "rows": [
+        [
+          "生産者",
+          "1000"
+        ],
+        [
+          "一次消費者",
+          "100"
+        ],
+        [
+          "二次消費者",
+          "10"
+        ]
+      ],
+      "caption": "次の段階へ10%渡るとした模型"
+    }
+  },
+  {
+    "id": "01400",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "次の段階へ渡らなかったエネルギーの行方の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "呼吸で熱として周囲へ移る"
+      },
+      {
+        "id": "B",
+        "text": "全て次の動物の体内に保存される"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "呼吸などで使われ、熱として周囲へ移る分があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "段階",
+        "利用できるエネルギーの比"
+      ],
+      "rows": [
+        [
+          "生産者",
+          "1000"
+        ],
+        [
+          "一次消費者",
+          "100"
+        ],
+        [
+          "二次消費者",
+          "10"
+        ]
+      ],
+      "caption": "次の段階へ10%渡るとした模型"
+    }
+  },
+  {
+    "id": "01401",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "表のエネルギー比が10分の1なら、個体数も必ず10分の1？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず同じ比になる"
+      },
+      {
+        "id": "B",
+        "text": "必ずとは言えない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "エネルギー量と個体数は別です。体の大きさなども異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "段階",
+        "利用できるエネルギーの比"
+      ],
+      "rows": [
+        [
+          "生産者",
+          "1000"
+        ],
+        [
+          "一次消費者",
+          "100"
+        ],
+        [
+          "二次消費者",
+          "10"
+        ]
+      ],
+      "caption": "次の段階へ10%渡るとした模型"
+    }
+  },
+  {
+    "id": "01402",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "海の食物網が「網」と呼ばれる理由は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全ての生物が1種類だけ食べる"
+      },
+      {
+        "id": "B",
+        "text": "複数の食べる関係がつながる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "1本の鎖だけでなく、複数の生物の食べる・食べられる関係がつながっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "段階",
+        "利用できるエネルギーの比"
+      ],
+      "rows": [
+        [
+          "生産者",
+          "1000"
+        ],
+        [
+          "一次消費者",
+          "100"
+        ],
+        [
+          "二次消費者",
+          "10"
+        ]
+      ],
+      "caption": "次の段階へ10%渡るとした模型"
+    }
+  },
+  {
+    "id": "01403",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "死骸を分解する微生物も、海の物質循環に関わる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "関わらない"
+      },
+      {
+        "id": "B",
+        "text": "関わる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "分解者は有機物を分解し、栄養塩などが再び利用される過程に関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "段階",
+        "利用できるエネルギーの比"
+      ],
+      "rows": [
+        [
+          "生産者",
+          "1000"
+        ],
+        [
+          "一次消費者",
+          "100"
+        ],
+        [
+          "二次消費者",
+          "10"
+        ]
+      ],
+      "caption": "次の段階へ10%渡るとした模型"
+    }
+  },
+  {
+    "id": "01404",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "酸素が正味で増えた条件は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "明るい条件"
+      },
+      {
+        "id": "B",
+        "text": "暗い条件"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "明るい条件では毎時＋3なので、増えています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "条件",
+        "酸素の正味の変化"
+      ],
+      "rows": [
+        [
+          "明るい",
+          "毎時＋3"
+        ],
+        [
+          "暗い",
+          "毎時−2"
+        ]
+      ],
+      "caption": "植物プランクトンの密閉試料。同じ呼吸量とする"
+    }
+  },
+  {
+    "id": "01405",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "暗い条件の毎時−2は、何が起きている手がかり？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光合成が酸素を使う"
+      },
+      {
+        "id": "B",
+        "text": "呼吸で酸素を使う"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "暗所で光合成は行われず、呼吸による酸素の消費が現れます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "条件",
+        "酸素の正味の変化"
+      ],
+      "rows": [
+        [
+          "明るい",
+          "毎時＋3"
+        ],
+        [
+          "暗い",
+          "毎時−2"
+        ]
+      ],
+      "caption": "植物プランクトンの密閉試料。同じ呼吸量とする"
+    }
+  },
+  {
+    "id": "01406",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "明所でも呼吸が毎時2の酸素を使うなら、光合成の酸素生成量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "毎時5"
+      },
+      {
+        "id": "B",
+        "text": "毎時1"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "生成量から呼吸の2を引いて正味3なので、生成量は3＋2＝5です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "条件",
+        "酸素の正味の変化"
+      ],
+      "rows": [
+        [
+          "明るい",
+          "毎時＋3"
+        ],
+        [
+          "暗い",
+          "毎時−2"
+        ]
+      ],
+      "caption": "植物プランクトンの密閉試料。同じ呼吸量とする"
+    }
+  },
+  {
+    "id": "01407",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "明るい条件の植物プランクトンは、呼吸をやめている？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ずやめている"
+      },
+      {
+        "id": "B",
+        "text": "やめていない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "明るい場所でも呼吸は続きます。観測される増減は光合成と呼吸の差です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "条件",
+        "酸素の正味の変化"
+      ],
+      "rows": [
+        [
+          "明るい",
+          "毎時＋3"
+        ],
+        [
+          "暗い",
+          "毎時−2"
+        ]
+      ],
+      "caption": "植物プランクトンの密閉試料。同じ呼吸量とする"
+    }
+  },
+  {
+    "id": "01408",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "光合成で有機物をつくるとき、炭素の材料として使うのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "二酸化炭素"
+      },
+      {
+        "id": "B",
+        "text": "窒素だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光合成では二酸化炭素などを材料に、有機物がつくられます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "条件",
+        "酸素の正味の変化"
+      ],
+      "rows": [
+        [
+          "明るい",
+          "毎時＋3"
+        ],
+        [
+          "暗い",
+          "毎時−2"
+        ]
+      ],
+      "caption": "植物プランクトンの密閉試料。同じ呼吸量とする"
+    }
+  },
+  {
+    "id": "01409",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "同じ正味の変化が2時間続くなら、明所での酸素の変化は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "＋6"
+      },
+      {
+        "id": "B",
+        "text": "＋1.5"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "毎時＋3が2時間続くので、3×2＝＋6です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "条件",
+        "酸素の正味の変化"
+      ],
+      "rows": [
+        [
+          "明るい",
+          "毎時＋3"
+        ],
+        [
+          "暗い",
+          "毎時−2"
+        ]
+      ],
+      "caption": "植物プランクトンの密閉試料。同じ呼吸量とする"
+    }
+  },
+  {
+    "id": "01410",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ケイソウが光合成に使うエネルギー源は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光"
+      },
+      {
+        "id": "B",
+        "text": "水圧だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "ケイソウは光を利用して有機物をつくる植物プランクトンの一例です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "ケイソウ",
+          "光合成をする"
+        ],
+        [
+          "カイアシ類",
+          "他の生物などを食べる"
+        ],
+        [
+          "魚の仔魚",
+          "初期に漂うものがいる"
+        ]
+      ],
+      "caption": "プランクトンの例"
+    }
+  },
+  {
+    "id": "01411",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "プランクトンは、全て植物に分類される？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全て植物だけ"
+      },
+      {
+        "id": "B",
+        "text": "動物性のものもいる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "カイアシ類などの動物プランクトンもいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "ケイソウ",
+          "光合成をする"
+        ],
+        [
+          "カイアシ類",
+          "他の生物などを食べる"
+        ],
+        [
+          "魚の仔魚",
+          "初期に漂うものがいる"
+        ]
+      ],
+      "caption": "プランクトンの例"
+    }
+  },
+  {
+    "id": "01412",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "プランクトンを区別する主な手がかりは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "体が必ず1mm未満であること"
+      },
+      {
+        "id": "B",
+        "text": "流れに漂う生活のしかた"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "プランクトンは大きさだけでなく、流れに対する生活様式で区別されます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "ケイソウ",
+          "光合成をする"
+        ],
+        [
+          "カイアシ類",
+          "他の生物などを食べる"
+        ],
+        [
+          "魚の仔魚",
+          "初期に漂うものがいる"
+        ]
+      ],
+      "caption": "プランクトンの例"
+    }
+  },
+  {
+    "id": "01413",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "一生ではなく、成長の一時期だけプランクトンとして暮らす生物は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "いない"
+      },
+      {
+        "id": "B",
+        "text": "いる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "魚や底生動物などにも、初期の一時期に漂うものがいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "ケイソウ",
+          "光合成をする"
+        ],
+        [
+          "カイアシ類",
+          "他の生物などを食べる"
+        ],
+        [
+          "魚の仔魚",
+          "初期に漂うものがいる"
+        ]
+      ],
+      "caption": "プランクトンの例"
+    }
+  },
+  {
+    "id": "01414",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "少し泳げる生物は、プランクトンに絶対含まれない？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "絶対含まれない"
+      },
+      {
+        "id": "B",
+        "text": "含まれるものもいる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "自ら動いても、流れに強く逆らえず漂う生活をするものが含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "ケイソウ",
+          "光合成をする"
+        ],
+        [
+          "カイアシ類",
+          "他の生物などを食べる"
+        ],
+        [
+          "魚の仔魚",
+          "初期に漂うものがいる"
+        ]
+      ],
+      "caption": "プランクトンの例"
+    }
+  },
+  {
+    "id": "01415",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ネットの目より小さい生物が採れなかった。海にいないと言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "言えない"
+      },
+      {
+        "id": "B",
+        "text": "いないと確定できる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "網目より小さい生物は通り抜けることがあります。採集方法には限界があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "ケイソウ",
+          "光合成をする"
+        ],
+        [
+          "カイアシ類",
+          "他の生物などを食べる"
+        ],
+        [
+          "魚の仔魚",
+          "初期に漂うものがいる"
+        ]
+      ],
+      "caption": "プランクトンの例"
+    }
+  },
+  {
+    "id": "01416",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "一般的なイカの腕と触腕を合わせた本数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10本"
+      },
+      {
+        "id": "B",
+        "text": "8本"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "腕8本と触腕2本を合わせると10本です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "通常の成体の腕など"
+      ],
+      "rows": [
+        [
+          "タコ",
+          "腕8本"
+        ],
+        [
+          "イカ",
+          "腕8本＋触腕2本"
+        ],
+        [
+          "オウムガイ",
+          "外側に殻がある"
+        ]
+      ],
+      "caption": "代表的な体のつくりの比較"
+    }
+  },
+  {
+    "id": "01417",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "タコの体を支える背骨はある？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ある"
+      },
+      {
+        "id": "B",
+        "text": "ない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "タコは無脊椎動物です。魚のような背骨はありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "通常の成体の腕など"
+      ],
+      "rows": [
+        [
+          "タコ",
+          "腕8本"
+        ],
+        [
+          "イカ",
+          "腕8本＋触腕2本"
+        ],
+        [
+          "オウムガイ",
+          "外側に殻がある"
+        ]
+      ],
+      "caption": "代表的な体のつくりの比較"
+    }
+  },
+  {
+    "id": "01418",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "イカやタコが属する動物の大きな仲間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "節足動物"
+      },
+      {
+        "id": "B",
+        "text": "軟体動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "イカやタコは軟体動物の頭足類です。エビやカニの仲間とは異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "通常の成体の腕など"
+      ],
+      "rows": [
+        [
+          "タコ",
+          "腕8本"
+        ],
+        [
+          "イカ",
+          "腕8本＋触腕2本"
+        ],
+        [
+          "オウムガイ",
+          "外側に殻がある"
+        ]
+      ],
+      "caption": "代表的な体のつくりの比較"
+    }
+  },
+  {
+    "id": "01419",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "イカが水を噴射して動くとき、体を進める力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "噴いた水の反作用"
+      },
+      {
+        "id": "B",
+        "text": "水の重力がなくなる力"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水を一方向に噴き出すと、体は反対向きの力を受けます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "通常の成体の腕など"
+      ],
+      "rows": [
+        [
+          "タコ",
+          "腕8本"
+        ],
+        [
+          "イカ",
+          "腕8本＋触腕2本"
+        ],
+        [
+          "オウムガイ",
+          "外側に殻がある"
+        ]
+      ],
+      "caption": "代表的な体のつくりの比較"
+    }
+  },
+  {
+    "id": "01420",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "オウムガイに外側の殻があることから、頭足類には？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "殻を持つ種類もいる"
+      },
+      {
+        "id": "B",
+        "text": "殻を持つ種類は絶対いない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "現生の頭足類にも、オウムガイのように外側の殻を持つ種類がいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "通常の成体の腕など"
+      ],
+      "rows": [
+        [
+          "タコ",
+          "腕8本"
+        ],
+        [
+          "イカ",
+          "腕8本＋触腕2本"
+        ],
+        [
+          "オウムガイ",
+          "外側に殻がある"
+        ]
+      ],
+      "caption": "代表的な体のつくりの比較"
+    }
+  },
+  {
+    "id": "01421",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "タコが背景に似た色や模様になることは、何に役立ち得る？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず光合成する"
+      },
+      {
+        "id": "B",
+        "text": "捕食者から隠れる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "背景に似せる擬態や保護色は、見つかりにくくする働きを持ちます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "通常の成体の腕など"
+      ],
+      "rows": [
+        [
+          "タコ",
+          "腕8本"
+        ],
+        [
+          "イカ",
+          "腕8本＋触腕2本"
+        ],
+        [
+          "オウムガイ",
+          "外側に殻がある"
+        ]
+      ],
+      "caption": "代表的な体のつくりの比較"
+    }
+  },
+  {
+    "id": "01422",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "カニが古い外骨格を脱ぐことを何という？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "脱皮"
+      },
+      {
+        "id": "B",
+        "text": "羽化"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "甲殻類は脱皮を繰り返しながら成長します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察順",
+        "カニの状態"
+      ],
+      "rows": [
+        [
+          "1",
+          "硬い古い外骨格"
+        ],
+        [
+          "2",
+          "古い外骨格を脱ぐ"
+        ],
+        [
+          "3",
+          "新しい外骨格が硬くなる"
+        ]
+      ],
+      "caption": "脱皮の模式的な順序"
+    }
+  },
+  {
+    "id": "01423",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "カニやエビの外骨格は、体のどこを支える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "背骨として内側"
+      },
+      {
+        "id": "B",
+        "text": "外側"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外骨格は体の外側をおおう硬い構造です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察順",
+        "カニの状態"
+      ],
+      "rows": [
+        [
+          "1",
+          "硬い古い外骨格"
+        ],
+        [
+          "2",
+          "古い外骨格を脱ぐ"
+        ],
+        [
+          "3",
+          "新しい外骨格が硬くなる"
+        ]
+      ],
+      "caption": "脱皮の模式的な順序"
+    }
+  },
+  {
+    "id": "01424",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "脱皮直後のカニが身を隠す利点は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "急に背骨ができる"
+      },
+      {
+        "id": "B",
+        "text": "柔らかい体を守れる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "新しい外骨格が硬くなるまで、傷ついたり食べられたりしやすくなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察順",
+        "カニの状態"
+      ],
+      "rows": [
+        [
+          "1",
+          "硬い古い外骨格"
+        ],
+        [
+          "2",
+          "古い外骨格を脱ぐ"
+        ],
+        [
+          "3",
+          "新しい外骨格が硬くなる"
+        ]
+      ],
+      "caption": "脱皮の模式的な順序"
+    }
+  },
+  {
+    "id": "01425",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "カニやエビが属する大きな仲間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "軟体動物"
+      },
+      {
+        "id": "B",
+        "text": "節足動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "甲殻類は節足動物に含まれ、関節のある付属肢などを持ちます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察順",
+        "カニの状態"
+      ],
+      "rows": [
+        [
+          "1",
+          "硬い古い外骨格"
+        ],
+        [
+          "2",
+          "古い外骨格を脱ぐ"
+        ],
+        [
+          "3",
+          "新しい外骨格が硬くなる"
+        ]
+      ],
+      "caption": "脱皮の模式的な順序"
+    }
+  },
+  {
+    "id": "01426",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "写真で見つけた空の外骨格は、必ず死骸そのもの？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "脱皮殻の可能性もある"
+      },
+      {
+        "id": "B",
+        "text": "必ず死亡した証拠"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "脱皮で残された殻の場合があります。空の殻だけで死亡とは断定できません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察順",
+        "カニの状態"
+      ],
+      "rows": [
+        [
+          "1",
+          "硬い古い外骨格"
+        ],
+        [
+          "2",
+          "古い外骨格を脱ぐ"
+        ],
+        [
+          "3",
+          "新しい外骨格が硬くなる"
+        ]
+      ],
+      "caption": "脱皮の模式的な順序"
+    }
+  },
+  {
+    "id": "01427",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "脱皮をしても、同じ個体の記録を追うことが大切なのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "成長の過程を区別するため"
+      },
+      {
+        "id": "B",
+        "text": "別の種へ必ず変わるため"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観察個体を追うことで、脱皮と大きさの変化の関係を調べられます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "観察順",
+        "カニの状態"
+      ],
+      "rows": [
+        [
+          "1",
+          "硬い古い外骨格"
+        ],
+        [
+          "2",
+          "古い外骨格を脱ぐ"
+        ],
+        [
+          "3",
+          "新しい外骨格が硬くなる"
+        ]
+      ],
+      "caption": "脱皮の模式的な順序"
+    }
+  },
+  {
+    "id": "01428",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ヒトデ・ウニ・ナマコの大きな分類は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "魚類"
+      },
+      {
+        "id": "B",
+        "text": "棘皮動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外見が異なっても、いずれも棘皮動物に含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "体の外見"
+      ],
+      "rows": [
+        [
+          "ヒトデ",
+          "腕が放射状"
+        ],
+        [
+          "ウニ",
+          "丸く、とげが多い"
+        ],
+        [
+          "ナマコ",
+          "細長い"
+        ]
+      ],
+      "caption": "海底で見られる動物の例"
+    }
+  },
+  {
+    "id": "01429",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ヒトデは名前にかかわらず、背骨のある魚？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "魚である"
+      },
+      {
+        "id": "B",
+        "text": "違う"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "ヒトデは背骨を持たない棘皮動物です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "体の外見"
+      ],
+      "rows": [
+        [
+          "ヒトデ",
+          "腕が放射状"
+        ],
+        [
+          "ウニ",
+          "丸く、とげが多い"
+        ],
+        [
+          "ナマコ",
+          "細長い"
+        ]
+      ],
+      "caption": "海底で見られる動物の例"
+    }
+  },
+  {
+    "id": "01430",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "多くの棘皮動物が移動などに使う、小さな管状の構造は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "管足"
+      },
+      {
+        "id": "B",
+        "text": "ひれ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "管足は水管系とつながり、移動や付着などに関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "体の外見"
+      ],
+      "rows": [
+        [
+          "ヒトデ",
+          "腕が放射状"
+        ],
+        [
+          "ウニ",
+          "丸く、とげが多い"
+        ],
+        [
+          "ナマコ",
+          "細長い"
+        ]
+      ],
+      "caption": "海底で見られる動物の例"
+    }
+  },
+  {
+    "id": "01431",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "多くの成体の棘皮動物の体の基本的な対称性は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "五放射相称"
+      },
+      {
+        "id": "B",
+        "text": "必ず二枚の殻で左右対称"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "多くの棘皮動物の成体では、5つを基本にした放射状の構造が見られます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "体の外見"
+      ],
+      "rows": [
+        [
+          "ヒトデ",
+          "腕が放射状"
+        ],
+        [
+          "ウニ",
+          "丸く、とげが多い"
+        ],
+        [
+          "ナマコ",
+          "細長い"
+        ]
+      ],
+      "caption": "海底で見られる動物の例"
+    }
+  },
+  {
+    "id": "01432",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ナマコの外見だけで、ヒトデと遠い仲間だと断定できる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ずできる"
+      },
+      {
+        "id": "B",
+        "text": "できない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "仲間分けには外見だけでなく、体のつくりなどを合わせて調べます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "体の外見"
+      ],
+      "rows": [
+        [
+          "ヒトデ",
+          "腕が放射状"
+        ],
+        [
+          "ウニ",
+          "丸く、とげが多い"
+        ],
+        [
+          "ナマコ",
+          "細長い"
+        ]
+      ],
+      "caption": "海底で見られる動物の例"
+    }
+  },
+  {
+    "id": "01433",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ヒトデの管足を動かす仕組みに深く関わるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水を使う水管系"
+      },
+      {
+        "id": "B",
+        "text": "背骨の関節だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "管足は水管系によって動きます。魚の骨格やひれの仕組みとは異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "体の外見"
+      ],
+      "rows": [
+        [
+          "ヒトデ",
+          "腕が放射状"
+        ],
+        [
+          "ウニ",
+          "丸く、とげが多い"
+        ],
+        [
+          "ナマコ",
+          "細長い"
+        ]
+      ],
+      "caption": "海底で見られる動物の例"
+    }
+  },
+  {
+    "id": "01434",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "サンゴの体をつくる小さな個体を何という？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "花粉"
+      },
+      {
+        "id": "B",
+        "text": "ポリプ"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "サンゴの多くは、小さな動物であるポリプが集まってできています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "生活の例"
+      ],
+      "rows": [
+        [
+          "クラゲ",
+          "水中を漂う"
+        ],
+        [
+          "イソギンチャク",
+          "付着するものが多い"
+        ],
+        [
+          "サンゴ",
+          "ポリプが集まるものが多い"
+        ]
+      ],
+      "caption": "海の動物の生活様式"
+    }
+  },
+  {
+    "id": "01435",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "サンゴは動かず枝のようでも、分類は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "陸上植物"
+      },
+      {
+        "id": "B",
+        "text": "動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "サンゴは刺胞動物です。外見が木の枝に似ていても植物ではありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "生活の例"
+      ],
+      "rows": [
+        [
+          "クラゲ",
+          "水中を漂う"
+        ],
+        [
+          "イソギンチャク",
+          "付着するものが多い"
+        ],
+        [
+          "サンゴ",
+          "ポリプが集まるものが多い"
+        ]
+      ],
+      "caption": "海の動物の生活様式"
+    }
+  },
+  {
+    "id": "01436",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "クラゲとイソギンチャクに共通する仲間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "甲殻類"
+      },
+      {
+        "id": "B",
+        "text": "刺胞動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "いずれも刺胞動物に含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "生活の例"
+      ],
+      "rows": [
+        [
+          "クラゲ",
+          "水中を漂う"
+        ],
+        [
+          "イソギンチャク",
+          "付着するものが多い"
+        ],
+        [
+          "サンゴ",
+          "ポリプが集まるものが多い"
+        ]
+      ],
+      "caption": "海の動物の生活様式"
+    }
+  },
+  {
+    "id": "01437",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "刺胞動物が餌の捕獲などに使う細胞は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "刺胞を持つ細胞"
+      },
+      {
+        "id": "B",
+        "text": "葉緑体だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "刺胞は餌の捕獲や防御に使われます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "生活の例"
+      ],
+      "rows": [
+        [
+          "クラゲ",
+          "水中を漂う"
+        ],
+        [
+          "イソギンチャク",
+          "付着するものが多い"
+        ],
+        [
+          "サンゴ",
+          "ポリプが集まるものが多い"
+        ]
+      ],
+      "caption": "海の動物の生活様式"
+    }
+  },
+  {
+    "id": "01438",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "サンゴが餌を捕らえる部分として適切なのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "触手"
+      },
+      {
+        "id": "B",
+        "text": "木の根"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "ポリプの触手で小さな生物や粒子などを捕らえます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "生活の例"
+      ],
+      "rows": [
+        [
+          "クラゲ",
+          "水中を漂う"
+        ],
+        [
+          "イソギンチャク",
+          "付着するものが多い"
+        ],
+        [
+          "サンゴ",
+          "ポリプが集まるものが多い"
+        ]
+      ],
+      "caption": "海の動物の生活様式"
+    }
+  },
+  {
+    "id": "01439",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "海底に付着する生物は、全て植物だと言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "言えない"
+      },
+      {
+        "id": "B",
+        "text": "全て植物である"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "サンゴやイソギンチャクなど、付着生活をする動物もいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "例",
+        "生活の例"
+      ],
+      "rows": [
+        [
+          "クラゲ",
+          "水中を漂う"
+        ],
+        [
+          "イソギンチャク",
+          "付着するものが多い"
+        ],
+        [
+          "サンゴ",
+          "ポリプが集まるものが多い"
+        ]
+      ],
+      "caption": "海の動物の生活様式"
+    }
+  },
+  {
+    "id": "01440",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この観察で小魚が多く見られたのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "Pは12、Qは4です。サンゴの多い区で小魚が多く観察されました。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "調査区",
+        "枝状のサンゴ",
+        "小魚の観察数"
+      ],
+      "rows": [
+        [
+          "P",
+          "多い",
+          "12"
+        ],
+        [
+          "Q",
+          "少ない",
+          "4"
+        ]
+      ],
+      "caption": "同面積・同時間の模式的な観察例"
+    }
+  },
+  {
+    "id": "01441",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "深海サンゴが他の生物に提供し得るものは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "隠れ場所や付着する場所"
+      },
+      {
+        "id": "B",
+        "text": "必ず太陽光"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "枝などの立体的な構造が、多様な生物のすみかになります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "調査区",
+        "枝状のサンゴ",
+        "小魚の観察数"
+      ],
+      "rows": [
+        [
+          "P",
+          "多い",
+          "12"
+        ],
+        [
+          "Q",
+          "少ない",
+          "4"
+        ]
+      ],
+      "caption": "同面積・同時間の模式的な観察例"
+    }
+  },
+  {
+    "id": "01442",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "サンゴは全て、明るい熱帯の浅瀬だけにいる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "深海にいる種類もある"
+      },
+      {
+        "id": "B",
+        "text": "浅瀬にしかいない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光の届かない冷たい深海にも、サンゴの生息する場所があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "調査区",
+        "枝状のサンゴ",
+        "小魚の観察数"
+      ],
+      "rows": [
+        [
+          "P",
+          "多い",
+          "12"
+        ],
+        [
+          "Q",
+          "少ない",
+          "4"
+        ]
+      ],
+      "caption": "同面積・同時間の模式的な観察例"
+    }
+  },
+  {
+    "id": "01443",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "日光の届かない深海サンゴが食物を得る方法の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "流れてくる粒子や小動物の捕獲"
+      },
+      {
+        "id": "B",
+        "text": "自身の葉での光合成"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "深海サンゴには、水中の食物を捕らえて利用するものがいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "調査区",
+        "枝状のサンゴ",
+        "小魚の観察数"
+      ],
+      "rows": [
+        [
+          "P",
+          "多い",
+          "12"
+        ],
+        [
+          "Q",
+          "少ない",
+          "4"
+        ]
+      ],
+      "caption": "同面積・同時間の模式的な観察例"
+    }
+  },
+  {
+    "id": "01444",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この2区だけで、サンゴが小魚増加の唯一の原因だと断定できる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず断定できる"
+      },
+      {
+        "id": "B",
+        "text": "できない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "流れなど別の条件も異なる可能性があります。関連と因果を区別します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "調査区",
+        "枝状のサンゴ",
+        "小魚の観察数"
+      ],
+      "rows": [
+        [
+          "P",
+          "多い",
+          "12"
+        ],
+        [
+          "Q",
+          "少ない",
+          "4"
+        ]
+      ],
+      "caption": "同面積・同時間の模式的な観察例"
+    }
+  },
+  {
+    "id": "01445",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "長い時間で育った深海サンゴが壊れたら、すぐ元通りになる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "すぐとは限らない"
+      },
+      {
+        "id": "B",
+        "text": "必ず翌日戻る"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "成長が遅い種類も多く、生息環境の回復に長い時間がかかり得ます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "調査区",
+        "枝状のサンゴ",
+        "小魚の観察数"
+      ],
+      "rows": [
+        [
+          "P",
+          "多い",
+          "12"
+        ],
+        [
+          "Q",
+          "少ない",
+          "4"
+        ]
+      ],
+      "caption": "同面積・同時間の模式的な観察例"
+    }
+  },
+  {
+    "id": "01446",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "サメの骨格を主につくるのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "外側の殻だけ"
+      },
+      {
+        "id": "B",
+        "text": "軟骨"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "サメは軟骨魚類です。骨格は主に軟骨からできています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "魚の例",
+        "主な骨格",
+        "浮き袋"
+      ],
+      "rows": [
+        [
+          "サメ",
+          "軟骨",
+          "ない"
+        ],
+        [
+          "マダイ",
+          "硬い骨",
+          "ある"
+        ]
+      ],
+      "caption": "代表例の比較。全魚種の一覧ではない"
+    }
+  },
+  {
+    "id": "01447",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "表で浮き袋がある魚は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "マダイ"
+      },
+      {
+        "id": "B",
+        "text": "サメ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "マダイのような浮き袋を持つ硬骨魚がいます。サメには浮き袋がありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "魚の例",
+        "主な骨格",
+        "浮き袋"
+      ],
+      "rows": [
+        [
+          "サメ",
+          "軟骨",
+          "ない"
+        ],
+        [
+          "マダイ",
+          "硬い骨",
+          "ある"
+        ]
+      ],
+      "caption": "代表例の比較。全魚種の一覧ではない"
+    }
+  },
+  {
+    "id": "01448",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "浮き袋のはたらきの一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "食物のかみ砕き"
+      },
+      {
+        "id": "B",
+        "text": "浮力の調節"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "気体を含む浮き袋は、魚が水中で浮く力の調節に関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "魚の例",
+        "主な骨格",
+        "浮き袋"
+      ],
+      "rows": [
+        [
+          "サメ",
+          "軟骨",
+          "ない"
+        ],
+        [
+          "マダイ",
+          "硬い骨",
+          "ある"
+        ]
+      ],
+      "caption": "代表例の比較。全魚種の一覧ではない"
+    }
+  },
+  {
+    "id": "01449",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "全ての魚が浮き袋を持つ、と言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "言えない"
+      },
+      {
+        "id": "B",
+        "text": "全て持つ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "サメなど浮き袋を持たない魚もいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "魚の例",
+        "主な骨格",
+        "浮き袋"
+      ],
+      "rows": [
+        [
+          "サメ",
+          "軟骨",
+          "ない"
+        ],
+        [
+          "マダイ",
+          "硬い骨",
+          "ある"
+        ]
+      ],
+      "caption": "代表例の比較。全魚種の一覧ではない"
+    }
+  },
+  {
+    "id": "01450",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "浮き袋内の気体が圧縮されると、同じ気体量なら体積は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "小さくなる"
+      },
+      {
+        "id": "B",
+        "text": "大きくなる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "気体は圧力が高くなると圧縮されます。深さの変化は気体の体積に関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "魚の例",
+        "主な骨格",
+        "浮き袋"
+      ],
+      "rows": [
+        [
+          "サメ",
+          "軟骨",
+          "ない"
+        ],
+        [
+          "マダイ",
+          "硬い骨",
+          "ある"
+        ]
+      ],
+      "caption": "代表例の比較。全魚種の一覧ではない"
+    }
+  },
+  {
+    "id": "01451",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "サメが浮力を得るしくみに関わる器官の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "植物の根"
+      },
+      {
+        "id": "B",
+        "text": "油を含む大きな肝臓"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "肝臓の油などが浮力に関わります。浮き方は魚の仲間によって異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "魚の例",
+        "主な骨格",
+        "浮き袋"
+      ],
+      "rows": [
+        [
+          "サメ",
+          "軟骨",
+          "ない"
+        ],
+        [
+          "マダイ",
+          "硬い骨",
+          "ある"
+        ]
+      ],
+      "caption": "代表例の比較。全魚種の一覧ではない"
+    }
+  },
+  {
+    "id": "01452",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "イルカなどが属するクジラの仲間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ヒゲクジラ類"
+      },
+      {
+        "id": "B",
+        "text": "ハクジラ類"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "イルカはハクジラ類に含まれます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "仲間",
+        "食物を得る例"
+      ],
+      "rows": [
+        [
+          "ハクジラ類",
+          "歯を持つ"
+        ],
+        [
+          "ヒゲクジラ類",
+          "ひげ板でこし取る"
+        ]
+      ],
+      "caption": "クジラの大きな区分"
+    }
+  },
+  {
+    "id": "01453",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ヒゲクジラ類が小さな餌をこし取る器官は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "魚のえら"
+      },
+      {
+        "id": "B",
+        "text": "ひげ板"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "ひげ板で水中の餌をこし取ります。呼吸器官のえらではありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "仲間",
+        "食物を得る例"
+      ],
+      "rows": [
+        [
+          "ハクジラ類",
+          "歯を持つ"
+        ],
+        [
+          "ヒゲクジラ類",
+          "ひげ板でこし取る"
+        ]
+      ],
+      "caption": "クジラの大きな区分"
+    }
+  },
+  {
+    "id": "01454",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "ハクジラ類が出した音の反射から物体を探ることは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光合成"
+      },
+      {
+        "id": "B",
+        "text": "反響定位"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "音を出し、戻る反射音の情報を利用する仕組みを反響定位といいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "仲間",
+        "食物を得る例"
+      ],
+      "rows": [
+        [
+          "ハクジラ類",
+          "歯を持つ"
+        ],
+        [
+          "ヒゲクジラ類",
+          "ひげ板でこし取る"
+        ]
+      ],
+      "caption": "クジラの大きな区分"
+    }
+  },
+  {
+    "id": "01455",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "イルカが水中の音を利用する活動は、餌探しだけ？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "仲間との情報交換にも使う"
+      },
+      {
+        "id": "B",
+        "text": "餌探しだけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "海の哺乳類は、周囲を探るほかコミュニケーションにも音を使います。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "仲間",
+        "食物を得る例"
+      ],
+      "rows": [
+        [
+          "ハクジラ類",
+          "歯を持つ"
+        ],
+        [
+          "ヒゲクジラ類",
+          "ひげ板でこし取る"
+        ]
+      ],
+      "caption": "クジラの大きな区分"
+    }
+  },
+  {
+    "id": "01456",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "クジラの呼吸に必要な酸素は、どこから取り入れる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水面で空気から"
+      },
+      {
+        "id": "B",
+        "text": "えらで海水から"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "クジラは肺で空気を呼吸するため、水面へ上がる必要があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "仲間",
+        "食物を得る例"
+      ],
+      "rows": [
+        [
+          "ハクジラ類",
+          "歯を持つ"
+        ],
+        [
+          "ヒゲクジラ類",
+          "ひげ板でこし取る"
+        ]
+      ],
+      "caption": "クジラの大きな区分"
+    }
+  },
+  {
+    "id": "01457",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "海中の録音で周囲の騒音が強いと、動物の音は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず大きく記録される"
+      },
+      {
+        "id": "B",
+        "text": "聞き分けにくくなることがある"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "周囲の音が重なると、動物の音の検出や分析が難しくなることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "仲間",
+        "食物を得る例"
+      ],
+      "rows": [
+        [
+          "ハクジラ類",
+          "歯を持つ"
+        ],
+        [
+          "ヒゲクジラ類",
+          "ひげ板でこし取る"
+        ]
+      ],
+      "caption": "クジラの大きな区分"
+    }
+  },
+  {
+    "id": "01458",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "透明な体が、隠れ場所の少ない水中で役立ち得る理由は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "常に魚より速く泳げる"
+      },
+      {
+        "id": "B",
+        "text": "体の輪郭が目立ちにくい"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "透明な体は背景との違いを小さくし、見つかりにくくすることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "体の特徴",
+        "環境"
+      ],
+      "rows": [
+        [
+          "透明な体",
+          "周囲に隠れ場所が少ない"
+        ],
+        [
+          "腹側の発光",
+          "上から弱い光が届く"
+        ]
+      ],
+      "caption": "中深層の適応を考える例"
+    }
+  },
+  {
+    "id": "01459",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "下から見る捕食者に対し、腹側の光で隠すのは何？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "上からの光にできる影"
+      },
+      {
+        "id": "B",
+        "text": "海底の岩の影だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "上からの弱い光に腹側の発光を合わせ、シルエットを目立たなくすることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "体の特徴",
+        "環境"
+      ],
+      "rows": [
+        [
+          "透明な体",
+          "周囲に隠れ場所が少ない"
+        ],
+        [
+          "腹側の発光",
+          "上から弱い光が届く"
+        ]
+      ],
+      "caption": "中深層の適応を考える例"
+    }
+  },
+  {
+    "id": "01460",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "腹側の発光で影を消すような方法は、どんな環境に関わる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "上から弱い光が届く環境"
+      },
+      {
+        "id": "B",
+        "text": "外からの光が全くない環境だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "背景となる上からの光に合わせる仕組みなので、その光のある中深層などに関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "体の特徴",
+        "環境"
+      ],
+      "rows": [
+        [
+          "透明な体",
+          "周囲に隠れ場所が少ない"
+        ],
+        [
+          "腹側の発光",
+          "上から弱い光が届く"
+        ]
+      ],
+      "caption": "中深層の適応を考える例"
+    }
+  },
+  {
+    "id": "01461",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "このような体の特徴は、全ての深海生物に同じ形である？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全て同一である"
+      },
+      {
+        "id": "B",
+        "text": "種によって異なる"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "すむ深さや生活のしかたによって、適応の特徴は異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "体の特徴",
+        "環境"
+      ],
+      "rows": [
+        [
+          "透明な体",
+          "周囲に隠れ場所が少ない"
+        ],
+        [
+          "腹側の発光",
+          "上から弱い光が届く"
+        ]
+      ],
+      "caption": "中深層の適応を考える例"
+    }
+  },
+  {
+    "id": "01462",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "保護色の有効性を試すとき、比べたい条件は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "体の色につけた名前だけ"
+      },
+      {
+        "id": "B",
+        "text": "体と背景の色の組合せ"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "目立ちやすさは背景との組合せで変わるため、体色と背景の両方を考えて比較します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "体の特徴",
+        "環境"
+      ],
+      "rows": [
+        [
+          "透明な体",
+          "周囲に隠れ場所が少ない"
+        ],
+        [
+          "腹側の発光",
+          "上から弱い光が届く"
+        ]
+      ],
+      "caption": "中深層の適応を考える例"
+    }
+  },
+  {
+    "id": "01463",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "赤い深海生物の体色を調べるとき、記録したい撮影条件は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "写真の保存名だけ"
+      },
+      {
+        "id": "B",
+        "text": "照明の色と強さ"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "照明条件が変わると見える色も変わります。体色の比較には撮影条件が重要です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "体の特徴",
+        "環境"
+      ],
+      "rows": [
+        [
+          "透明な体",
+          "周囲に隠れ場所が少ない"
+        ],
+        [
+          "腹側の発光",
+          "上から弱い光が届く"
+        ]
+      ],
+      "caption": "中深層の適応を考える例"
+    }
+  },
+  {
+    "id": "01464",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "模型で群れが最も深い場所にいる時刻は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0時"
+      },
+      {
+        "id": "B",
+        "text": "12時"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "12時は600mで、図の中では最も深い位置です。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ys": [
+        100,
+        400,
+        600,
+        400,
+        100
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "深さ(m)",
+      "caption": "ある群れの日周移動の模式値"
+    }
+  },
+  {
+    "id": "01465",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "0時と12時で、群れの深さは何m違う？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "700m"
+      },
+      {
+        "id": "B",
+        "text": "500m"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "600−100＝500mです。深さの数値が大きいほど深い位置です。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ys": [
+        100,
+        400,
+        600,
+        400,
+        100
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "深さ(m)",
+      "caption": "ある群れの日周移動の模式値"
+    }
+  },
+  {
+    "id": "01466",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "12時から24時の移動は、全体として？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "浅い方へ"
+      },
+      {
+        "id": "B",
+        "text": "深い方へ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "深さ600mから100mへ変わるので、浅い方へ移動しています。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ys": [
+        100,
+        400,
+        600,
+        400,
+        100
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "深さ(m)",
+      "caption": "ある群れの日周移動の模式値"
+    }
+  },
+  {
+    "id": "01467",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "夜に浅い層へ上がる動物の行動に関わる要因の一つは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "餌と捕食される危険の変化"
+      },
+      {
+        "id": "B",
+        "text": "全ての海水の消失"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "餌を得る機会と、明るい場所で見つかる危険などが関わります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ys": [
+        100,
+        400,
+        600,
+        400,
+        100
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "深さ(m)",
+      "caption": "ある群れの日周移動の模式値"
+    }
+  },
+  {
+    "id": "01468",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この模型の移動を、全ての動物が毎日行うと言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全てが必ず行う"
+      },
+      {
+        "id": "B",
+        "text": "言えない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "日周鉛直移動の有無や深さは、生物や環境によって異なります。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ys": [
+        100,
+        400,
+        600,
+        400,
+        100
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "深さ(m)",
+      "caption": "ある群れの日周移動の模式値"
+    }
+  },
+  {
+    "id": "01469",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "昼だけの採集で夜の分布をそのまま判断してよい？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "よくない"
+      },
+      {
+        "id": "B",
+        "text": "同じと決めてよい"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "昼夜で分布する深さが変わる生物がいます。採集時刻をそろえることも重要です。",
+    "figure": {
+      "kind": "chart",
+      "chartType": "line",
+      "xs": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ys": [
+        100,
+        400,
+        600,
+        400,
+        100
+      ],
+      "xLabel": "時刻(時)",
+      "yLabel": "深さ(m)",
+      "caption": "ある群れの日周移動の模式値"
+    }
+  },
+  {
+    "id": "01470",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この共生で有機物をつくる役割を主に担うのは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "共生細菌"
+      },
+      {
+        "id": "B",
+        "text": "チューブワームの葉"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "細菌が化学反応のエネルギーを使って有機物をつくります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "役割",
+        "利用・提供するもの"
+      ],
+      "rows": [
+        [
+          "共生細菌",
+          "化学反応から有機物をつくる"
+        ],
+        [
+          "チューブワーム",
+          "細菌のすむ体内の場所"
+        ]
+      ],
+      "caption": "熱水域のハオリムシ類の模式例"
+    }
+  },
+  {
+    "id": "01471",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "成体に口や消化管がないハオリムシ類が栄養を得る経路は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "体内の共生細菌から"
+      },
+      {
+        "id": "B",
+        "text": "必ず海藻の根から"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "共生細菌のつくる有機物に依存して暮らすものがいます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "役割",
+        "利用・提供するもの"
+      ],
+      "rows": [
+        [
+          "共生細菌",
+          "化学反応から有機物をつくる"
+        ],
+        [
+          "チューブワーム",
+          "細菌のすむ体内の場所"
+        ]
+      ],
+      "caption": "熱水域のハオリムシ類の模式例"
+    }
+  },
+  {
+    "id": "01472",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この関係を調べるとき、動物だけでなく調べる対象は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海面の波の高さだけ"
+      },
+      {
+        "id": "B",
+        "text": "体内の微生物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "動物と微生物の両方を調べることで、共生の仕組みに近づけます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "役割",
+        "利用・提供するもの"
+      ],
+      "rows": [
+        [
+          "共生細菌",
+          "化学反応から有機物をつくる"
+        ],
+        [
+          "チューブワーム",
+          "細菌のすむ体内の場所"
+        ]
+      ],
+      "caption": "熱水域のハオリムシ類の模式例"
+    }
+  },
+  {
+    "id": "01473",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "化学合成は、周囲の熱をそのまま食べることと同じ？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全く同じ"
+      },
+      {
+        "id": "B",
+        "text": "違う"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "化学反応から得るエネルギーを使います。単に水温が高いことだけとは異なります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "役割",
+        "利用・提供するもの"
+      ],
+      "rows": [
+        [
+          "共生細菌",
+          "化学反応から有機物をつくる"
+        ],
+        [
+          "チューブワーム",
+          "細菌のすむ体内の場所"
+        ]
+      ],
+      "caption": "熱水域のハオリムシ類の模式例"
+    }
+  },
+  {
+    "id": "01474",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "熱水の噴出が止まり成分の供給が変わると、生物群集は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "絶対に影響を受けない"
+      },
+      {
+        "id": "B",
+        "text": "変化する可能性がある"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "利用できる化学成分や環境が変わると、生物の暮らしも変わり得ます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "役割",
+        "利用・提供するもの"
+      ],
+      "rows": [
+        [
+          "共生細菌",
+          "化学反応から有機物をつくる"
+        ],
+        [
+          "チューブワーム",
+          "細菌のすむ体内の場所"
+        ]
+      ],
+      "caption": "熱水域のハオリムシ類の模式例"
+    }
+  },
+  {
+    "id": "01475",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "この共生の例だけで、深海の全動物が口を持たないと言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "言えない"
+      },
+      {
+        "id": "B",
+        "text": "全て口を持たない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "口や消化管を持つ深海動物も多くいます。特定の仲間の特徴を全体へ広げられません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "役割",
+        "利用・提供するもの"
+      ],
+      "rows": [
+        [
+          "共生細菌",
+          "化学反応から有機物をつくる"
+        ],
+        [
+          "チューブワーム",
+          "細菌のすむ体内の場所"
+        ]
+      ],
+      "caption": "熱水域のハオリムシ類の模式例"
+    }
+  },
+  {
+    "id": "01476",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "水1Lあたりの粒子数が多い試料は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "Pは2個/L、Qは1個/Lです。水量をそろえて比較します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "粒子数",
+        "調べた水量"
+      ],
+      "rows": [
+        [
+          "P",
+          "20個",
+          "10L"
+        ],
+        [
+          "Q",
+          "30個",
+          "30L"
+        ]
+      ],
+      "caption": "プラスチックと確認済みの仮想試料"
+    }
+  },
+  {
+    "id": "01477",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "Qの1Lあたりの粒子数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "1個"
+      },
+      {
+        "id": "B",
+        "text": "10個"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "30個÷30L＝1個/Lです。総数だけで濃さは決まりません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "粒子数",
+        "調べた水量"
+      ],
+      "rows": [
+        [
+          "P",
+          "20個",
+          "10L"
+        ],
+        [
+          "Q",
+          "30個",
+          "30L"
+        ]
+      ],
+      "caption": "プラスチックと確認済みの仮想試料"
+    }
+  },
+  {
+    "id": "01478",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "大きなプラスチックが細かく砕けると、物質そのものは必ずなくなる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず完全になくなる"
+      },
+      {
+        "id": "B",
+        "text": "なくなるとは限らない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "細分化は分解して消えることとは異なり、小さな粒として残る場合があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "粒子数",
+        "調べた水量"
+      ],
+      "rows": [
+        [
+          "P",
+          "20個",
+          "10L"
+        ],
+        [
+          "Q",
+          "30個",
+          "30L"
+        ]
+      ],
+      "caption": "プラスチックと確認済みの仮想試料"
+    }
+  },
+  {
+    "id": "01479",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "小さな粒を見ただけで、全てプラスチックと断定できる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "できない"
+      },
+      {
+        "id": "B",
+        "text": "必ずできる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "砂や生物由来の粒もあります。材質の分析などで確認します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "粒子数",
+        "調べた水量"
+      ],
+      "rows": [
+        [
+          "P",
+          "20個",
+          "10L"
+        ],
+        [
+          "Q",
+          "30個",
+          "30L"
+        ]
+      ],
+      "caption": "プラスチックと確認済みの仮想試料"
+    }
+  },
+  {
+    "id": "01480",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "海の微小プラスチックは、水面だけにしかない？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海底の堆積物にも見つかる"
+      },
+      {
+        "id": "B",
+        "text": "水面にしかない"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "微小プラスチックは表層だけでなく、海底の堆積物などからも見つかっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "粒子数",
+        "調べた水量"
+      ],
+      "rows": [
+        [
+          "P",
+          "20個",
+          "10L"
+        ],
+        [
+          "Q",
+          "30個",
+          "30L"
+        ]
+      ],
+      "caption": "プラスチックと確認済みの仮想試料"
+    }
+  },
+  {
+    "id": "01481",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 2,
+    "question": "試料を採る器具から粒が混入していないか調べる対照は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "粒を多く加えた試料だけ"
+      },
+      {
+        "id": "B",
+        "text": "空試験用の試料"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "採集・処理に伴う混入を調べる空試験を行い、結果の解釈に役立てます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "試料",
+        "粒子数",
+        "調べた水量"
+      ],
+      "rows": [
+        [
+          "P",
+          "20個",
+          "10L"
+        ],
+        [
+          "Q",
+          "30個",
+          "30L"
+        ]
+      ],
+      "caption": "プラスチックと確認済みの仮想試料"
+    }
+  },
+  {
+    "id": "01482",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海面に最も近い海底の地点は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "R"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水深が最も小さい1000mのPが、海面に近い地点です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "海面からの深さ",
+        "海底の状態"
+      ],
+      "rows": [
+        [
+          "P",
+          "1000m",
+          "岩"
+        ],
+        [
+          "Q",
+          "3000m",
+          "砂泥"
+        ],
+        [
+          "R",
+          "4000m",
+          "砂泥"
+        ]
+      ],
+      "caption": "海山と周辺の模式値"
+    }
+  },
+  {
+    "id": "01483",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "Pの頂部とRの海底との高低差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5000m"
+      },
+      {
+        "id": "B",
+        "text": "3000m"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "4000−1000＝3000mです。水深の差から高低差を求めます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "海面からの深さ",
+        "海底の状態"
+      ],
+      "rows": [
+        [
+          "P",
+          "1000m",
+          "岩"
+        ],
+        [
+          "Q",
+          "3000m",
+          "砂泥"
+        ],
+        [
+          "R",
+          "4000m",
+          "砂泥"
+        ]
+      ],
+      "caption": "海山と周辺の模式値"
+    }
+  },
+  {
+    "id": "01484",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海山の頂部は、必ず海面から出ている？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず島として出ている"
+      },
+      {
+        "id": "B",
+        "text": "海面下にある"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海山は海底にそびえる山で、頂部は海面下にあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "海面からの深さ",
+        "海底の状態"
+      ],
+      "rows": [
+        [
+          "P",
+          "1000m",
+          "岩"
+        ],
+        [
+          "Q",
+          "3000m",
+          "砂泥"
+        ],
+        [
+          "R",
+          "4000m",
+          "砂泥"
+        ]
+      ],
+      "caption": "海山と周辺の模式値"
+    }
+  },
+  {
+    "id": "01485",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "岩に固着する生物の調査場所として、表でまず選ぶなら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Q"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "Pでは岩が確認されています。海底の材質は生物のすみかに関わります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "海面からの深さ",
+        "海底の状態"
+      ],
+      "rows": [
+        [
+          "P",
+          "1000m",
+          "岩"
+        ],
+        [
+          "Q",
+          "3000m",
+          "砂泥"
+        ],
+        [
+          "R",
+          "4000m",
+          "砂泥"
+        ]
+      ],
+      "caption": "海山と周辺の模式値"
+    }
+  },
+  {
+    "id": "01486",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "砂泥に潜る生物を探すなら、岩だけの場所と同じ方法で十分？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "対象に合わせて方法を考える"
+      },
+      {
+        "id": "B",
+        "text": "表面写真だけで必ず全て分かる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "砂泥の中にいる生物は、表面の写真だけでは見つからないことがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "海面からの深さ",
+        "海底の状態"
+      ],
+      "rows": [
+        [
+          "P",
+          "1000m",
+          "岩"
+        ],
+        [
+          "Q",
+          "3000m",
+          "砂泥"
+        ],
+        [
+          "R",
+          "4000m",
+          "砂泥"
+        ]
+      ],
+      "caption": "海山と周辺の模式値"
+    }
+  },
+  {
+    "id": "01487",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "PとQで生物が違っても、深さだけが原因と言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず深さだけが原因"
+      },
+      {
+        "id": "B",
+        "text": "言えない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "底質も違います。複数の環境条件が同時に変わっている点に注意します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "海面からの深さ",
+        "海底の状態"
+      ],
+      "rows": [
+        [
+          "P",
+          "1000m",
+          "岩"
+        ],
+        [
+          "Q",
+          "3000m",
+          "砂泥"
+        ],
+        [
+          "R",
+          "4000m",
+          "砂泥"
+        ]
+      ],
+      "caption": "海山と周辺の模式値"
+    }
+  },
+  {
+    "id": "01488",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "この模型で500mを通過する量は、表層生産量の何%？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "90%"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "10÷100×100＝10%です。表層でできた全量が深く届くわけではありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "過程",
+        "有機炭素の相対量"
+      ],
+      "rows": [
+        [
+          "表層で生産",
+          "100"
+        ],
+        [
+          "500mを通過",
+          "10"
+        ],
+        [
+          "堆積物に残る",
+          "1"
+        ]
+      ],
+      "caption": "一定期間の模式的な収支"
+    }
+  },
+  {
+    "id": "01489",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "堆積物に残る量は、表層生産量の何%？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "1%"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "1÷100×100＝1%です。この模型の値であって、海全体に共通の固定値ではありません。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "過程",
+        "有機炭素の相対量"
+      ],
+      "rows": [
+        [
+          "表層で生産",
+          "100"
+        ],
+        [
+          "500mを通過",
+          "10"
+        ],
+        [
+          "堆積物に残る",
+          "1"
+        ]
+      ],
+      "caption": "一定期間の模式的な収支"
+    }
+  },
+  {
+    "id": "01490",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "この模型で500mを通った量のうち、堆積物に残る割合は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "1%"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "1÷10×100＝10%です。どの量を分母にするかを確かめます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "過程",
+        "有機炭素の相対量"
+      ],
+      "rows": [
+        [
+          "表層で生産",
+          "100"
+        ],
+        [
+          "500mを通過",
+          "10"
+        ],
+        [
+          "堆積物に残る",
+          "1"
+        ]
+      ],
+      "caption": "一定期間の模式的な収支"
+    }
+  },
+  {
+    "id": "01491",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "有機物が深海で呼吸・分解されると、炭素は何にも戻り得る？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず岩石だけ"
+      },
+      {
+        "id": "B",
+        "text": "二酸化炭素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "有機物の炭素は、呼吸や分解によって二酸化炭素へ戻ることがあります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "過程",
+        "有機炭素の相対量"
+      ],
+      "rows": [
+        [
+          "表層で生産",
+          "100"
+        ],
+        [
+          "500mを通過",
+          "10"
+        ],
+        [
+          "堆積物に残る",
+          "1"
+        ]
+      ],
+      "caption": "一定期間の模式的な収支"
+    }
+  },
+  {
+    "id": "01492",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "生物ポンプの「ポンプ」は、海底の機械だけを指す？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "生物などによる炭素輸送の呼び名"
+      },
+      {
+        "id": "B",
+        "text": "必ず人工の機械だけ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "生物の働きや粒の沈降などで、炭素が表層から深い海へ運ばれる過程を指します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "過程",
+        "有機炭素の相対量"
+      ],
+      "rows": [
+        [
+          "表層で生産",
+          "100"
+        ],
+        [
+          "500mを通過",
+          "10"
+        ],
+        [
+          "堆積物に残る",
+          "1"
+        ]
+      ],
+      "caption": "一定期間の模式的な収支"
+    }
+  },
+  {
+    "id": "01493",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 3,
+    "question": "深い海へ届いた炭素は、全て永久に閉じ込められる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず永久に残る"
+      },
+      {
+        "id": "B",
+        "text": "そうとは限らない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "分解や循環などで行方が変わります。輸送された量と長期に残る量は区別します。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "過程",
+        "有機炭素の相対量"
+      ],
+      "rows": [
+        [
+          "表層で生産",
+          "100"
+        ],
+        [
+          "500mを通過",
+          "10"
+        ],
+        [
+          "堆積物に残る",
+          "1"
+        ]
+      ],
+      "caption": "一定期間の模式的な収支"
+    }
+  },
+  {
+    "id": "01494",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "新しい種類かを検討するとき、最も適切な進め方は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "見慣れない写真1枚だけで断定する"
+      },
+      {
+        "id": "B",
+        "text": "既知の種と複数の資料を比較する"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "形態や遺伝的な特徴などを比較し、既知の種との違いを確かめます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "資料",
+        "得られる情報の例"
+      ],
+      "rows": [
+        [
+          "映像",
+          "外形や行動"
+        ],
+        [
+          "標本",
+          "細かな体の構造"
+        ],
+        [
+          "DNA",
+          "遺伝的な特徴"
+        ]
+      ],
+      "caption": "研究で使う資料の例"
+    }
+  },
+  {
+    "id": "01495",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "映像だけでは調べにくいものの一例は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "内部の細かな構造"
+      },
+      {
+        "id": "B",
+        "text": "映っている動き"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "標本の観察など、映像とは異なる方法で得られる情報があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "資料",
+        "得られる情報の例"
+      ],
+      "rows": [
+        [
+          "映像",
+          "外形や行動"
+        ],
+        [
+          "標本",
+          "細かな体の構造"
+        ],
+        [
+          "DNA",
+          "遺伝的な特徴"
+        ]
+      ],
+      "caption": "研究で使う資料の例"
+    }
+  },
+  {
+    "id": "01496",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "DNAの情報を使えば、形の観察はどんな研究でも不要になる？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "全て不要になる"
+      },
+      {
+        "id": "B",
+        "text": "不要とは限らない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "形態と遺伝情報など、異なる種類の証拠を組み合わせることが重要です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "資料",
+        "得られる情報の例"
+      ],
+      "rows": [
+        [
+          "映像",
+          "外形や行動"
+        ],
+        [
+          "標本",
+          "細かな体の構造"
+        ],
+        [
+          "DNA",
+          "遺伝的な特徴"
+        ]
+      ],
+      "caption": "研究で使う資料の例"
+    }
+  },
+  {
+    "id": "01497",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "研究中の生物につけた仮の呼び名は、必ず正式な学名？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "必ず正式な学名である"
+      },
+      {
+        "id": "B",
+        "text": "必ずしもそうではない"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "現場の仮称と、研究を経て公表される正式な学名は区別されます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "資料",
+        "得られる情報の例"
+      ],
+      "rows": [
+        [
+          "映像",
+          "外形や行動"
+        ],
+        [
+          "標本",
+          "細かな体の構造"
+        ],
+        [
+          "DNA",
+          "遺伝的な特徴"
+        ]
+      ],
+      "caption": "研究で使う資料の例"
+    }
+  },
+  {
+    "id": "01498",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "未確認の形が映っただけで、架空の巨大生物の実在証拠と言える？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "言えない"
+      },
+      {
+        "id": "B",
+        "text": "必ず証拠になる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "既知の生物や撮影条件など、他の説明も検討する必要があります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "資料",
+        "得られる情報の例"
+      ],
+      "rows": [
+        [
+          "映像",
+          "外形や行動"
+        ],
+        [
+          "標本",
+          "細かな体の構造"
+        ],
+        [
+          "DNA",
+          "遺伝的な特徴"
+        ]
+      ],
+      "caption": "研究で使う資料の例"
+    }
+  },
+  {
+    "id": "01499",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 2,
+    "question": "標本に採集地点と水深を記録する理由は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "生息環境と結びつけるため"
+      },
+      {
+        "id": "B",
+        "text": "生物の体長が記録なしで決まるため"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "採集情報は分布や環境を調べ、他の研究と比較するために必要です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "資料",
+        "得られる情報の例"
+      ],
+      "rows": [
+        [
+          "映像",
+          "外形や行動"
+        ],
+        [
+          "標本",
+          "細かな体の構造"
+        ],
+        [
+          "DNA",
+          "遺伝的な特徴"
+        ]
+      ],
+      "caption": "研究で使う資料の例"
+    }
+  },
+  {
+    "id": "01500",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "PからRまで東向きに進む距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4km"
+      },
+      {
+        "id": "B",
+        "text": "400km"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "東向きの位置が0kmから4kmへ変わるため、距離は4kmです。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "東向きの距離",
+        "水深"
+      ],
+      "rows": [
+        [
+          "P",
+          "0km",
+          "2000m"
+        ],
+        [
+          "Q",
+          "2km",
+          "2200m"
+        ],
+        [
+          "R",
+          "4km",
+          "2000m"
+        ]
+      ],
+      "caption": "同じ南北位置の模式的な測線"
+    }
+  },
+  {
+    "id": "01501",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "P・Q・Rで最も深い海底は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "Qは2200mで、PとRの2000mより深くなっています。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "東向きの距離",
+        "水深"
+      ],
+      "rows": [
+        [
+          "P",
+          "0km",
+          "2000m"
+        ],
+        [
+          "Q",
+          "2km",
+          "2200m"
+        ],
+        [
+          "R",
+          "4km",
+          "2000m"
+        ]
+      ],
+      "caption": "同じ南北位置の模式的な測線"
+    }
+  },
+  {
+    "id": "01502",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "PからQへ進むと、海底は全体として？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "200m深くなる"
+      },
+      {
+        "id": "B",
+        "text": "200m浅くなる"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水深が2000mから2200mへ増えるので、200m深くなります。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "東向きの距離",
+        "水深"
+      ],
+      "rows": [
+        [
+          "P",
+          "0km",
+          "2000m"
+        ],
+        [
+          "Q",
+          "2km",
+          "2200m"
+        ],
+        [
+          "R",
+          "4km",
+          "2000m"
+        ]
+      ],
+      "caption": "同じ南北位置の模式的な測線"
+    }
+  },
+  {
+    "id": "01503",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "QからRへ2km進むのに、速さ1km/時なら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2時間"
+      },
+      {
+        "id": "B",
+        "text": "30分"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "時間＝距離÷速さなので、2÷1＝2時間です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "東向きの距離",
+        "水深"
+      ],
+      "rows": [
+        [
+          "P",
+          "0km",
+          "2000m"
+        ],
+        [
+          "Q",
+          "2km",
+          "2200m"
+        ],
+        [
+          "R",
+          "4km",
+          "2000m"
+        ]
+      ],
+      "caption": "同じ南北位置の模式的な測線"
+    }
+  },
+  {
+    "id": "01504",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "海底地図で、同じ水深を結んだ線は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "等深線"
+      },
+      {
+        "id": "B",
+        "text": "等温線"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "等深線は同じ深さを結ぶ線です。等温線は同じ温度を結びます。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "東向きの距離",
+        "水深"
+      ],
+      "rows": [
+        [
+          "P",
+          "0km",
+          "2000m"
+        ],
+        [
+          "Q",
+          "2km",
+          "2200m"
+        ],
+        [
+          "R",
+          "4km",
+          "2000m"
+        ]
+      ],
+      "caption": "同じ南北位置の模式的な測線"
+    }
+  },
+  {
+    "id": "01505",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 2,
+    "question": "同じ間隔の等深線が密に集まる場所は、一般に？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "斜面が急"
+      },
+      {
+        "id": "B",
+        "text": "斜面が緩やか"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "短い水平距離で同じ深さの差が生じるため、線が密な場所ほど急な斜面です。",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "地点",
+        "東向きの距離",
+        "水深"
+      ],
+      "rows": [
+        [
+          "P",
+          "0km",
+          "2000m"
+        ],
+        [
+          "Q",
+          "2km",
+          "2200m"
+        ],
+        [
+          "R",
+          "4km",
+          "2000m"
+        ]
+      ],
+      "caption": "同じ南北位置の模式的な測線"
+    }
   }
 ]

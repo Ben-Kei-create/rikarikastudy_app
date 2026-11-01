@@ -89,4 +89,18 @@ final class ReleaseContentUITests: XCTestCase {
             app.terminate()
         }
     }
+
+    func testCompletedSeaBankQuestionsAtNormalAndLargestText() {
+        for (ids, large) in [(["01296", "01326", "01350", "01416", "01500"], false),
+                             (["01314", "01386", "01470", "01494"], true)] {
+            let app = launch(ids: ids, large: large, xp: 20000, allStages: true)
+            app.buttons["スタート"].tap()
+            for id in ids {
+                XCTAssertTrue(app.staticTexts["question-\(id)"].waitForExistence(timeout: 5))
+                capture(app, "sea-complete-\(large ? "large" : "normal")-\(id)")
+                answer(app, id: id)
+            }
+            app.terminate()
+        }
+    }
 }
