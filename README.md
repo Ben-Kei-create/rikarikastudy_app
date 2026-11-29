@@ -71,6 +71,8 @@ xcrun swiftc -parse-as-library doparika/Views/WorldSectionLayout.swift tools/che
 
 今回の確認は `docs/qa/full-release-20261101.md`、過去時点の記録は `docs/qa/asset-readiness.md` を参照。
 
+2026年11月29日、ユーザーからApp Storeへの申請完了の報告を受領。承認・配信開始および審査対象のバージョン／ビルド番号は未照合。準備資料は `docs/release/1.1-ja.md`。
+
 ## 宇宙追加問題と更新時の表示
 
 - 追加40問（`01156`〜`01195`）の作問元: `tools/question_sources/space_figures_20261029.txt`。出典と模擬データの区別は同名の `.sources.json`。既存ID・問題は変更しない。
