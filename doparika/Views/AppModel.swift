@@ -153,6 +153,35 @@ final class AppModel {
         return true
     }
 
+    struct Achievement: Identifiable {
+        let title: String
+        let goal: String
+        let icon: String
+        let count: Int
+        let target: Int
+        var id: String { title }
+        var earned: Bool { count >= target }
+    }
+
+    func achievements() -> [Achievement] {
+        let stats = subjectStats()
+        let solved = stats.reduce(0) { $0 + $1.correct }
+        return [
+            Achievement(title: "はじめの一歩", goal: "最後までプレイ", icon: "flag.fill",
+                        count: store.sessionsCompleted, target: 1),
+            Achievement(title: "理科の四つ星", goal: "正解した分野", icon: "sparkles",
+                        count: stats.filter { $0.correct > 0 }.count, target: 4),
+            Achievement(title: "標本コレクター", goal: "答えた問題の種類", icon: "books.vertical.fill",
+                        count: unlockedIDs.count, target: 100),
+            Achievement(title: "探究の達人", goal: "累計の正解数", icon: "medal.fill",
+                        count: solved, target: 500)
+        ]
+    }
+
+    func missedQuestionIDs() -> Set<String> {
+        Set(store.records().filter { $0.wrongCount > 0 && !$0.lastCorrect }.map(\.questionID))
+    }
+
     /// Correct / wrong answers per field, from the saved records.
     func subjectStats() -> [SubjectStat] {
         var counts: [String: (correct: Int, wrong: Int)] = [:]
@@ -230,7 +259,8 @@ final class AppModel {
         let history = store.records().map {
             QuestionSelector.History(questionID: $0.questionID, wrongCount: $0.wrongCount,
                                      lastCorrect: $0.lastCorrect, lastWrongAt: $0.lastWrongAt,
-                                     lastWrongLevel: $0.lastWrongLevel, lastAnsweredAt: $0.lastAnsweredAt)
+                                     lastWrongLevel: $0.lastWrongLevel, lastAnsweredAt: $0.lastAnsweredAt,
+                                     correctCount: $0.correctCount)
         }
         // A stage with a small bank borrows unanswered questions from the stages before it.
         let earlier = FeatureFlags.availableStages.filter { $0.config.levels.lowerBound < stage.config.levels.lowerBound }
@@ -253,7 +283,7 @@ final class AppModel {
                 let swapped = [Choice(id: "A", text: q.choices[1].text), Choice(id: "B", text: q.choices[0].text)]
                 return Question(id: q.id, stage: q.stage, grade: q.grade, subject: q.subject, difficulty: q.difficulty,
                                 question: q.question, choices: swapped, correctChoiceId: "A", explanation: q.explanation,
-                                figure: q.figure)
+                                figure: q.figure, practiceGroup: q.practiceGroup)
             }
         }
         // QA aid: `-debugLongestFirst YES` puts the longest question and the longest explanation first.

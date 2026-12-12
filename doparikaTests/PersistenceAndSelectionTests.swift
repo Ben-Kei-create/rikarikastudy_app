@@ -4,6 +4,66 @@ import SwiftData
 
 @MainActor
 final class PersistenceAndSelectionTests: XCTestCase {
+    func testReviewReservesTwoOfThreeSlotsForLowestAccuracy() throws {
+        let env = try TestEnv()
+        let qs = env.model.repository.questions(for: .mountain)
+        let physicsItems = Array(qs.filter { $0.subject == "physics" }.prefix(3))
+        let biologyItems = Array(qs.filter { $0.subject == "biology" }.prefix(4))
+        func record(_ q: Question, correct: Int, wrong: Int, level: Int) -> QuestionSelector.History {
+            .init(questionID: q.id, wrongCount: wrong, lastCorrect: false,
+                  lastWrongAt: .now, lastWrongLevel: level, lastAnsweredAt: .now, correctCount: correct)
+        }
+        let history = physicsItems.map { record($0, correct: 0, wrong: 1, level: 1) }
+            + biologyItems.map { record($0, correct: 8, wrong: 2, level: 4) }
+        let picked = QuestionSelector.select(all: qs, history: history, currentLevel: 5)
+        XCTAssertEqual(picked.filter { physicsItems.contains($0) }.count, 2)
+        XCTAssertEqual(picked.filter { biologyItems.contains($0) }.count, 1)
+        XCTAssertEqual(Set(picked.map(\.id)).count, 10)
+    }
+
+    func testNewPracticeGroupsAreSpreadAcrossRuns() {
+        let repo = QuestionRepository()
+        XCTAssertEqual(repo.questions.filter { $0.practiceGroup != nil }.count, 480)
+        for stage in Stage.allCases {
+            let bank = repo.questions(for: stage).filter { $0.practiceGroup != nil }
+            let picked = QuestionSelector.select(all: bank, history: [], currentLevel: 1, size: 30)
+            XCTAssertEqual(Set(picked.compactMap(\.practiceGroup)).count, 30)
+        }
+    }
+
+    func testAchievementsSurviveReopenAndClearOnReset() throws {
+        let env = try TestEnv()
+        let model = env.model
+        XCTAssertFalse(model.achievements().contains(where: \.earned))
+        for subject in SubjectStat.order {
+            let q = try XCTUnwrap(model.repository.questions.first { $0.subject == subject })
+            model.record(question: q, correct: true)
+        }
+        model.finishSession()
+        let reopened = AppModel(context: env.container.mainContext, flags: model.flags)
+        XCTAssertEqual(reopened.achievements().filter(\.earned).count, 2)
+        reopened.resetProgress()
+        XCTAssertFalse(reopened.achievements().contains(where: \.earned))
+    }
+
+    func testCollectionFiltersRespectLocksAndLatestAnswer() throws {
+        let env = try TestEnv()
+        let model = env.model
+        let qs = Array(model.repository.questions(for: .mountain).prefix(3))
+        model.record(question: qs[0], correct: false)
+        model.record(question: qs[1], correct: true)
+        let rows = CollectionService.rows(for: .mountain, questions: qs, unlockedIDs: model.unlockedIDs)
+        let missed = model.missedQuestionIDs()
+        XCTAssertEqual(missed, [qs[0].id])
+        XCTAssertEqual(CollectionFilter.all.apply(to: rows, missedIDs: missed).count, 3)
+        XCTAssertEqual(CollectionFilter.answered.apply(to: rows, missedIDs: missed).map(\.id),
+                       [qs[0].id, qs[1].id])
+        XCTAssertEqual(CollectionFilter.missed.apply(to: rows, missedIDs: missed.union([qs[2].id])).map(\.id),
+                       [qs[0].id])
+        model.record(question: qs[0], correct: true)
+        XCTAssertTrue(CollectionFilter.missed.apply(to: rows, missedIDs: model.missedQuestionIDs()).isEmpty)
+    }
+
     func testXPUnlockedAndWrongHistorySurviveReopen() throws {
         let env = try TestEnv()
         let q = env.model.repository.questions(for: .mountain)

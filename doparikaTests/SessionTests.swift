@@ -6,6 +6,38 @@ import UIKit
 final class SessionTests: XCTestCase {
     private func correctID(_ s: QuizSession) -> String { s.engine.current.correctChoiceId }
 
+    func testReviewSuccessUsesPriorAnswerAndGivesOnlyNormalXP() throws {
+        let env = try TestEnv()
+        let q = try XCTUnwrap(env.model.repository.questions(for: .mountain).first)
+        env.model.record(question: q, correct: false)
+        let clock = FakeClock()
+        let session = env.session(clock: clock)
+        session.configure(viewportHeight: 874, width: 402)
+        XCTAssertTrue(session.recoveredIDs.isEmpty)
+        answerAll(session, clock: clock, correct: true)
+        XCTAssertEqual(session.recoveredIDs, [q.id])
+        XCTAssertFalse(env.model.missedQuestionIDs().contains(q.id))
+        XCTAssertEqual(session.engine.earnedXP, session.engine.total * QuizEngine.xpPerCorrect)
+        let retry = env.session(clock: clock)
+        retry.configure(viewportHeight: 874, width: 402)
+        answerAll(retry, clock: clock, correct: true)
+        XCTAssertTrue(retry.recoveredIDs.isEmpty)
+    }
+
+    func testResultReviewIncludesTimeoutAndWrongAnswerOnlyOnce() throws {
+        let qs = Array(QuestionRepository().questions.prefix(3))
+        let engine = QuizEngine(questions: qs)
+        engine.tick(QuizEngine.timeLimit)
+        engine.answer(choiceID: qs[0].correctChoiceId)
+        engine.next()
+        engine.answer(choiceID: qs[1].correctChoiceId == "A" ? "B" : "A")
+        engine.next()
+        engine.answer(choiceID: qs[2].correctChoiceId)
+        engine.next()
+        XCTAssertEqual(engine.phase, .finished)
+        XCTAssertEqual(engine.mistakes, Array(qs.prefix(2)))
+    }
+
     func testAnswerAfterDeadlineIsTimeoutEvenIfTickerHasNotRun() throws {
         let clock = FakeClock(), env = try TestEnv()
         let s = env.session(clock: clock)
@@ -68,6 +100,17 @@ final class SessionTests: XCTestCase {
             s.answer(id)
             for _ in 0..<150 { clock.advance(1.0 / 60); s.advance() }   // let the dive/fall finish
             s.next()
+        }
+    }
+
+    func testFirstFinishAwardAppearsOnlyOnceEvenWithNoCorrectAnswers() throws {
+        let env = try TestEnv()
+        for run in 1...2 {
+            let clock = FakeClock()
+            let session = env.session(clock: clock)
+            session.configure(viewportHeight: 874, width: 402)
+            answerAll(session, clock: clock, correct: false)
+            XCTAssertEqual(session.newAwards.map(\.title), run == 1 ? ["はじめの一歩"] : [])
         }
     }
 

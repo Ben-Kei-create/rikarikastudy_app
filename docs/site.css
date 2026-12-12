@@ -1,0 +1,172 @@
+@font-face {
+  font-family: Rounded;
+  src: url(assets/rounded.woff) format('woff');
+  font-weight: 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --gold: #ffca46;
+  --night: #071128;
+  --white: #fffdf6;
+  --muted: #c4d2e7;
+  --display: Rounded, "Hiragino Maru Gothic ProN", sans-serif;
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body {
+  margin: 0;
+  font: 500 1rem/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  color: var(--white);
+  background: var(--night);
+  isolation: isolate;
+}
+.wrap { width: min(86%,1120px); margin-inline: auto }
+button, a { color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent }
+button { padding: 0; background: none; border: none }
+a { text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: .35em }
+:focus-visible { outline: 3px solid #56cfff; outline-offset: 4px }
+button:active { transform: translateY(2px) }
+h1,h2,p,dl,dd { margin: 0 }
+h1,h2,dt,strong,button { font-family: var(--display); font-weight: 900 }
+header, nav, .section-title, footer { display: flex; align-items: center; justify-content: space-between }
+header { height: 88px }
+.logo { width: 158px; height: auto }
+nav { font-size: .9rem; font-weight: bold; gap: clamp(18px,3vw,50px); text-shadow: 0 2px 5px #00102c, 0 0 12px #061027 }
+nav a,footer a { padding-block: 10px }
+.hero { position: relative; padding-block: clamp(60px,6vw,90px) 106px }
+.hero::before, .hero::after {
+  position: absolute;
+  content: "";
+  inset: -88px 0 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero::before {
+  background: radial-gradient(ellipse at 15% 35%,#143269 0,transparent 53%),
+              radial-gradient(ellipse at 70% 0%,#164a89,transparent 65%);
+}
+.hero::after {
+  background: linear-gradient(#061331bf,transparent 22%,transparent 72%,var(--night)),
+              url(assets/cover.webp) center 0% / cover no-repeat;
+  left: 34%;
+  mask-image: linear-gradient(90deg,transparent,#000 40%);
+}
+.hero .wrap::before {
+  content:""; position:absolute; z-index:-1; inset:-88px 0 0; pointer-events:none;
+  background: radial-gradient(circle at 15% 13%,#fffffe 0.6px,transparent 1.4px) 0 0/153px 171px,
+              radial-gradient(circle at 77% 54%,#c4e1ff 1px,transparent 1.5px) 0 0/227px 143px;
+  opacity:.34;
+}
+.kicker { color: var(--gold); font: 900 1rem/1.6 var(--display); letter-spacing: .12em }
+.kicker::before, .section-title h2::before { content:"✦"; margin-right:.55em; color:var(--gold) }
+h1 { margin: 19px 0; font-size: clamp(3rem,5.1vw,4.75rem); line-height: 1.24; letter-spacing: .02em; text-shadow: 0 3px 18px #001c4470 }
+em { color: var(--gold); font-style: normal }
+.lead { font-size: clamp(1rem,1.32vw,1.2rem); font-weight: 700; text-shadow: 0 1px 5px #061333 }
+.primary {
+  color: #251a13; background: linear-gradient(#ffdf66,#ffb82f); border-radius: 18px;
+  padding: 14px 30px; font-size: 1.2rem; line-height: 1.6;
+  box-shadow: inset 0 2px #fff2af,0 4px #cd6c08,0 9px 22px #0002;
+}
+.start { display: flex; align-items:center; justify-content:center; gap: 14px; width: min(100%,300px); margin-top:32px; letter-spacing:.05em }
+.primary:hover { filter: brightness(1.08) }
+.note { font-size: .8rem; color: var(--muted); margin-top: 17px }
+h2 { font-size: clamp(1.5rem,2.2vw,2rem); line-height: 1.5 }
+#stages, #about { scroll-margin-top: 32px }
+.section-title { gap: 4px; flex-wrap: wrap; margin-bottom: 22px }
+.section-title span, .details, footer { color: var(--muted); font-size: .875rem }
+.worlds, dl { display:grid; grid-template-columns:repeat(3,1fr); gap:20px }
+.worlds button {
+  text-align:left; position:relative; isolation:isolate; overflow:hidden; padding:26px;
+  min-height:208px; border-radius:22px; border:1px solid #ffffff33;
+  display:flex; flex-direction:column; align-items:flex-start;
+  background-color:#15274a;
+}
+.worlds button::before,.scene::before {
+  content:""; position:absolute; z-index:-1; inset:0;
+  background:linear-gradient(0deg,#040821ed,transparent 86%), var(--pic) center var(--pos) / cover;
+  transition:transform .5s;
+}
+[data-start="0"],[data-world="0"] { --pic:url(assets/earth_001.webp); --pos:2% }
+[data-start="1"],[data-world="1"] { --pic:url(assets/space_018.webp); --pos:46% }
+[data-start="2"],[data-world="2"] { --pic:url(assets/sea_011.webp); --pos:45% }
+.worlds button::after {
+  content:"→"; position:absolute; right:22px; bottom:25px; border-radius:50%;
+  background:#09173980; border:1px solid #ffffff88; width:38px; line-height:38px; text-align:center;
+}
+.worlds button:hover::before { transform:scale(1.06) }
+.worlds small, #counter { background:#06132bcc; padding:3px 12px; border-radius:20px; font-size:.84rem }
+.worlds strong { margin-top:auto; font-size:2rem; line-height:1.35 }
+.worlds span { font-size:.9rem; padding-right:38px }
+#about { margin-block:86px 60px }
+#about h2 { margin:14px 0 28px; word-break:keep-all }
+dl { gap:36px; margin-bottom:36px }
+dt { font-size:1.17rem; color:var(--gold); margin-bottom:6px }
+dd { color:#e3ebf8; line-height:1.95 }
+footer { border-top:1px solid #ffffff38; padding:24px 0; flex-wrap:wrap; gap:16px }
+footer small { margin-left:auto }
+dialog { width:min(92%,510px); background:#fff9ea; color:#17233d; padding:0; border:0; border-radius:24px; overscroll-behavior:contain }
+dialog::backdrop { background:#01091ecc; backdrop-filter:blur(5px) }
+body:has(dialog[open]) { overflow:hidden }
+.scene { isolation:isolate; position:relative; padding:22px 26px; color:white; background:#122144; overflow:hidden }
+.scene::before { background-image:linear-gradient(15deg,#030823dd,transparent 84%),var(--pic) }
+.scene h2 { margin-top:38px; outline:none; text-shadow:0 1px 5px #080c23 }
+.close { position:absolute; right:16px; top:14px; font:normal 28px/44px sans-serif; border-radius:50%; width:44px; background:#051331cc }
+.sheet { padding:24px 26px 30px }
+#prompt { font-size:1.16rem; font-weight:bold; line-height:1.65 }
+#answers { display:grid; gap:10px; margin-top:20px }
+#answers button { border:2px solid #c3cee1; background:white; border-radius:14px; padding:11px 14px; color:#192a49; font-size:1.1rem }
+#answers button:enabled:hover { border-color:#285ca5 }
+#answers button:disabled { opacity:1; cursor:default }
+#answers .yes { background:#dcf7e6; color:#125135; border-color:#318355 }
+#answers .no { background:#ffebe1; color:#81341d; border-color:#bd644d }
+#feedback strong { display:block; color:#126044; font-size:1.17rem; margin:16px 0 4px }
+#feedback p { margin-top:7px }
+#next { margin-top:20px; font-size:1rem; width:100% }
+@media (prefers-reduced-motion:no-preference) {
+  dialog[open] { animation:arrive .26s ease-out }
+  .scene.solved::before { transform:scale(1.17) translateY(-4%) }
+  .solved h2::after { content:" ✦"; color:var(--gold); display:inline-block; animation:arrive .5s ease-out }
+  @keyframes arrive { from {opacity:0; transform:translateY(10px) scale(.93)} }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  *,*::before,*::after { transition:none !important }
+}
+@media(max-width:900px) {
+  .wrap { width:90% }
+  .worlds,dl { gap:14px }
+  .worlds button { padding:18px; min-height:186px }
+  .worlds button::after { bottom:24px; right:14px; width:28px; line-height:28px }
+  .worlds span { font-size:.8rem }
+}
+@media(max-width:730px) {
+  header { height:72px }
+  .logo { width:120px }
+  nav { gap:16px; font-size:.8rem }
+  nav a:first-child { display:none }
+  .hero { padding:190px 0 58px }
+  .hero::after {
+    inset:-72px 0 auto; height:435px; mask-image:none;
+    background-image:linear-gradient(#061331a6,transparent 27%,#07112811 43%,var(--night) 99%),url(assets/cover.webp);
+    background-position:center 8%;
+  }
+  .hero::before { background:none }
+  h1 { font-size:clamp(2.3rem,10.7vw,3.25rem); margin:12px 0 14px; line-height:1.22 }
+  .kicker { font-size:.84rem; text-shadow:0 1px 4px #081121 }
+  .lead { font-size:clamp(.8rem,3.8vw,1rem) }
+  .start { width:100%; margin-top:24px }
+  .note { text-align:center; font-size:.74rem }
+  .worlds,dl { grid-template-columns:1fr }
+  .section-title { justify-content:start; gap:4px 20px; margin-bottom:16px }
+  .worlds button { min-height:156px; padding:18px 22px }
+  .worlds button::after { width:38px; line-height:38px; right:22px }
+  .worlds strong { font-size:1.6rem }
+  #about { margin:52px auto 42px }
+  #about h2 { font-size:clamp(1.15rem,5.3vw,1.6rem) }
+  dl { gap:22px }
+  footer small { width:100% }
+  .sheet { padding:18px 20px 26px }
+  .scene h2 { margin-top:22px }
+}

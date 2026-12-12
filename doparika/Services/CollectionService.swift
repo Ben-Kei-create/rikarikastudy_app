@@ -5,6 +5,20 @@ struct CollectionRow: Identifiable {
     let question: Question?   // nil == locked ("????")
 }
 
+enum CollectionFilter: String, CaseIterable {
+    case all = "すべて"
+    case answered = "回答済み"
+    case missed = "前回不正解"
+
+    func apply(to rows: [CollectionRow], missedIDs: Set<String>) -> [CollectionRow] {
+        switch self {
+        case .all: return rows
+        case .answered: return rows.filter { $0.question != nil }
+        case .missed: return rows.filter { $0.question != nil && missedIDs.contains($0.id) }
+        }
+    }
+}
+
 enum CollectionService {
     static let placeholderRows = 20
 

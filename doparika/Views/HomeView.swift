@@ -16,6 +16,7 @@ struct HomeView: View {
     @State private var rest = 0.0
     @State private var pulse = 1.0
     @State private var shake = 0.0
+    @State private var showAchievements = false
     @State private var showSettings = false
     /// Chosen stage (only meaningful when extra stages are on and unlocked); nil = the current level's stage.
     @State private var selectedStage: Stage?
@@ -81,6 +82,17 @@ struct HomeView: View {
                 .padding(.bottom, 32)
             }
         }
+        .overlay(alignment: .topLeading) {
+            Button { showAchievements = true } label: {
+                Image(systemName: "trophy.fill")
+                    .foregroundStyle(Theme.ember)
+                    .frame(width: 44, height: 44)
+                    .background(.black.opacity(0.5), in: Circle())
+            }
+            .padding(.leading, 16).padding(.top, 8)
+            .accessibilityLabel("実績")
+        }
+        .sheet(isPresented: $showAchievements) { AchievementView(items: model.achievements()) }
         .overlay(alignment: .topTrailing) {
             Button { showSettings = true } label: {
                 Image(systemName: "gearshape.fill")
@@ -189,6 +201,13 @@ struct HomeView: View {
                     .font(.mplus(.footnote, .semibold))
             }
             ProgressView(value: info.fraction).tint(Theme.ember)
+            HStack {
+                Label(playStage.title, systemImage: Self.icon(playStage))
+                Spacer()
+                Text("\(model.sessionLength(for: playStage))問 ・ 正解 +\(model.xpPerCorrect(for: playStage)) XP")
+            }
+            .font(.mplus(.footnote, .bold))
+            .foregroundStyle(Theme.emberDark)
         }
         .foregroundStyle(Theme.ink)
         .parchmentPanel()
@@ -247,5 +266,48 @@ struct HomeView: View {
         }
         .padding(.vertical, 6)
         .contentShape(Rectangle())
+    }
+}
+
+private struct AchievementView: View {
+    let items: [AppModel.Achievement]
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    Text("獲得した実績  \(items.filter(\.earned).count) / \(items.count)")
+                        .font(.mplus(.title2, .black))
+                    ForEach(items) { item in
+                        HStack(spacing: 14) {
+                            Image(systemName: item.icon)
+                                .font(.title2)
+                                .frame(width: 48, height: 48)
+                                .background(item.earned ? Theme.ember : Theme.parchmentDark, in: Circle())
+                                .accessibilityHidden(true)
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(item.title).font(.mplus(.headline, .black))
+                                Text(item.earned ? "\(item.goal)  達成！" : "\(item.goal)  \(item.count) / \(item.target)")
+                                    .font(.mplus(.footnote, .bold))
+                                ProgressView(value: Double(min(item.count, item.target)), total: Double(item.target))
+                                    .tint(item.earned ? Theme.goodDark : Theme.emberDark)
+                                    .accessibilityHidden(true)
+                            }
+                        }
+                        .padding()
+                        .background(.white.opacity(0.65), in: RoundedRectangle(cornerRadius: 18))
+                        .accessibilityElement(children: .combine)
+                    }
+                }
+                .padding()
+                .foregroundStyle(Theme.ink)
+            }
+            .background(Theme.parchment.ignoresSafeArea())
+            .navigationTitle("実績")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { Button("とじる") { dismiss() } }
+        }
+        .preferredColorScheme(.light)
     }
 }

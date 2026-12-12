@@ -29,6 +29,8 @@ struct Question: Codable, Hashable, Identifiable {
     let explanation: String
     /// Optional table / graph / diagram shown with the question (nil for plain text questions).
     let figure: Figure?
+    /// Related exercises are spread across runs when enough alternatives exist.
+    var practiceGroup: String? = nil
 
     var correctText: String {
         choices.first { $0.id == correctChoiceId }?.text ?? ""

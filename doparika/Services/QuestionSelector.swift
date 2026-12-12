@@ -1,11 +1,11 @@
 import Foundation
 
 /// Builds a session: a few review questions (only ones still answered wrong), the rest random unseen ones.
-/// With no open mistakes every question is new.
+/// Prefer unseen items while the stage has enough left.
 struct QuestionSelector {
-    /// Smallest session; the longest (Lv.20+) is 20.
+    /// Smallest session; the longest (Lv.81+) is 30.
     static let sessionSize = 10
-    /// Reviews never take more than this share of a session, so most questions stay new.
+    /// Cap targeted review while there are enough unseen questions.
     static let maxReviewShare = 0.3
     /// When a stage has to borrow questions from earlier stages, at least this share of the session still
     /// comes from the stage itself (new ones first, then its own oldest-answered ones).
@@ -18,6 +18,7 @@ struct QuestionSelector {
         let lastWrongAt: Date?
         let lastWrongLevel: Int
         let lastAnsweredAt: Date
+        var correctCount: Int = 0
     }
 
     /// `all` is the stage being played. `fallback` (questions of earlier stages) is only used once the
@@ -34,19 +35,35 @@ struct QuestionSelector {
         let unseen = all.filter { !answeredIDs.contains($0.id) }.shuffled()
             + fallback.filter { f in !answeredIDs.contains(f.id) && !ownIDs.contains(f.id) }.shuffled()
 
-        // Priority: 1. previous session's mistakes  2. recent mistakes
-        // 3. repeat offenders  4. previously correct.
-        var ranked: [String] = []
-        func add(_ items: [History]) {
-            for h in items where !ranked.contains(h.questionID) { ranked.append(h.questionID) }
-        }
-        // Mistakes not yet answered correctly since (those that were drop to the "previously correct" tier).
+        let cap = max(1, Int(Double(size) * maxReviewShare))
         let wrong = answered.filter { $0.wrongCount > 0 && !$0.lastCorrect }
-        add(wrong.filter { $0.lastWrongLevel == currentLevel - 1 }
-            .sorted { ($0.lastWrongAt ?? .distantPast) > ($1.lastWrongAt ?? .distantPast) })
-        add(wrong.sorted { ($0.lastWrongAt ?? .distantPast) > ($1.lastWrongAt ?? .distantPast) })
-        add(wrong.sorted { $0.wrongCount > $1.wrongCount })
-        add(answered.filter { $0.lastCorrect }.sorted { $0.lastAnsweredAt < $1.lastAnsweredAt })
+
+        // Use actual attempts, including successful retries. A single miss is too little
+        // evidence to reserve slots, but is still eligible for ordinary review.
+        let counts = Dictionary(uniqueKeysWithValues: answered.map {
+            ($0.questionID, (correct: $0.correctCount, wrong: $0.wrongCount))
+        })
+        let subjects = Set(wrong.compactMap { byID[$0.questionID]?.subject })
+        let focus = CollectionService.subjectStats(questions: Array(byID.values), counts: counts)
+            .filter { $0.total >= 3 && subjects.contains($0.subject) }
+            .min { Double($0.correct) / Double($0.total) < Double($1.correct) / Double($1.total) }
+
+        let ordered = wrong.sorted { a, b in
+            let previous = currentLevel - 1
+            if (a.lastWrongLevel == previous) != (b.lastWrongLevel == previous) {
+                return a.lastWrongLevel == previous
+            }
+            if a.wrongCount != b.wrongCount { return a.wrongCount > b.wrongCount }
+            return a.lastAnsweredAt < b.lastAnsweredAt
+        }
+        var ranked: [String] = []
+        if let focus {
+            ranked = ordered.filter { byID[$0.questionID]?.subject == focus.subject }
+                .prefix((cap + 1) / 2).map(\.questionID)
+        }
+        let reserved = Set(ranked)
+        ranked += ordered.map(\.questionID).filter { !reserved.contains($0) }
+        ranked += answered.filter { $0.lastCorrect }.sorted { $0.lastAnsweredAt < $1.lastAnsweredAt }.map(\.questionID)
 
         // Everything is answered: the review picks are the whole session, so the stage's own share is
         // enforced here (own questions first, then the rest by priority).
@@ -57,14 +74,27 @@ struct QuestionSelector {
             ranked = Array(own) + ranked.filter { !ownSet.contains($0) }
         }
 
-        let open = Set(wrong.map(\.questionID))
-        let cap = max(1, Int(Double(size) * maxReviewShare))
         let reviewCount = unseen.isEmpty ? min(ranked.count, size)
-                                         : min(ranked.filter(open.contains).count, cap)
+                                         : min(wrong.count, cap)
         var picked: [Question] = ranked.prefix(reviewCount).compactMap { byID[$0] }
+        // Delay siblings of a review or another new exercise, without reducing
+        // session length when only similar exercises are left.
+        func varied(_ candidates: [Question], after selected: [Question]) -> [Question] {
+            var groups = Set(selected.compactMap(\.practiceGroup))
+            var first: [Question] = []
+            var later: [Question] = []
+            for q in candidates {
+                if let group = q.practiceGroup, !groups.insert(group).inserted {
+                    later.append(q)
+                } else {
+                    first.append(q)
+                }
+            }
+            return first + later
+        }
         // 1. The stage's own new questions come first.
         let ownUnseen = unseen.filter { ownIDs.contains($0.id) }
-        picked += ownUnseen.prefix(size - picked.count)
+        picked += varied(ownUnseen, after: picked).prefix(size - picked.count)
         // 2. Its bank is running out: keep the stage share up with its own oldest-answered questions
         //    (spaced review) instead of letting borrowed questions take over the whole session.
         if !fallback.isEmpty, picked.count < size {
@@ -81,7 +111,8 @@ struct QuestionSelector {
         // 3. Borrowed (earlier-stage) new questions fill the rest.
         if picked.count < size {
             let have = Set(picked.map(\.id))
-            picked += unseen.filter { !ownIDs.contains($0.id) && !have.contains($0.id) }.prefix(size - picked.count)
+            let borrowed = unseen.filter { !ownIDs.contains($0.id) && !have.contains($0.id) }
+            picked += varied(borrowed, after: picked).prefix(size - picked.count)
         }
         // Not enough unseen: top up with remaining review questions.
         if picked.count < size {

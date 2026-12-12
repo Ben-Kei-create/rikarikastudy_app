@@ -71,14 +71,14 @@ final class DeepSeaReleaseTests: XCTestCase {
         XCTAssertEqual(questions.count, 30)
         XCTAssertEqual(Set(questions.map(\.id)).count, 30)
         XCTAssertTrue(questions.allSatisfy { $0.stage == .sea })
-        XCTAssertEqual(env.model.repository.questions(for: .sea).count, 300)
+        XCTAssertEqual(env.model.repository.questions(for: .sea).count, 452)
         let encountered = questions[0]
         env.model.record(question: encountered, correct: false)
         let reopened = AppModel(context: env.container.mainContext, flags: env.model.flags)
         XCTAssertTrue(reopened.unlockedIDs.contains(encountered.id))
         let rows = CollectionService.rows(for: .sea, questions: reopened.repository.questions,
                                           unlockedIDs: reopened.unlockedIDs)
-        XCTAssertEqual(rows.count, 300)
+        XCTAssertEqual(rows.count, 452)
         XCTAssertEqual(rows.filter { $0.question != nil }.map(\.id), [encountered.id])
     }
 

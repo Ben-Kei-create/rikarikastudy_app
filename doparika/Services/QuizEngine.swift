@@ -25,6 +25,7 @@ final class QuizEngine {
     private(set) var index = 0
     private(set) var phase: QuizPhase = .answering
     private(set) var remaining: Double = QuizEngine.timeLimit
+    private(set) var mistakes: [Question] = []
     private(set) var correctCount = 0
     private(set) var earnedXP = 0
     private(set) var lastXPGain = 0
@@ -77,7 +78,11 @@ final class QuizEngine {
             maxCombo = max(maxCombo, combo)
             lastXPGain = xpPerCorrectAnswer
             earnedXP += xpPerCorrectAnswer
-        } else { lastXPGain = 0; combo = 0 }
+        } else {
+            mistakes.append(current)
+            lastXPGain = 0
+            combo = 0
+        }
         onResolved?(current, r)
     }
 }

@@ -1,30 +1,82 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ドパリカ！</title>
-<meta name="description" content="ドパリカ！ 中学理科の2択クイズアプリ">
-<style>
-:root{color-scheme:light dark;--bg:#fbf6e9;--fg:#3a2616;--card:#fffdf6;--line:#e4d6b4;--accent:#c4660a}
-@media (prefers-color-scheme:dark){:root{--bg:#1c1410;--fg:#f1e6d0;--card:#261c15;--line:#4a3a2a;--accent:#ffb347}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.85}
-main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
-h1{font-size:1.5rem;margin:.4em 0 .2em}h2{font-size:1.1rem;margin:2em 0 .4em;padding-bottom:.2em;border-bottom:2px solid var(--line)}
-p,li{font-size:1rem}a{color:var(--accent)}.meta{opacity:.75;font-size:.9rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:1em 0}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ドパリカ！｜中学理科の2択クイズで地球・宇宙・深海を探検</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <meta name="description" content="中学理科の2択クイズアプリ、ドパリカ！ 地球、宇宙、深海から1問ずつ、登録不要で試せます。">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="quiz.js"></script>
 </head>
 <body>
-<main>
+  <header class="wrap">
+    <img class="logo" src="assets/logo.webp" width="520" height="173" alt="ドパリカ！">
+    <nav aria-label="メイン">
+      <a href="#stages">ステージ</a>
+      <a href="#about">アプリの特徴</a>
+      <a href="support/">サポート</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">中学理科の２択クイズ</p>
+        <h1>正解するたび、<br><em>世界</em>が動く<span>。</span></h1>
+        <p class="lead">地球の中心へ、宇宙の果てへ、深海の底へ。<br>理科を解いて、３つの世界を探検しよう。</p>
+        <button class="primary start" data-start="0" aria-haspopup="dialog">
+          <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4.7Q5 1 8 3L21 11Q23 12 21 13L8 21Q5 23 5 19Z"/></svg>
+          ３問チャレンジ
+        </button>
+        <p class="note">このページですぐに遊べます。登録不要・無料</p>
+        <noscript>体験クイズにはJavaScriptが必要です。</noscript>
+      </div>
+    </section>
 
-<h1>ドパリカ！</h1>
-<p>中学理科の知識で、地球の中心をめざす2択クイズアプリです。</p>
-<ul>
-<li><a href="privacy/">プライバシーポリシー</a></li>
-<li><a href="support/">サポート</a></li>
-</ul>
+    <section id="stages" class="wrap">
+      <div class="section-title"><h2>冒険のステージ</h2><span>好きな場所から３問に挑戦</span></div>
+      <div class="worlds">
+        <button data-start="0" aria-haspopup="dialog" aria-label="地球から３問に挑戦">
+          <small>Lv.1 – 30</small><strong>地球</strong><span>地層の奥へ潜ろう</span>
+        </button>
+        <button data-start="1" aria-haspopup="dialog" aria-label="宇宙から３問に挑戦">
+          <small>Lv.31 – 60</small><strong>宇宙</strong><span>星の海を飛び越えよう</span>
+        </button>
+        <button data-start="2" aria-haspopup="dialog" aria-label="深海から３問に挑戦">
+          <small>Lv.61 – 100</small><strong>深海</strong><span>光の届かない海へ</span>
+        </button>
+      </div>
+    </section>
 
-</main>
+    <section id="about" class="wrap">
+      <p class="kicker">iPhoneアプリ・更新版のご紹介</p>
+      <h2>まちがえた一問が、<wbr>次の「できた！」に。</h2>
+      <dl>
+        <div><dt>解説つきの全2,005問</dt><dd>生物・化学・物理・地学の４分野。１問15秒の２択で、図表の読み取りや計算も練習できます。</dd></div>
+        <div><dt>自分に合った復習</dt><dd>苦手な分野を優先して出題。前回まちがえた問題に正解すると、星がつきます。コレクションで解説も読めます。</dd></div>
+        <div><dt>探検の記録</dt><dd>正解してXPをためると、Lv.31で宇宙、Lv.61で深海が開きます。ホームのトロフィーで４つの実績をチェック。</dd></div>
+      </dl>
+      <p class="details">iPhone縦画面専用・無料（広告あり）。学習記録は端末内に保存されます。<br>ブラウザ体験は時間制限なし。アプリの学習記録には反映されません。</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="support/">サポート</a><a href="privacy/">プライバシーポリシー</a>
+    <small>© 2026 Fumiaki Mogi</small>
+  </footer>
+
+  <dialog aria-labelledby="quiz-title">
+    <div class="scene">
+      <span id="counter"></span>
+      <button class="close" aria-label="クイズを終了">×</button>
+      <h2 id="quiz-title" tabindex="-1"></h2>
+    </div>
+    <div class="sheet">
+      <p id="prompt"></p>
+      <div id="answers"></div>
+      <div id="feedback" role="status"></div>
+      <button class="primary" id="next" hidden></button>
+    </div>
+  </dialog>
 </body>
 </html>

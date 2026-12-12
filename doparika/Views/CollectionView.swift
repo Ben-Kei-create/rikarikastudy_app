@@ -3,6 +3,8 @@ import SwiftUI
 struct CollectionView: View {
     let model: AppModel
     @State private var stage: Stage = .mountain
+    @State private var filter: CollectionFilter = .all
+    @State private var missedIDs: Set<String> = []
     @State private var stats: [SubjectStat] = []
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var showStats = false
@@ -15,6 +17,7 @@ struct CollectionView: View {
     var body: some View {
         let rows = CollectionService.rows(for: stage, questions: model.repository.questions,
                                           unlockedIDs: model.unlockedIDs)
+        let visible = filter.apply(to: rows, missedIDs: missedIDs)
         VStack(spacing: 0) {
             // With only the Earth stage (release 1) there is nothing to switch between.
             if FeatureFlags.availableStages.count > 1 {
@@ -23,9 +26,27 @@ struct CollectionView: View {
                 }
                 .pickerStyle(.segmented)
                 .environment(\.colorScheme, .light)
-                .padding()
+                .padding(.horizontal)
+                .padding(.top, 8)
             }
-            List(rows) { row in
+            HStack {
+                Menu {
+                    Picker("表示する問題", selection: $filter) {
+                        ForEach(CollectionFilter.allCases, id: \.self) { option in
+                            Text(option.rawValue).tag(option)
+                        }
+                    }
+                } label: {
+                    Label(filter.rawValue, systemImage: "line.3.horizontal.decrease.circle")
+                        .frame(minHeight: 44)
+                }
+                .accessibilityHint("表示する問題を絞り込みます")
+                Spacer()
+                Text("\(visible.count)問").monospacedDigit()
+            }
+            .font(.mplus(.subheadline, .bold))
+            .padding(.horizontal)
+            List(visible) { row in
                 if let q = row.question {
                     NavigationLink {
                         CollectionDetailView(question: q)
@@ -33,6 +54,16 @@ struct CollectionView: View {
                     .listRowBackground(Color.clear)
                 } else {
                     rowLabel(id: String(row.id.prefix(5)), text: "????").foregroundStyle(Theme.ink.opacity(0.45)).listRowBackground(Color.clear)
+                }
+            }
+            .overlay {
+                if visible.isEmpty {
+                    Text(filter == .missed
+                         ? "このステージには前回まちがえた問題がありません"
+                         : "このステージで問題に答えると、ここに表示されます")
+                        .font(.mplus(.body, .bold))
+                        .multilineTextAlignment(.center)
+                        .padding()
                 }
             }
             .listStyle(.plain)
@@ -48,7 +79,10 @@ struct CollectionView: View {
                 AnswerStatsView(stats: stats)
             }
         }
-        .onAppear { stats = model.subjectStats() }
+        .onAppear {
+            stats = model.subjectStats()
+            missedIDs = model.missedQuestionIDs()
+        }
         .foregroundStyle(Theme.ink)
         .background(Theme.parchment.ignoresSafeArea())
         .navigationTitle("コレクション")

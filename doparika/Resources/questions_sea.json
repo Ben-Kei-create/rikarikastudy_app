@@ -765,7 +765,7 @@
     "grade": 1,
     "subject": "physics",
     "difficulty": 1,
-    "question": "表から考えて、水深50mの水圧は何気圧ですか。",
+    "question": "表から考えて、水深50mの全圧は約何気圧ですか。",
     "choices": [
       {
         "id": "A",
@@ -777,12 +777,12 @@
       }
     ],
     "correctChoiceId": "A",
-    "explanation": "水深が10m深くなるごとに、水圧は約1気圧ずつ増えます。40mで5気圧なので、50mでは6気圧です。",
+    "explanation": "水深が10m深くなるごとに、全圧は約1気圧ずつ増えます。40mで5気圧なので、50mでは6気圧です。",
     "figure": {
       "kind": "table",
       "headers": [
         "水深(m)",
-        "水圧(気圧)"
+        "全圧(気圧)"
       ],
       "rows": [
         [
@@ -806,7 +806,7 @@
           "5"
         ]
       ],
-      "caption": "水深と水圧（水面は1気圧）"
+      "caption": "大気圧1気圧を含む全圧（概算）"
     }
   },
   {
@@ -815,7 +815,7 @@
     "grade": 1,
     "subject": "physics",
     "difficulty": 1,
-    "question": "表から、水深が10m深くなるごとに、水圧は約何気圧ずつ増えますか。",
+    "question": "表から、水深が10m深くなるごとに、全圧は約何気圧ずつ増えますか。",
     "choices": [
       {
         "id": "A",
@@ -827,12 +827,12 @@
       }
     ],
     "correctChoiceId": "B",
-    "explanation": "表の水圧は、0mの1気圧から10mごとに1気圧ずつ増えています。",
+    "explanation": "表の全圧は、0mの1気圧から10mごとに1気圧ずつ増えています。",
     "figure": {
       "kind": "table",
       "headers": [
         "水深(m)",
-        "水圧(気圧)"
+        "全圧(気圧)"
       ],
       "rows": [
         [
@@ -856,7 +856,7 @@
           "5"
         ]
       ],
-      "caption": "水深と水圧（水面は1気圧）"
+      "caption": "大気圧1気圧を含む全圧（概算）"
     }
   },
   {
@@ -1223,7 +1223,7 @@
     "grade": 1,
     "subject": "physics",
     "difficulty": 1,
-    "question": "グラフで、水深0mの水圧が1気圧なのはなぜですか。",
+    "question": "グラフで、水深0mの全圧が1気圧なのはなぜですか。",
     "choices": [
       {
         "id": "A",
@@ -1256,8 +1256,8 @@
         6
       ],
       "xLabel": "水深(m)",
-      "yLabel": "水圧(気圧)",
-      "caption": "水深と水圧"
+      "yLabel": "全圧(気圧)",
+      "caption": "大気圧を含む全圧（概算）"
     }
   },
   {
@@ -1266,7 +1266,7 @@
     "grade": 1,
     "subject": "physics",
     "difficulty": 1,
-    "question": "グラフで、水深30mの水圧のうち、水の重さによる分は約何気圧ですか。",
+    "question": "グラフで、水深30mの全圧のうち、水の重さによる分は約何気圧ですか。",
     "choices": [
       {
         "id": "A",
@@ -1278,7 +1278,7 @@
       }
     ],
     "correctChoiceId": "A",
-    "explanation": "水深30mの水圧は4気圧です。そのうち1気圧は大気圧なので、水の重さによる分は約3気圧です。",
+    "explanation": "水深30mの全圧は4気圧です。そのうち1気圧は大気圧なので、水の重さによる分は約3気圧です。",
     "figure": {
       "kind": "chart",
       "chartType": "line",
@@ -1299,8 +1299,8 @@
         6
       ],
       "xLabel": "水深(m)",
-      "yLabel": "水圧(気圧)",
-      "caption": "水深と水圧"
+      "yLabel": "全圧(気圧)",
+      "caption": "大気圧を含む全圧（概算）"
     }
   },
   {
@@ -11394,5 +11394,3197 @@
       ],
       "caption": "同じ南北位置の模式的な測線"
     }
+  },
+  {
+    "id": "01686",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "えらで呼吸し、背骨をもつマグロの仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "哺乳類"
+      },
+      {
+        "id": "B",
+        "text": "魚類"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "体の形やすむ場所が似ていても、呼吸の仕方や子の育て方で分類できます。",
+    "practiceGroup": "哺乳類 / 魚類"
+  },
+  {
+    "id": "01687",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "肺で呼吸し、乳で子を育てるイルカの仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "哺乳類"
+      },
+      {
+        "id": "B",
+        "text": "魚類"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "体の形やすむ場所が似ていても、呼吸の仕方や子の育て方で分類できます。",
+    "practiceGroup": "哺乳類 / 魚類"
+  },
+  {
+    "id": "01688",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "外とう膜をもつタコやイカの仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "節足動物"
+      },
+      {
+        "id": "B",
+        "text": "軟体動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "タコの腕には節がありません。カニの脚は硬い外骨格に覆われ、節で曲がります。",
+    "practiceGroup": "節足動物 / 軟体動物"
+  },
+  {
+    "id": "01689",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "外骨格と節のある脚をもつカニやエビの仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "節足動物"
+      },
+      {
+        "id": "B",
+        "text": "軟体動物"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "タコの腕には節がありません。カニの脚は硬い外骨格に覆われ、節で曲がります。",
+    "practiceGroup": "節足動物 / 軟体動物"
+  },
+  {
+    "id": "01690",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "フジツボやエビが属する節足動物の仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "甲殻類"
+      },
+      {
+        "id": "B",
+        "text": "二枚貝類"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "フジツボは貝に似ていますが、節のある脚で水中の餌を集めます。",
+    "practiceGroup": "二枚貝類 / 甲殻類"
+  },
+  {
+    "id": "01691",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "アサリやホタテのように左右の殻をもつ軟体動物の仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "二枚貝類"
+      },
+      {
+        "id": "B",
+        "text": "甲殻類"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "フジツボは貝に似ていますが、節のある脚で水中の餌を集めます。",
+    "practiceGroup": "二枚貝類 / 甲殻類"
+  },
+  {
+    "id": "01692",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "サメやエイのように軟骨の背骨をもつ動物の分類はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "無脊椎動物"
+      },
+      {
+        "id": "B",
+        "text": "脊椎動物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "背骨は硬い骨とは限りません。サメには軟骨でできた背骨があります。",
+    "practiceGroup": "無脊椎動物 / 脊椎動物"
+  },
+  {
+    "id": "01693",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "ウニやヒトデのように背骨がない動物の分類はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "無脊椎動物"
+      },
+      {
+        "id": "B",
+        "text": "脊椎動物"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "背骨は硬い骨とは限りません。サメには軟骨でできた背骨があります。",
+    "practiceGroup": "無脊椎動物 / 脊椎動物"
+  },
+  {
+    "id": "01694",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海草のアマモのように海中で花を咲かせる植物はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "藻類"
+      },
+      {
+        "id": "B",
+        "text": "種子植物"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海草と海藻は読みが同じでも、アマモには花や種子があり、コンブにはありません。",
+    "practiceGroup": "種子植物 / 藻類"
+  },
+  {
+    "id": "01695",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "ワカメやコンブのように花を咲かせない海藻の仲間はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "種子植物"
+      },
+      {
+        "id": "B",
+        "text": "藻類"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海草と海藻は読みが同じでも、アマモには花や種子があり、コンブにはありません。",
+    "practiceGroup": "種子植物 / 藻類"
+  },
+  {
+    "id": "01696",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "魚が水中の酸素を血液に取り込む器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "肺"
+      },
+      {
+        "id": "B",
+        "text": "えら"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "魚は水に溶けた酸素を利用します。クジラは息継ぎのため水面に戻ります。",
+    "practiceGroup": "えら / 肺"
+  },
+  {
+    "id": "01697",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "クジラが浮上して吸った空気から酸素を取り込む器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "肺"
+      },
+      {
+        "id": "B",
+        "text": "えら"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "魚は水に溶けた酸素を利用します。クジラは息継ぎのため水面に戻ります。",
+    "practiceGroup": "えら / 肺"
+  },
+  {
+    "id": "01698",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "潜水するアザラシの血液で酸素を運ぶ成分はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "白血球"
+      },
+      {
+        "id": "B",
+        "text": "赤血球"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "酸素の運搬はヘモグロビンを含む赤血球、異物の排除は主に白血球が担います。",
+    "practiceGroup": "白血球 / 赤血球"
+  },
+  {
+    "id": "01699",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "傷口から入った細菌を取り込んで分解する細胞を含む血液成分はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "白血球"
+      },
+      {
+        "id": "B",
+        "text": "赤血球"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "酸素の運搬はヘモグロビンを含む赤血球、異物の排除は主に白血球が担います。",
+    "practiceGroup": "白血球 / 赤血球"
+  },
+  {
+    "id": "01700",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "食べた魚のタンパク質が分解されてできたアミノ酸を主に吸収する器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "胃"
+      },
+      {
+        "id": "B",
+        "text": "小腸"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "ヒトの胃で始まったタンパク質の消化は小腸で進み、柔毛から養分が吸収されます。",
+    "practiceGroup": "小腸 / 胃"
+  },
+  {
+    "id": "01701",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "食べた魚を一時的に蓄え、強い酸と消化酵素を含む液を出す器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "小腸"
+      },
+      {
+        "id": "B",
+        "text": "胃"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "ヒトの胃で始まったタンパク質の消化は小腸で進み、柔毛から養分が吸収されます。",
+    "practiceGroup": "小腸 / 胃"
+  },
+  {
+    "id": "01702",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "ヒトの血液から余分な塩分などを尿として排出する器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "肝臓"
+      },
+      {
+        "id": "B",
+        "text": "腎臓"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "尿素をつくるのは肝臓で、尿素を血液から取り除いて尿をつくるのは腎臓です。",
+    "practiceGroup": "肝臓 / 腎臓"
+  },
+  {
+    "id": "01703",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "ヒトの体内で有害なアンモニアを尿素に変える器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "肝臓"
+      },
+      {
+        "id": "B",
+        "text": "腎臓"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "尿素をつくるのは肝臓で、尿素を血液から取り除いて尿をつくるのは腎臓です。",
+    "practiceGroup": "肝臓 / 腎臓"
+  },
+  {
+    "id": "01704",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "アマモの細胞の外側にあり、形を支える丈夫なつくりはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "細胞壁"
+      },
+      {
+        "id": "B",
+        "text": "細胞膜"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "植物細胞では細胞膜のさらに外側に細胞壁があります。動物細胞には細胞壁がありません。",
+    "practiceGroup": "細胞壁 / 細胞膜"
+  },
+  {
+    "id": "01705",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "魚とアマモの細胞の両方にあり、物質の出入りに関わる薄い膜はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "細胞壁"
+      },
+      {
+        "id": "B",
+        "text": "細胞膜"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "植物細胞では細胞膜のさらに外側に細胞壁があります。動物細胞には細胞壁がありません。",
+    "practiceGroup": "細胞壁 / 細胞膜"
+  },
+  {
+    "id": "01706",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海草が光エネルギーを使って糖をつくる場所はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "葉緑体"
+      },
+      {
+        "id": "B",
+        "text": "ミトコンドリア"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光合成を行う植物の細胞にも、呼吸を担うミトコンドリアがあります。",
+    "practiceGroup": "ミトコンドリア / 葉緑体"
+  },
+  {
+    "id": "01707",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "魚の筋肉の細胞で酸素を使う呼吸の主な場所はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "葉緑体"
+      },
+      {
+        "id": "B",
+        "text": "ミトコンドリア"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光合成を行う植物の細胞にも、呼吸を担うミトコンドリアがあります。",
+    "practiceGroup": "ミトコンドリア / 葉緑体"
+  },
+  {
+    "id": "01708",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "光を利用して有機物をつくる植物プランクトンの役割はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "生産者"
+      },
+      {
+        "id": "B",
+        "text": "消費者"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "有機物を無機物からつくるか、ほかの生物を食べて得るかで区別します。",
+    "practiceGroup": "消費者 / 生産者"
+  },
+  {
+    "id": "01709",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "植物プランクトンを食べる小さな甲殻類の役割はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "消費者"
+      },
+      {
+        "id": "B",
+        "text": "生産者"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "有機物を無機物からつくるか、ほかの生物を食べて得るかで区別します。",
+    "practiceGroup": "消費者 / 生産者"
+  },
+  {
+    "id": "01710",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底に沈んだ死がいの有機物を無機物に戻す細菌などの役割はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "捕食者"
+      },
+      {
+        "id": "B",
+        "text": "分解者"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "分解者は物質を生産者が再利用できる形に戻し、捕食者は獲物から養分を得ます。",
+    "practiceGroup": "分解者 / 捕食者"
+  },
+  {
+    "id": "01711",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "生きた小魚を追いかけて食べる大型魚の役割はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "分解者"
+      },
+      {
+        "id": "B",
+        "text": "捕食者"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "分解者は物質を生産者が再利用できる形に戻し、捕食者は獲物から養分を得ます。",
+    "practiceGroup": "分解者 / 捕食者"
+  },
+  {
+    "id": "01712",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "藻類から貝、貝からタコへと一本の道で示した食べる関係はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "食物網"
+      },
+      {
+        "id": "B",
+        "text": "食物連鎖"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "自然界では複数の食物連鎖がつながり、複雑な網のようになります。",
+    "practiceGroup": "食物網 / 食物連鎖"
+  },
+  {
+    "id": "01713",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "一種の魚が何種類もの餌を食べる関係を網の目状に示したものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "食物連鎖"
+      },
+      {
+        "id": "B",
+        "text": "食物網"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "自然界では複数の食物連鎖がつながり、複雑な網のようになります。",
+    "practiceGroup": "食物網 / 食物連鎖"
+  },
+  {
+    "id": "01714",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "分解されにくい物質が食物連鎖の上位で高濃度になる現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "生物濃縮"
+      },
+      {
+        "id": "B",
+        "text": "富栄養化"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "生物の体内に物質が蓄積する現象と、水中の栄養塩が増える現象を区別します。",
+    "practiceGroup": "富栄養化 / 生物濃縮"
+  },
+  {
+    "id": "01715",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "窒素やリンが海に多く供給され、藻類などが増えやすくなる変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "富栄養化"
+      },
+      {
+        "id": "B",
+        "text": "生物濃縮"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "生物の体内に物質が蓄積する現象と、水中の栄養塩が増える現象を区別します。",
+    "practiceGroup": "富栄養化 / 生物濃縮"
+  },
+  {
+    "id": "01716",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "サンゴと体内の藻類が互いに利益を得る関係はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "寄生"
+      },
+      {
+        "id": "B",
+        "text": "相利共生"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "両方が利益を得るか、一方が利益を得てもう一方が損をするかに注目します。",
+    "practiceGroup": "寄生 / 相利共生"
+  },
+  {
+    "id": "01717",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "魚の体から栄養を奪い、魚に害を与える生物と魚の関係はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "寄生"
+      },
+      {
+        "id": "B",
+        "text": "相利共生"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "両方が利益を得るか、一方が利益を得てもう一方が損をするかに注目します。",
+    "practiceGroup": "寄生 / 相利共生"
+  },
+  {
+    "id": "01718",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海面近くの藻類が太陽光を使って有機物をつくる働きはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光合成"
+      },
+      {
+        "id": "B",
+        "text": "化学合成"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光の届かない深海でも、化学反応からエネルギーを得る生産者が食物連鎖を支えます。",
+    "practiceGroup": "光合成 / 化学合成"
+  },
+  {
+    "id": "01719",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "熱水噴出孔の細菌が硫化水素の酸化などで得たエネルギーを使って有機物をつくる働きはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "化学合成"
+      },
+      {
+        "id": "B",
+        "text": "光合成"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光の届かない深海でも、化学反応からエネルギーを得る生産者が食物連鎖を支えます。",
+    "practiceGroup": "光合成 / 化学合成"
+  },
+  {
+    "id": "01720",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "ウニが海水中に放出した卵と精子が出会う受精の仕方はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "体内受精"
+      },
+      {
+        "id": "B",
+        "text": "体外受精"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "分類の基準は受精が起こる場所です。水中で生活する動物にも両方の例があります。",
+    "practiceGroup": "体内受精 / 体外受精"
+  },
+  {
+    "id": "01721",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "イルカのように雌の体の中で卵と精子が合体する仕組みはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "体内受精"
+      },
+      {
+        "id": "B",
+        "text": "体外受精"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "分類の基準は受精が起こる場所です。水中で生活する動物にも両方の例があります。",
+    "practiceGroup": "体内受精 / 体外受精"
+  },
+  {
+    "id": "01722",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "親の魚の形質が遺伝子を通じて子に伝わることはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "変異"
+      },
+      {
+        "id": "B",
+        "text": "遺伝"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "親から子への伝わり方と、同種の個体間に見られる違いは別の視点です。",
+    "practiceGroup": "変異 / 遺伝"
+  },
+  {
+    "id": "01723",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "同じ種類の貝でも個体ごとに模様などが異なることはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "遺伝"
+      },
+      {
+        "id": "B",
+        "text": "変異"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "親から子への伝わり方と、同種の個体間に見られる違いは別の視点です。",
+    "practiceGroup": "変異 / 遺伝"
+  },
+  {
+    "id": "01724",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "クジラの胸びれとヒトの腕のように共通の祖先の前あしに由来する器官はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "相同器官"
+      },
+      {
+        "id": "B",
+        "text": "相似器官"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "共通の起源をもつ場合と、別々の起源から似た機能をもつようになった場合があります。",
+    "practiceGroup": "相似器官 / 相同器官"
+  },
+  {
+    "id": "01725",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "泳ぐために似た形に進化したイルカの尾びれと魚の尾びれはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "相似器官"
+      },
+      {
+        "id": "B",
+        "text": "相同器官"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "共通の起源をもつ場合と、別々の起源から似た機能をもつようになった場合があります。",
+    "practiceGroup": "相似器官 / 相同器官"
+  },
+  {
+    "id": "01726",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "海洋プレートが両側に離れて新しくできる海底の山脈はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海溝"
+      },
+      {
+        "id": "B",
+        "text": "海嶺"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "プレートが広がる境界では海嶺が、沈み込む境界では海溝ができます。",
+    "practiceGroup": "海嶺 / 海溝"
+  },
+  {
+    "id": "01727",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "一方のプレートが他方の下へ沈み込む細長く深い海底地形はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海溝"
+      },
+      {
+        "id": "B",
+        "text": "海嶺"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "プレートが広がる境界では海嶺が、沈み込む境界では海溝ができます。",
+    "practiceGroup": "海嶺 / 海溝"
+  },
+  {
+    "id": "01728",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "陸地から沖へ続く比較的浅く緩やかな海底はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大陸棚"
+      },
+      {
+        "id": "B",
+        "text": "大陸斜面"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "海岸から沖へ海底の断面をたどると、緩やかな棚の縁で傾きが大きくなります。",
+    "practiceGroup": "大陸斜面 / 大陸棚"
+  },
+  {
+    "id": "01729",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "大陸棚の先から深海底へ急に下る部分はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大陸棚"
+      },
+      {
+        "id": "B",
+        "text": "大陸斜面"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海岸から沖へ海底の断面をたどると、緩やかな棚の縁で傾きが大きくなります。",
+    "practiceGroup": "大陸斜面 / 大陸棚"
+  },
+  {
+    "id": "01730",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "主に直径約0.06〜2mmの粒が固まった堆積岩はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "泥岩"
+      },
+      {
+        "id": "B",
+        "text": "砂岩"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "粒が細かい泥は沈むのに時間がかかり、流れが穏やかな沖にも運ばれます。",
+    "practiceGroup": "泥岩 / 砂岩"
+  },
+  {
+    "id": "01731",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "砂より細かな粒が固まった堆積岩はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "泥岩"
+      },
+      {
+        "id": "B",
+        "text": "砂岩"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "粒が細かい泥は沈むのに時間がかかり、流れが穏やかな沖にも運ばれます。",
+    "practiceGroup": "泥岩 / 砂岩"
+  },
+  {
+    "id": "01732",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "昔の海岸線が陸地の持ち上がりで高い所に残る変動はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "沈降"
+      },
+      {
+        "id": "B",
+        "text": "隆起"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海面の高さが一定なら、陸が上がると海岸線は沖へ、下がると内陸へ移ります。",
+    "practiceGroup": "沈降 / 隆起"
+  },
+  {
+    "id": "01733",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地盤が下がって海が陸の奥へ入り込む原因になる変動はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "隆起"
+      },
+      {
+        "id": "B",
+        "text": "沈降"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "海面の高さが一定なら、陸が上がると海岸線は沖へ、下がると内陸へ移ります。",
+    "practiceGroup": "沈降 / 隆起"
+  },
+  {
+    "id": "01734",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "海底の急な隆起や沈降によって海水全体が動いて伝わる波はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "津波"
+      },
+      {
+        "id": "B",
+        "text": "風浪"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "津波は一般の風による波と比べて波長がとても長く、大量の海水を運びます。",
+    "practiceGroup": "津波 / 風浪"
+  },
+  {
+    "id": "01735",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "海面に吹く風によってその場で発達する波はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "風浪"
+      },
+      {
+        "id": "B",
+        "text": "津波"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "津波は一般の風による波と比べて波長がとても長く、大量の海水を運びます。",
+    "practiceGroup": "津波 / 風浪"
+  },
+  {
+    "id": "01736",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "日本の太平洋側を南から北東へ流れる暖流はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "黒潮"
+      },
+      {
+        "id": "B",
+        "text": "親潮"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "黒潮は低緯度から暖かい水を、親潮は北から冷たく栄養塩の多い水を運びます。",
+    "practiceGroup": "親潮 / 黒潮"
+  },
+  {
+    "id": "01737",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "千島列島沿いに南下して北海道東方に達する寒流はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "親潮"
+      },
+      {
+        "id": "B",
+        "text": "黒潮"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "黒潮は低緯度から暖かい水を、親潮は北から冷たく栄養塩の多い水を運びます。",
+    "practiceGroup": "親潮 / 黒潮"
+  },
+  {
+    "id": "01738",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "晴れた日中に陸が海より暖まり、地表付近で海から吹く風はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "陸風"
+      },
+      {
+        "id": "B",
+        "text": "海風"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "風の名は吹いてくる側で決まります。陸は海に比べて暖まりやすく冷めやすいです。",
+    "practiceGroup": "海風 / 陸風"
+  },
+  {
+    "id": "01739",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "晴れた夜に陸が海より冷え、地表付近で沖に向かう風はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海風"
+      },
+      {
+        "id": "B",
+        "text": "陸風"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "風の名は吹いてくる側で決まります。陸は海に比べて暖まりやすく冷めやすいです。",
+    "practiceGroup": "海風 / 陸風"
+  },
+  {
+    "id": "01740",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "海面から水が気体になって大気へ移る変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "蒸発"
+      },
+      {
+        "id": "B",
+        "text": "凝結"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "液体から気体になるときは周囲から熱を吸収し、気体から液体になるときは熱を放出します。",
+    "practiceGroup": "凝結 / 蒸発"
+  },
+  {
+    "id": "01741",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "海上で湿った空気が冷え、水滴ができる変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "凝結"
+      },
+      {
+        "id": "B",
+        "text": "蒸発"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "液体から気体になるときは周囲から熱を吸収し、気体から液体になるときは熱を放出します。",
+    "practiceGroup": "凝結 / 蒸発"
+  },
+  {
+    "id": "01742",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "潮の満ち引きで海面が高くなり、引き始める頃はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "干潮"
+      },
+      {
+        "id": "B",
+        "text": "満潮"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮と干潮は海面の高さがそれぞれ極大と極小になるときです。",
+    "practiceGroup": "干潮 / 満潮"
+  },
+  {
+    "id": "01743",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "潮だまりが見つけやすい、海面が低くなり満ち始める頃はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "満潮"
+      },
+      {
+        "id": "B",
+        "text": "干潮"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮と干潮は海面の高さがそれぞれ極大と極小になるときです。",
+    "practiceGroup": "干潮 / 満潮"
+  },
+  {
+    "id": "01744",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "新月や満月の頃に潮の干満差が大きくなる時期はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大潮"
+      },
+      {
+        "id": "B",
+        "text": "小潮"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "太陽と月による潮の満ち引きの効果が強め合うか、一部を打ち消し合うかで変わります。",
+    "practiceGroup": "大潮 / 小潮"
+  },
+  {
+    "id": "01745",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "半月の頃に潮の干満差が小さくなる時期はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "大潮"
+      },
+      {
+        "id": "B",
+        "text": "小潮"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽と月による潮の満ち引きの効果が強め合うか、一部を打ち消し合うかで変わります。",
+    "practiceGroup": "大潮 / 小潮"
+  },
+  {
+    "id": "01746",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "魚群探知機が使う、人の耳には高すぎる音はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "超音波"
+      },
+      {
+        "id": "B",
+        "text": "可視光線"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "音は水の振動で伝わります。光の届きにくい場所でも音の反射を利用して魚を探せます。",
+    "practiceGroup": "可視光線 / 超音波"
+  },
+  {
+    "id": "01747",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中カメラで人の目に見える色を記録するために使う光はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "可視光線"
+      },
+      {
+        "id": "B",
+        "text": "超音波"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "音は水の振動で伝わります。光の届きにくい場所でも音の反射を利用して魚を探せます。",
+    "practiceGroup": "可視光線 / 超音波"
+  },
+  {
+    "id": "01748",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "水面を斜めに見ると魚が実際より浅く見える原因はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "反射"
+      },
+      {
+        "id": "B",
+        "text": "屈折"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "魚からの光は水から空気へ出るときに曲がり、空から来た光の一部は水面ではね返ります。",
+    "practiceGroup": "反射 / 屈折"
+  },
+  {
+    "id": "01749",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "穏やかな海面に空の雲が映って見える原因はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "反射"
+      },
+      {
+        "id": "B",
+        "text": "屈折"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "魚からの光は水から空気へ出るときに曲がり、空から来た光の一部は水面ではね返ります。",
+    "practiceGroup": "反射 / 屈折"
+  },
+  {
+    "id": "01750",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "静止した海水から探査機が受ける水圧による上向きの合力はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "浮力"
+      },
+      {
+        "id": "B",
+        "text": "重力"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "静かな海中でこの二つの力だけがつり合えば、静止していた探査機はその深さにとどまります。",
+    "practiceGroup": "浮力 / 重力"
+  },
+  {
+    "id": "01751",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中でも探査機を地球の中心方向に引く力はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "重力"
+      },
+      {
+        "id": "B",
+        "text": "浮力"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "静かな海中でこの二つの力だけがつり合えば、静止していた探査機はその深さにとどまります。",
+    "practiceGroup": "浮力 / 重力"
+  },
+  {
+    "id": "01752",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の窓が受ける力を窓の面積で割った量はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "力"
+      },
+      {
+        "id": "B",
+        "text": "圧力"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "同じ深さでも窓の面積が2倍なら同じ圧力で受ける力は2倍です。",
+    "practiceGroup": "力 / 圧力"
+  },
+  {
+    "id": "01753",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "窓全体に一様な圧力がかかるとき、圧力に面積をかけて求める量はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "圧力"
+      },
+      {
+        "id": "B",
+        "text": "力"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "同じ深さでも窓の面積が2倍なら同じ圧力で受ける力は2倍です。",
+    "practiceGroup": "力 / 圧力"
+  },
+  {
+    "id": "01754",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "温度で溶解度が大きく変わる物質を水溶液から冷やして結晶として得る方法はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "蒸留"
+      },
+      {
+        "id": "B",
+        "text": "再結晶"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "溶けている物質を固体で取り出すか、蒸発した水を液体に戻すかが違います。",
+    "practiceGroup": "再結晶 / 蒸留"
+  },
+  {
+    "id": "01755",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水蒸気を取り出し、冷やして真水を得る方法はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "再結晶"
+      },
+      {
+        "id": "B",
+        "text": "蒸留"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "溶けている物質を固体で取り出すか、蒸発した水を液体に戻すかが違います。",
+    "practiceGroup": "再結晶 / 蒸留"
+  },
+  {
+    "id": "01756",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水に少量の食塩を加え、粒が見えなくなり均一になる変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "析出"
+      },
+      {
+        "id": "B",
+        "text": "溶解"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "溶けた食塩は消えたわけではありません。水が減って溶けきれなくなると結晶が現れます。",
+    "practiceGroup": "析出 / 溶解"
+  },
+  {
+    "id": "01757",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水の水分が蒸発し、溶けていた塩が結晶になる変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "溶解"
+      },
+      {
+        "id": "B",
+        "text": "析出"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "溶けた食塩は消えたわけではありません。水が減って溶けきれなくなると結晶が現れます。",
+    "practiceGroup": "析出 / 溶解"
+  },
+  {
+    "id": "01758",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "呼吸によって海水中に放出され、水に溶けると酸性に傾ける気体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "二酸化炭素"
+      },
+      {
+        "id": "B",
+        "text": "酸素"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "呼吸では酸素が消費され二酸化炭素が生じます。光合成では気体の出入りが逆です。",
+    "practiceGroup": "二酸化炭素 / 酸素"
+  },
+  {
+    "id": "01759",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海中の魚が呼吸で取り入れ、海藻が光合成で出す気体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "酸素"
+      },
+      {
+        "id": "B",
+        "text": "二酸化炭素"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "呼吸では酸素が消費され二酸化炭素が生じます。光合成では気体の出入りが逆です。",
+    "practiceGroup": "二酸化炭素 / 酸素"
+  },
+  {
+    "id": "01760",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "サンゴの骨格や多くの貝殻の主成分はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "塩化ナトリウム"
+      },
+      {
+        "id": "B",
+        "text": "炭酸カルシウム"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "貝殻は薄い塩酸と反応して二酸化炭素を出します。食塩にはこの反応がありません。",
+    "practiceGroup": "塩化ナトリウム / 炭酸カルシウム"
+  },
+  {
+    "id": "01761",
+    "stage": "sea",
+    "grade": 2,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水に溶けている塩類のうち質量で最も多いものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "塩化ナトリウム"
+      },
+      {
+        "id": "B",
+        "text": "炭酸カルシウム"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "貝殻は薄い塩酸と反応して二酸化炭素を出します。食塩にはこの反応がありません。",
+    "practiceGroup": "塩化ナトリウム / 炭酸カルシウム"
+  },
+  {
+    "id": "01762",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水中の陽イオンで、記号がNa⁺のものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ナトリウムイオン"
+      },
+      {
+        "id": "B",
+        "text": "塩化物イオン"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "塩化ナトリウムが水に溶けると、正と負の電気をもつイオンが同じ数ずつできます。",
+    "practiceGroup": "ナトリウムイオン / 塩化物イオン"
+  },
+  {
+    "id": "01763",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水中の陰イオンで、記号がCl⁻のものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ナトリウムイオン"
+      },
+      {
+        "id": "B",
+        "text": "塩化物イオン"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "塩化ナトリウムが水に溶けると、正と負の電気をもつイオンが同じ数ずつできます。",
+    "practiceGroup": "ナトリウムイオン / 塩化物イオン"
+  },
+  {
+    "id": "01764",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水のpHが8.2から8.1へ下がる変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "酸性側への変化"
+      },
+      {
+        "id": "B",
+        "text": "アルカリ性側への変化"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "pHが下がると酸性側へ動きます。海洋酸性化が進んでも、すぐにpHが7未満になるとは限りません。",
+    "practiceGroup": "アルカリ性側への変化 / 酸性側への変化"
+  },
+  {
+    "id": "01765",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水のpHが8.0から8.2へ上がる変化はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "酸性側への変化"
+      },
+      {
+        "id": "B",
+        "text": "アルカリ性側への変化"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "pHが下がると酸性側へ動きます。海洋酸性化が進んでも、すぐにpHが7未満になるとは限りません。",
+    "practiceGroup": "アルカリ性側への変化 / 酸性側への変化"
+  },
+  {
+    "id": "01934",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。浮力が2N、糸が引く力が7Nのとき、物体の重さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "11N"
+      },
+      {
+        "id": "B",
+        "text": "9N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。物体の重さは2＋7＝9Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01935",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。浮力が4N、糸が引く力が9Nのとき、物体の重さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10N"
+      },
+      {
+        "id": "B",
+        "text": "13N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。物体の重さは4＋9＝13Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01936",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。浮力が6N、糸が引く力が3Nのとき、物体の重さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "9N"
+      },
+      {
+        "id": "B",
+        "text": "11N"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。物体の重さは6＋3＝9Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01937",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。浮力が8N、糸が引く力が5Nのとき、物体の重さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10N"
+      },
+      {
+        "id": "B",
+        "text": "13N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。物体の重さは8＋5＝13Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01938",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが5N、糸が引く力が3Nのとき、浮力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2N"
+      },
+      {
+        "id": "B",
+        "text": "3N"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。浮力は5−3＝2Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01939",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが9N、糸が引く力が5Nのとき、浮力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3N"
+      },
+      {
+        "id": "B",
+        "text": "4N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。浮力は9−5＝4Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01940",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが13N、糸が引く力が7Nのとき、浮力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6N"
+      },
+      {
+        "id": "B",
+        "text": "7N"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。浮力は13−7＝6Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01941",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが17N、糸が引く力が9Nのとき、浮力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8N"
+      },
+      {
+        "id": "B",
+        "text": "6N"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。浮力は17−9＝8Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01942",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが7N、浮力が2Nのとき、糸が引く力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5N"
+      },
+      {
+        "id": "B",
+        "text": "6N"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。糸が引く力は7−2＝5Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01943",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが11N、浮力が4Nのとき、糸が引く力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6N"
+      },
+      {
+        "id": "B",
+        "text": "7N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。糸が引く力は11−4＝7Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01944",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが15N、浮力が6Nのとき、糸が引く力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "9N"
+      },
+      {
+        "id": "B",
+        "text": "11N"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。糸が引く力は15−6＝9Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01945",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中で静止した物体を上から糸でつるす実験。物体の重さが11N、浮力が8Nのとき、糸が引く力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2N"
+      },
+      {
+        "id": "B",
+        "text": "3N"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "物体の重さ＝浮力＋糸が引く力です。糸が引く力は11−8＝3Nです。",
+    "practiceGroup": "海中で静止した物体を上から糸でつるす実験"
+  },
+  {
+    "id": "01946",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外側の圧力が110kPa、窓の面積が3m²のとき、外から受ける力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "412kN"
+      },
+      {
+        "id": "B",
+        "text": "330kN"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外から受ける力は110×3＝330kNです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01947",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外側の圧力が120kPa、窓の面積が4m²のとき、外から受ける力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "360kN"
+      },
+      {
+        "id": "B",
+        "text": "480kN"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外から受ける力は120×4＝480kNです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01948",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外側の圧力が150kPa、窓の面積が1m²のとき、外から受ける力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "150kN"
+      },
+      {
+        "id": "B",
+        "text": "187kN"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外から受ける力は150×1＝150kNです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01949",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外側の圧力が200kPa、窓の面積が2m²のとき、外から受ける力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "400kN"
+      },
+      {
+        "id": "B",
+        "text": "300kN"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外から受ける力は200×2＝400kNです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01950",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が110kN、窓の面積が1m²のとき、外側の圧力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "137kPa"
+      },
+      {
+        "id": "B",
+        "text": "110kPa"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外側の圧力は110÷1＝110kPaです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01951",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が240kN、窓の面積が2m²のとき、外側の圧力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "90kPa"
+      },
+      {
+        "id": "B",
+        "text": "120kPa"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外側の圧力は240÷2＝120kPaです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01952",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が450kN、窓の面積が3m²のとき、外側の圧力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "187kPa"
+      },
+      {
+        "id": "B",
+        "text": "150kPa"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外側の圧力は450÷3＝150kPaです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01953",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が800kN、窓の面積が4m²のとき、外側の圧力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "200kPa"
+      },
+      {
+        "id": "B",
+        "text": "150kPa"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。外側の圧力は800÷4＝200kPaです。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01954",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が220kN、外側の圧力が110kPaのとき、窓の面積は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3m²"
+      },
+      {
+        "id": "B",
+        "text": "2m²"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。窓の面積は220÷110＝2m²です。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01955",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が360kN、外側の圧力が120kPaのとき、窓の面積は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2m²"
+      },
+      {
+        "id": "B",
+        "text": "3m²"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。窓の面積は360÷120＝3m²です。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01956",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が600kN、外側の圧力が150kPaのとき、窓の面積は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4m²"
+      },
+      {
+        "id": "B",
+        "text": "5m²"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。窓の面積は600÷150＝4m²です。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01957",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "潜水艇の水平な窓に垂直に働く力。外から受ける力が200kN、外側の圧力が200kPaのとき、窓の面積は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2m²"
+      },
+      {
+        "id": "B",
+        "text": "1m²"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "外から受ける力＝外側の圧力×窓の面積です。窓の面積は200÷200＝1m²です。",
+    "practiceGroup": "潜水艇の水平な窓に垂直に働く力"
+  },
+  {
+    "id": "01958",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。速さが1m/s、潜った時間が30秒のとき、移動距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30m"
+      },
+      {
+        "id": "B",
+        "text": "37m"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。移動距離は1×30＝30mです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01959",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。速さが2m/s、潜った時間が40秒のとき、移動距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "80m"
+      },
+      {
+        "id": "B",
+        "text": "60m"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。移動距離は2×40＝80mです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01960",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。速さが3m/s、潜った時間が10秒のとき、移動距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "37m"
+      },
+      {
+        "id": "B",
+        "text": "30m"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "移動距離＝速さ×潜った時間です。移動距離は3×10＝30mです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01961",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。速さが5m/s、潜った時間が20秒のとき、移動距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "75m"
+      },
+      {
+        "id": "B",
+        "text": "100m"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "移動距離＝速さ×潜った時間です。移動距離は5×20＝100mです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01962",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が10m、潜った時間が10秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "1m/s"
+      },
+      {
+        "id": "B",
+        "text": "2m/s"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。速さは10÷10＝1m/sです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01963",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が40m、潜った時間が20秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2m/s"
+      },
+      {
+        "id": "B",
+        "text": "1m/s"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。速さは40÷20＝2m/sです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01964",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が90m、潜った時間が30秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4m/s"
+      },
+      {
+        "id": "B",
+        "text": "3m/s"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "移動距離＝速さ×潜った時間です。速さは90÷30＝3m/sです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01965",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が200m、潜った時間が40秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5m/s"
+      },
+      {
+        "id": "B",
+        "text": "4m/s"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。速さは200÷40＝5m/sです。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01966",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が20m、速さが1m/sのとき、潜った時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20秒"
+      },
+      {
+        "id": "B",
+        "text": "25秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。潜った時間は20÷1＝20秒です。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01967",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が60m、速さが2m/sのとき、潜った時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30秒"
+      },
+      {
+        "id": "B",
+        "text": "23秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。潜った時間は60÷2＝30秒です。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01968",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が120m、速さが3m/sのとき、潜った時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "50秒"
+      },
+      {
+        "id": "B",
+        "text": "40秒"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "移動距離＝速さ×潜った時間です。潜った時間は120÷3＝40秒です。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01969",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "海中を真下へ一定の速さで進むカメラ。移動距離が50m、速さが5m/sのとき、潜った時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10秒"
+      },
+      {
+        "id": "B",
+        "text": "8秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "移動距離＝速さ×潜った時間です。潜った時間は50÷5＝10秒です。",
+    "practiceGroup": "海中を真下へ一定の速さで進むカメラ"
+  },
+  {
+    "id": "01970",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。蒸発した水が5g、残った海水が75gのとき、初めの海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "80g"
+      },
+      {
+        "id": "B",
+        "text": "100g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。初めの海水は5＋75＝80gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01971",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。蒸発した水が10g、残った海水が90gのとき、初めの海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "75g"
+      },
+      {
+        "id": "B",
+        "text": "100g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。初めの海水は10＋90＝100gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01972",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。蒸発した水が15g、残った海水が45gのとき、初めの海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "60g"
+      },
+      {
+        "id": "B",
+        "text": "75g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。初めの海水は15＋45＝60gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01973",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。蒸発した水が20g、残った海水が60gのとき、初めの海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "80g"
+      },
+      {
+        "id": "B",
+        "text": "60g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。初めの海水は20＋60＝80gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01974",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が50g、残った海水が45gのとき、蒸発した水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6g"
+      },
+      {
+        "id": "B",
+        "text": "5g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。蒸発した水は50−45＝5gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01975",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が70g、残った海水が60gのとき、蒸発した水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8g"
+      },
+      {
+        "id": "B",
+        "text": "10g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。蒸発した水は70−60＝10gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01976",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が90g、残った海水が75gのとき、蒸発した水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15g"
+      },
+      {
+        "id": "B",
+        "text": "18g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。蒸発した水は90−75＝15gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01977",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が110g、残った海水が90gのとき、蒸発した水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15g"
+      },
+      {
+        "id": "B",
+        "text": "20g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。蒸発した水は110−90＝20gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01978",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が65g、蒸発した水が5gのとき、残った海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "60g"
+      },
+      {
+        "id": "B",
+        "text": "75g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。残った海水は65−5＝60gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01979",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が85g、蒸発した水が10gのとき、残った海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "57g"
+      },
+      {
+        "id": "B",
+        "text": "75g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。残った海水は85−10＝75gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01980",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が105g、蒸発した水が15gのとき、残った海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "90g"
+      },
+      {
+        "id": "B",
+        "text": "112g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。残った海水は105−15＝90gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01981",
+    "stage": "sea",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "海水から水だけが蒸発した実験。初めの海水が65g、蒸発した水が20gのとき、残った海水は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "45g"
+      },
+      {
+        "id": "B",
+        "text": "34g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "初めの海水＝蒸発した水＋残った海水です。残った海水は65−20＝45gです。",
+    "practiceGroup": "海水から水だけが蒸発した実験"
+  },
+  {
+    "id": "01982",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。1区画の平均個体数が2匹、区画数が8区画のとき、合計個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20匹"
+      },
+      {
+        "id": "B",
+        "text": "16匹"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。合計個体数は2×8＝16匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01983",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。1区画の平均個体数が4匹、区画数が10区画のとき、合計個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "40匹"
+      },
+      {
+        "id": "B",
+        "text": "30匹"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。合計個体数は4×10＝40匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01984",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。1区画の平均個体数が5匹、区画数が3区画のとき、合計個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15匹"
+      },
+      {
+        "id": "B",
+        "text": "18匹"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。合計個体数は5×3＝15匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01985",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。1区画の平均個体数が6匹、区画数が5区画のとき、合計個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "23匹"
+      },
+      {
+        "id": "B",
+        "text": "30匹"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。合計個体数は6×5＝30匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01986",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が6匹、区画数が3区画のとき、1区画の平均個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3匹"
+      },
+      {
+        "id": "B",
+        "text": "2匹"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。1区画の平均個体数は6÷3＝2匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01987",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が20匹、区画数が5区画のとき、1区画の平均個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4匹"
+      },
+      {
+        "id": "B",
+        "text": "3匹"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。1区画の平均個体数は20÷5＝4匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01988",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が40匹、区画数が8区画のとき、1区画の平均個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6匹"
+      },
+      {
+        "id": "B",
+        "text": "5匹"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。1区画の平均個体数は40÷8＝5匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01989",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が60匹、区画数が10区画のとき、1区画の平均個体数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6匹"
+      },
+      {
+        "id": "B",
+        "text": "5匹"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。1区画の平均個体数は60÷10＝6匹です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01990",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が10匹、1区画の平均個体数が2匹のとき、区画数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6区画"
+      },
+      {
+        "id": "B",
+        "text": "5区画"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。区画数は10÷2＝5区画です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01991",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が32匹、1区画の平均個体数が4匹のとき、区画数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8区画"
+      },
+      {
+        "id": "B",
+        "text": "6区画"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。区画数は32÷4＝8区画です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01992",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が50匹、1区画の平均個体数が5匹のとき、区画数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10区画"
+      },
+      {
+        "id": "B",
+        "text": "12区画"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。区画数は50÷5＝10区画です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01993",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "海底の同じ広さの区画でウニを調査。合計個体数が18匹、1区画の平均個体数が6匹のとき、区画数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3区画"
+      },
+      {
+        "id": "B",
+        "text": "2区画"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "合計個体数＝1区画の平均個体数×区画数です。区画数は18÷6＝3区画です。",
+    "practiceGroup": "海底の同じ広さの区画でウニを調査"
+  },
+  {
+    "id": "01994",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。干潮の潮位が10cm、干満差が100cmのとき、満潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "137cm"
+      },
+      {
+        "id": "B",
+        "text": "110cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。満潮の潮位は10＋100＝110cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "01995",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。干潮の潮位が20cm、干満差が120cmのとき、満潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "140cm"
+      },
+      {
+        "id": "B",
+        "text": "105cm"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。満潮の潮位は20＋120＝140cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "01996",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。干潮の潮位が30cm、干満差が60cmのとき、満潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "112cm"
+      },
+      {
+        "id": "B",
+        "text": "90cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。満潮の潮位は30＋60＝90cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "01997",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。干潮の潮位が40cm、干満差が80cmのとき、満潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "90cm"
+      },
+      {
+        "id": "B",
+        "text": "120cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。満潮の潮位は40＋80＝120cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "01998",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が70cm、干満差が60cmのとき、干潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10cm"
+      },
+      {
+        "id": "B",
+        "text": "12cm"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干潮の潮位は70−60＝10cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "01999",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が100cm、干満差が80cmのとき、干潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15cm"
+      },
+      {
+        "id": "B",
+        "text": "20cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干潮の潮位は100−80＝20cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "02000",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が130cm、干満差が100cmのとき、干潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "37cm"
+      },
+      {
+        "id": "B",
+        "text": "30cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干潮の潮位は130−100＝30cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "02001",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が160cm、干満差が120cmのとき、干潮の潮位は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30cm"
+      },
+      {
+        "id": "B",
+        "text": "40cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干潮の潮位は160−120＝40cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "02002",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が90cm、干潮の潮位が10cmのとき、干満差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "100cm"
+      },
+      {
+        "id": "B",
+        "text": "80cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干満差は90−10＝80cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "02003",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が120cm、干潮の潮位が20cmのとき、干満差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "100cm"
+      },
+      {
+        "id": "B",
+        "text": "75cm"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干満差は120−20＝100cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "02004",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が150cm、干潮の潮位が30cmのとき、干満差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "120cm"
+      },
+      {
+        "id": "B",
+        "text": "150cm"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干満差は150−30＝120cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
+  },
+  {
+    "id": "02005",
+    "stage": "sea",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ港での連続する干潮と満潮の観測（共通の基準面）。満潮の潮位が100cm、干潮の潮位が40cmのとき、干満差は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "45cm"
+      },
+      {
+        "id": "B",
+        "text": "60cm"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "満潮の潮位＝干潮の潮位＋干満差です。干満差は100−40＝60cmです。",
+    "practiceGroup": "同じ港での連続する干潮と満潮の観測（共通の基準面）"
   }
 ]

@@ -78,10 +78,15 @@ final class FigureTests: XCTestCase {
         XCTAssertGreaterThan(try height(longCell), try height(short) + 10)
     }
 
-    func testFigureQuestionsBelongToSeaOrSpaceAndIDsStayUnique() {
+    func testAllStagesIncludeFiguresAndIDsStayUnique() {
         let repo = QuestionRepository()
         XCTAssertEqual(Set(repo.questions.map(\.id)).count, repo.questions.count)
-        XCTAssertTrue(repo.questions.filter { $0.figure != nil }.allSatisfy { $0.stage == .sea || $0.stage == .sky })
+        let tables = repo.questions(for: .mountain).filter { $0.figure?.kind == .table }
+        XCTAssertEqual(tables.count, 20)
+        for subject in SubjectStat.order {
+            XCTAssertEqual(tables.filter { $0.subject == subject }.count, 5)
+        }
+        XCTAssertGreaterThanOrEqual(repo.questions(for: .sea).filter { $0.figure != nil }.count, 262)
         XCTAssertGreaterThanOrEqual(repo.questions(for: .sea).count, 60)
         XCTAssertGreaterThanOrEqual(repo.questions(for: .sky).count, 130)
         XCTAssertGreaterThanOrEqual(repo.questions(for: .sky).filter { $0.figure != nil }.count, 20)

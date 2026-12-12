@@ -21,6 +21,12 @@ final class QuizSession {
     /// The player's level when this run began; the result screen compares it with the level after the run
     /// to announce a newly opened stage.
     let startLevel: Int
+    // Snapshot before the first answer overwrites lastCorrect. Only distinct
+    // mistakes from earlier runs count, even if a question is repeated.
+    private let missedAtStart: Set<String>
+    private(set) var recoveredIDs: Set<String> = []
+    private let initialAwards: Set<String>
+    private(set) var newAwards: [AppModel.Achievement] = []
     var paused = false { didSet { pauseChanged() } }
     var userPaused = false { didSet { pauseChanged() } }
     var isPaused: Bool { paused || userPaused }
@@ -51,6 +57,8 @@ final class QuizSession {
         let stage = model.resolvedStage(stage)
         self.model = model
         self.startLevel = model.levelInfo.level
+        self.missedAtStart = model.missedQuestionIDs()
+        self.initialAwards = Set(model.achievements().filter(\.earned).map(\.id))
         self.stage = stage
         self.now = now
         self.carryOverDepth = carryOverDepth
@@ -126,7 +134,12 @@ final class QuizSession {
         engine.next()
         countdownStarted = false
         if engine.phase == .finished {
-            if !finishedRecorded { finishedRecorded = true; model.finishSession(); duck(for: [sound.play(.finishVoice)]) }
+            if !finishedRecorded {
+                finishedRecorded = true
+                model.finishSession()
+                newAwards = model.achievements().filter { $0.earned && !initialAwards.contains($0.id) }
+                duck(for: [sound.play(.finishVoice)])
+            }
         } else {
             motion.startThinking(duration: QuizEngine.timeLimit)
         }
@@ -142,6 +155,7 @@ final class QuizSession {
     private func handle(_ q: Question, _ r: Resolution) {
         switch r {
         case .correct:
+            if missedAtStart.contains(q.id) { recoveredIDs.insert(q.id) }
             model.record(question: q, correct: true, xp: engine.xpPerCorrectAnswer)
             Haptics.correct()
             sound.stop(.countdown)
@@ -218,6 +232,7 @@ private struct QuizContent: View {
     let onHome: () -> Void
     var onStartStage: (Stage) -> Void = { _ in }
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var starTrigger = 0
     @ScaledMetric(relativeTo: .title2) private var progressSize: CGFloat = 24
     @Environment(\.dynamicTypeSize) private var typeSize
 
@@ -233,7 +248,9 @@ private struct QuizContent: View {
                 LowTimeVignette(engine: engine)
             }
             if engine.phase == .finished {
-                ResultView(model: model, engine: engine, startLevel: session.startLevel, onRestart: onRestart, onHome: onHome,
+                ResultView(model: model, engine: engine, startLevel: session.startLevel,
+                           newAwards: session.newAwards, recoveredCount: session.recoveredIDs.count,
+                           onRestart: onRestart, onHome: onHome,
                            onStartStage: onStartStage)
             } else {
                 // The burst is an overlay: it is drawn on top but never takes part in layout, so its
@@ -378,13 +395,24 @@ private struct QuizContent: View {
                     VStack(alignment: .leading, spacing: 8) {
                         switch r {
                         case .correct:
+                            if session.recoveredIDs.contains(engine.current.id) {
+                                Label("前回のまちがいをクリア！", systemImage: "star.circle.fill")
+                                    .font(.mplus(.headline, .black))
+                                    .foregroundStyle(Theme.emberDark)
+                                    .padding(.vertical, 5)
+                                    .padding(.horizontal, 10)
+                                    .background(Theme.ember.opacity(0.24), in: RoundedRectangle(cornerRadius: 12))
+                                    .symbolEffect(.bounce, value: starTrigger)
+                                    .onAppear { if effects { starTrigger += 1 } }
+                                    .accessibilityIdentifier("review-success")
+                            }
                             // The streak is spelled out here too, so it is readable with effects off.
                             Text("正解!  +\(engine.lastXPGain) XP" + (engine.combo >= 2 ? "   \(engine.combo)連続!" : ""))
                                 .font(.mplus(.title2, .black)).foregroundStyle(Theme.goodDark)
                         case .wrong:
-                            Text("残念…").font(.mplus(.title2, .black)).foregroundStyle(Theme.badDark)
+                            Text("おしい！ 答えを確認しよう").font(.mplus(.title2, .black)).foregroundStyle(Theme.badDark)
                         case .timeout:
-                            Text("時間切れ…").font(.mplus(.title2, .black)).foregroundStyle(Theme.badDark)
+                            Text("時間切れ。答えを確認しよう").font(.mplus(.title2, .black)).foregroundStyle(Theme.badDark)
                         }
                         if case .correct = r {} else {
                             Text("正解: \(engine.current.correctText)").font(.mplus(.subheadline, .bold))

@@ -285,7 +285,7 @@
     "grade": 3,
     "subject": "earth",
     "difficulty": 1,
-    "question": "月がいつも同じ面を地球に向けているのは、月の自転周期と公転周期がどうだからですか。",
+    "question": "月が地球にほぼ同じ面を向け続けるのは、自転周期と公転周期がどうだから？",
     "choices": [
       {
         "id": "A",
@@ -297,7 +297,7 @@
       }
     ],
     "correctChoiceId": "B",
-    "explanation": "月の自転周期と公転周期はどちらも約27.3日で同じです。そのため地球からは同じ面しか見えません。"
+    "explanation": "月は地球を約27.3日で一周する間に1回自転します。見える範囲は少し変わりますが、ほぼ同じ面が地球を向きます。"
   },
   {
     "id": "00971",
@@ -7827,5 +7827,3197 @@
       "yLabel": "写った星の数(個)",
       "caption": "同じ空・カメラ・露出・晴天の実験例"
     }
+  },
+  {
+    "id": "01606",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "南の空の星が一晩のうちに東から西へ動いて見える原因となる地球の運動はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "公転"
+      },
+      {
+        "id": "B",
+        "text": "自転"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "地球が地軸の周りを回る周期は約1日、太陽の周りを回る周期は約1年です。",
+    "practiceGroup": "公転 / 自転"
+  },
+  {
+    "id": "01607",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "同じ時刻に見える星座が季節で替わる原因となる地球の運動はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "公転"
+      },
+      {
+        "id": "B",
+        "text": "自転"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "地球が地軸の周りを回る周期は約1日、太陽の周りを回る周期は約1年です。",
+    "practiceGroup": "公転 / 自転"
+  },
+  {
+    "id": "01608",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "観測者の頭の真上にある天球上の点はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "天頂"
+      },
+      {
+        "id": "B",
+        "text": "天の北極"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "天頂は地面に垂直な方向です。天の北極は日本では北の空に見えます。",
+    "practiceGroup": "天の北極 / 天頂"
+  },
+  {
+    "id": "01609",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地軸を北へ延ばして天球と交わる点はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "天の北極"
+      },
+      {
+        "id": "B",
+        "text": "天頂"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "天頂は地面に垂直な方向です。天の北極は日本では北の空に見えます。",
+    "practiceGroup": "天の北極 / 天頂"
+  },
+  {
+    "id": "01610",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "北の空の星が1時間に約15度ずつ天の北極の周りを巡る見かけの運動はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "日周運動"
+      },
+      {
+        "id": "B",
+        "text": "年周運動"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "360度を24時間で割ると15度、約365日で割ると約1度になります。",
+    "practiceGroup": "年周運動 / 日周運動"
+  },
+  {
+    "id": "01611",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽が星座の間を1日に約1度ずつ東へ移る見かけの運動はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "年周運動"
+      },
+      {
+        "id": "B",
+        "text": "日周運動"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "360度を24時間で割ると15度、約365日で割ると約1度になります。",
+    "practiceGroup": "年周運動 / 日周運動"
+  },
+  {
+    "id": "01612",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東京で南中した太陽が一年で最も高くなる頃はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "夏至"
+      },
+      {
+        "id": "B",
+        "text": "冬至"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "太陽が高いほど垂直な棒の影は短くなります。南中高度は夏至に最大、冬至に最小です。",
+    "practiceGroup": "冬至 / 夏至"
+  },
+  {
+    "id": "01613",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東京で晴れた日の南中時に棒の影が一年で最も長くなる頃はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "冬至"
+      },
+      {
+        "id": "B",
+        "text": "夏至"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "太陽が高いほど垂直な棒の影は短くなります。南中高度は夏至に最大、冬至に最小です。",
+    "practiceGroup": "冬至 / 夏至"
+  },
+  {
+    "id": "01614",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "北半球で昼が長くなる時期に昼夜がほぼ同じ長さになる日はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "秋分"
+      },
+      {
+        "id": "B",
+        "text": "春分"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "春分から夏至に向かって北半球の昼は長く、秋分から冬至に向かって短くなります。",
+    "practiceGroup": "春分 / 秋分"
+  },
+  {
+    "id": "01615",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "北半球で昼が短くなる時期に昼夜がほぼ同じ長さになる日はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "春分"
+      },
+      {
+        "id": "B",
+        "text": "秋分"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "春分から夏至に向かって北半球の昼は長く、秋分から冬至に向かって短くなります。",
+    "practiceGroup": "春分 / 秋分"
+  },
+  {
+    "id": "01616",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "日本で高度を測ると観測地の北緯がほぼ分かる星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "北極星"
+      },
+      {
+        "id": "B",
+        "text": "太陽"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "北極星は地軸の延長方向の近くにあり、太陽は地軸の傾きのため季節で通り道が変わります。",
+    "practiceGroup": "北極星 / 太陽"
+  },
+  {
+    "id": "01617",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "日本で南中したときの高度が季節で大きく変わる恒星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "北極星"
+      },
+      {
+        "id": "B",
+        "text": "太陽"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "北極星は地軸の延長方向の近くにあり、太陽は地軸の傾きのため季節で通り道が変わります。",
+    "practiceGroup": "北極星 / 太陽"
+  },
+  {
+    "id": "01618",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "月が地球から見て太陽とほぼ同じ方向にある月相はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "満月"
+      },
+      {
+        "id": "B",
+        "text": "新月"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽と月が反対方向なら、地球側から月の明るい面がほぼ全部見えます。",
+    "practiceGroup": "新月 / 満月"
+  },
+  {
+    "id": "01619",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "日没ごろ東の空から昇る月の形はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "新月"
+      },
+      {
+        "id": "B",
+        "text": "満月"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽と月が反対方向なら、地球側から月の明るい面がほぼ全部見えます。",
+    "practiceGroup": "新月 / 満月"
+  },
+  {
+    "id": "01620",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "夕方ごろ南中する半月はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "下弦の月"
+      },
+      {
+        "id": "B",
+        "text": "上弦の月"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "上弦は新月と満月の間、下弦は満月と次の新月の間に見えます。",
+    "practiceGroup": "上弦の月 / 下弦の月"
+  },
+  {
+    "id": "01621",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "明け方ごろ南中する半月はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "上弦の月"
+      },
+      {
+        "id": "B",
+        "text": "下弦の月"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "上弦は新月と満月の間、下弦は満月と次の新月の間に見えます。",
+    "practiceGroup": "上弦の月 / 下弦の月"
+  },
+  {
+    "id": "01622",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "月によって太陽の光球全体が隠れる現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "皆既日食"
+      },
+      {
+        "id": "B",
+        "text": "金環日食"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "月までの距離などで見かけの大きさが変わり、太陽を覆い切れるかどうかが変わります。",
+    "practiceGroup": "皆既日食 / 金環日食"
+  },
+  {
+    "id": "01623",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "月の外側に太陽の光球が輪の形で残る現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "金環日食"
+      },
+      {
+        "id": "B",
+        "text": "皆既日食"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "月までの距離などで見かけの大きさが変わり、太陽を覆い切れるかどうかが変わります。",
+    "practiceGroup": "皆既日食 / 金環日食"
+  },
+  {
+    "id": "01624",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "満月の頃に地球の影が月に落ちる現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "日食"
+      },
+      {
+        "id": "B",
+        "text": "月食"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽と月の間に地球が入ると月食、太陽と地球の間に月が入ると日食が起こり得ます。",
+    "practiceGroup": "日食 / 月食"
+  },
+  {
+    "id": "01625",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "新月の頃に月の影が地球に落ちる現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "日食"
+      },
+      {
+        "id": "B",
+        "text": "月食"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "太陽と月の間に地球が入ると月食、太陽と地球の間に月が入ると日食が起こり得ます。",
+    "practiceGroup": "日食 / 月食"
+  },
+  {
+    "id": "01626",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "日の出前に東の空で輝く金星の呼び名はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "明けの明星"
+      },
+      {
+        "id": "B",
+        "text": "宵の明星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "金星の軌道は地球の内側にあり、太陽から大きく離れた真夜中の空には見えません。",
+    "practiceGroup": "宵の明星 / 明けの明星"
+  },
+  {
+    "id": "01627",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "日没後に西の空で輝く金星の呼び名はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "宵の明星"
+      },
+      {
+        "id": "B",
+        "text": "明けの明星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "金星の軌道は地球の内側にあり、太陽から大きく離れた真夜中の空には見えません。",
+    "practiceGroup": "宵の明星 / 明けの明星"
+  },
+  {
+    "id": "01628",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地球から見て太陽の手前を横切ることがある惑星の分類はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "外惑星"
+      },
+      {
+        "id": "B",
+        "text": "内惑星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "地球の軌道より内側を回る惑星は、地球から見て太陽の反対側には来ません。",
+    "practiceGroup": "内惑星 / 外惑星"
+  },
+  {
+    "id": "01629",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "真夜中に南中することがある火星や木星の分類はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "内惑星"
+      },
+      {
+        "id": "B",
+        "text": "外惑星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "地球の軌道より内側を回る惑星は、地球から見て太陽の反対側には来ません。",
+    "practiceGroup": "内惑星 / 外惑星"
+  },
+  {
+    "id": "01630",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽系で公転周期が最も短い惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水星"
+      },
+      {
+        "id": "B",
+        "text": "金星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水星は太陽を約88日で一周します。金星は約225日で一周し、厚い大気で表面が高温です。",
+    "practiceGroup": "水星 / 金星"
+  },
+  {
+    "id": "01631",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地球と大きさが近く、厚い二酸化炭素の大気をもつ内惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "金星"
+      },
+      {
+        "id": "B",
+        "text": "水星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水星は太陽を約88日で一周します。金星は約225日で一周し、厚い大気で表面が高温です。",
+    "practiceGroup": "水星 / 金星"
+  },
+  {
+    "id": "01632",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "表面の酸化鉄で赤みを帯びて見える惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "木星"
+      },
+      {
+        "id": "B",
+        "text": "火星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "火星には岩石の地面があり、木星で見えている模様は大気の雲です。",
+    "practiceGroup": "木星 / 火星"
+  },
+  {
+    "id": "01633",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "大赤斑と呼ばれる巨大な渦をもつ惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "火星"
+      },
+      {
+        "id": "B",
+        "text": "木星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "火星には岩石の地面があり、木星で見えている模様は大気の雲です。",
+    "practiceGroup": "木星 / 火星"
+  },
+  {
+    "id": "01634",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "氷の粒を主成分とする明るく幅広い環が目立つ惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "土星"
+      },
+      {
+        "id": "B",
+        "text": "天王星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "天王星にも環はありますが、望遠鏡で明るい環が特に目立つのは土星です。",
+    "practiceGroup": "土星 / 天王星"
+  },
+  {
+    "id": "01635",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "自転軸が大きく傾き、横倒しのように回る惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "土星"
+      },
+      {
+        "id": "B",
+        "text": "天王星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "天王星にも環はありますが、望遠鏡で明るい環が特に目立つのは土星です。",
+    "practiceGroup": "土星 / 天王星"
+  },
+  {
+    "id": "01636",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽系の8惑星で公転周期が最も長い天体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "地球"
+      },
+      {
+        "id": "B",
+        "text": "海王星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽から遠い海王星ほど軌道が大きく、公転の速さも遅くなるので一周に約165年かかります。",
+    "practiceGroup": "地球 / 海王星"
+  },
+  {
+    "id": "01637",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽を一周する時間が約365日の惑星はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "海王星"
+      },
+      {
+        "id": "B",
+        "text": "地球"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽から遠い海王星ほど軌道が大きく、公転の速さも遅くなるので一周に約165年かかります。",
+    "practiceGroup": "地球 / 海王星"
+  },
+  {
+    "id": "01638",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "岩石や金属を主成分とし、平均密度が比較的大きな惑星群はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "地球型惑星"
+      },
+      {
+        "id": "B",
+        "text": "木星型惑星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水星から火星までの4惑星と、木星以遠の4惑星では大きさと密度に傾向の違いがあります。",
+    "practiceGroup": "地球型惑星 / 木星型惑星"
+  },
+  {
+    "id": "01639",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "中学理科の二分類で、半径が大きく平均密度が比較的小さい惑星群はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "木星型惑星"
+      },
+      {
+        "id": "B",
+        "text": "地球型惑星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "水星から火星までの4惑星と、木星以遠の4惑星では大きさと密度に傾向の違いがあります。",
+    "practiceGroup": "地球型惑星 / 木星型惑星"
+  },
+  {
+    "id": "01640",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "惑星の周りを公転する月のような天体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "衛星"
+      },
+      {
+        "id": "B",
+        "text": "惑星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "公転の中心に注目します。地球は太陽を、月は地球を回ります。",
+    "practiceGroup": "惑星 / 衛星"
+  },
+  {
+    "id": "01641",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "恒星の周りを公転する地球のような天体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "衛星"
+      },
+      {
+        "id": "B",
+        "text": "惑星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "公転の中心に注目します。地球は太陽を、月は地球を回ります。",
+    "practiceGroup": "惑星 / 衛星"
+  },
+  {
+    "id": "01642",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "火星と木星の軌道の間に小天体が数多く公転する領域はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "小惑星帯"
+      },
+      {
+        "id": "B",
+        "text": "太陽系外縁部"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "火星と木星は海王星よりずっと太陽に近く、二つの領域は離れています。",
+    "practiceGroup": "太陽系外縁部 / 小惑星帯"
+  },
+  {
+    "id": "01643",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "海王星の軌道より遠く、冥王星などがある領域はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "小惑星帯"
+      },
+      {
+        "id": "B",
+        "text": "太陽系外縁部"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "火星と木星は海王星よりずっと太陽に近く、二つの領域は離れています。",
+    "practiceGroup": "太陽系外縁部 / 小惑星帯"
+  },
+  {
+    "id": "01644",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "宇宙の小さな粒が大気に飛び込んで光る現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "流星"
+      },
+      {
+        "id": "B",
+        "text": "隕石"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光の現象を指す言葉と、地上に残った物体を指す言葉を区別します。",
+    "practiceGroup": "流星 / 隕石"
+  },
+  {
+    "id": "01645",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "宇宙から来た小天体の一部が地表まで届いたものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "流星"
+      },
+      {
+        "id": "B",
+        "text": "隕石"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光の現象を指す言葉と、地上に残った物体を指す言葉を区別します。",
+    "practiceGroup": "流星 / 隕石"
+  },
+  {
+    "id": "01646",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽に近づくと氷から気体が出て尾が発達する天体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "恒星"
+      },
+      {
+        "id": "B",
+        "text": "彗星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "彗星の尾には太陽光を散乱するちりなどがあり、恒星のような核融合で輝くわけではありません。",
+    "practiceGroup": "彗星 / 恒星"
+  },
+  {
+    "id": "01647",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "内部の核融合で長く光り続ける太陽のような天体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "恒星"
+      },
+      {
+        "id": "B",
+        "text": "彗星"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "彗星の尾には太陽光を散乱するちりなどがあり、恒星のような核融合で輝くわけではありません。",
+    "practiceGroup": "彗星 / 恒星"
+  },
+  {
+    "id": "01648",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽の表面で周囲より温度が低く暗く見える部分はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "黒点"
+      },
+      {
+        "id": "B",
+        "text": "プロミネンス"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "黒点は光球面の模様です。プロミネンスは磁場に支えられたガスで、紅炎ともいいます。",
+    "practiceGroup": "プロミネンス / 黒点"
+  },
+  {
+    "id": "01649",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽の縁から炎のように突き出して見えるガスはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "プロミネンス"
+      },
+      {
+        "id": "B",
+        "text": "黒点"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "黒点は光球面の模様です。プロミネンスは磁場に支えられたガスで、紅炎ともいいます。",
+    "practiceGroup": "プロミネンス / 黒点"
+  },
+  {
+    "id": "01650",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "普段見える太陽の丸い面にあたる層はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "コロナ"
+      },
+      {
+        "id": "B",
+        "text": "光球"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "明るい光球が月に隠れると、はるかに淡いコロナが見えやすくなります。",
+    "practiceGroup": "コロナ / 光球"
+  },
+  {
+    "id": "01651",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "皆既日食で太陽の外側に白く広がって見える大気はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光球"
+      },
+      {
+        "id": "B",
+        "text": "コロナ"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "明るい光球が月に隠れると、はるかに淡いコロナが見えやすくなります。",
+    "practiceGroup": "コロナ / 光球"
+  },
+  {
+    "id": "01652",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地球と太陽の平均距離をもとにした長さの単位はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光年"
+      },
+      {
+        "id": "B",
+        "text": "天文単位"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "どちらも長さです。太陽系の中では天文単位、恒星間では光年が便利です。",
+    "practiceGroup": "光年 / 天文単位"
+  },
+  {
+    "id": "01653",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "光が真空中を1年間に進む距離を表す単位はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "天文単位"
+      },
+      {
+        "id": "B",
+        "text": "光年"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "どちらも長さです。太陽系の中では天文単位、恒星間では光年が便利です。",
+    "practiceGroup": "光年 / 天文単位"
+  },
+  {
+    "id": "01654",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "プレアデスのように実際に星が集まった集団はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "星団"
+      },
+      {
+        "id": "B",
+        "text": "星座"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "星座の星は同じ方向に見えても地球からの距離が大きく違うことがあります。",
+    "practiceGroup": "星団 / 星座"
+  },
+  {
+    "id": "01655",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地球から見た星の並びをもとに区切った天球の領域はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "星団"
+      },
+      {
+        "id": "B",
+        "text": "星座"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "星座の星は同じ方向に見えても地球からの距離が大きく違うことがあります。",
+    "practiceGroup": "星団 / 星座"
+  },
+  {
+    "id": "01656",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "太陽系を含み、内側から天の川として見える銀河はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "アンドロメダ銀河"
+      },
+      {
+        "id": "B",
+        "text": "銀河系"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "天の川は銀河系の円盤に沿って多くの星を見た姿です。アンドロメダ銀河は別の銀河です。",
+    "practiceGroup": "アンドロメダ銀河 / 銀河系"
+  },
+  {
+    "id": "01657",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "私たちの銀河の外にあり、M31とも呼ばれる大銀河はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "銀河系"
+      },
+      {
+        "id": "B",
+        "text": "アンドロメダ銀河"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "天の川は銀河系の円盤に沿って多くの星を見た姿です。アンドロメダ銀河は別の銀河です。",
+    "practiceGroup": "アンドロメダ銀河 / 銀河系"
+  },
+  {
+    "id": "01658",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "地球から月へ運んでも変わらない物体そのものの量はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "質量"
+      },
+      {
+        "id": "B",
+        "text": "重さ"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "質量の単位はkg、力である重さの単位はNです。重力が弱くても質量は減りません。",
+    "practiceGroup": "質量 / 重さ"
+  },
+  {
+    "id": "01659",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面で地球上の約6分の1になる重力の大きさはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "質量"
+      },
+      {
+        "id": "B",
+        "text": "重さ"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "質量の単位はkg、力である重さの単位はNです。重力が弱くても質量は減りません。",
+    "practiceGroup": "質量 / 重さ"
+  },
+  {
+    "id": "01660",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "人工衛星の進む向きを地球の方へ曲げる力はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "重力"
+      },
+      {
+        "id": "B",
+        "text": "慣性"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "軌道上でも重力は働きます。直進しようとする物体の進行方向が絶えず変わるため地球を回れます。",
+    "practiceGroup": "慣性 / 重力"
+  },
+  {
+    "id": "01661",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "力が働かなければ探査機が同じ速さで直進し続ける性質はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "慣性"
+      },
+      {
+        "id": "B",
+        "text": "重力"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "軌道上でも重力は働きます。直進しようとする物体の進行方向が絶えず変わるため地球を回れます。",
+    "practiceGroup": "慣性 / 重力"
+  },
+  {
+    "id": "01662",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "真空の宇宙空間を通って地球に届くものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光"
+      },
+      {
+        "id": "B",
+        "text": "音"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光は真空中も進めますが、音の伝わる物質がない場所では音は伝わりません。",
+    "practiceGroup": "光 / 音"
+  },
+  {
+    "id": "01663",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "空気などの物質の振動として伝わるものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "光"
+      },
+      {
+        "id": "B",
+        "text": "音"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光は真空中も進めますが、音の伝わる物質がない場所では音は伝わりません。",
+    "practiceGroup": "光 / 音"
+  },
+  {
+    "id": "01664",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面で太陽光がはね返って地球に届く現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "屈折"
+      },
+      {
+        "id": "B",
+        "text": "反射"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光が元の物質側へ戻るのが反射、別の物質に進んで向きが変わるのが屈折です。",
+    "practiceGroup": "反射 / 屈折"
+  },
+  {
+    "id": "01665",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "望遠鏡のレンズに斜めに入った光が境界で曲がる現象はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "反射"
+      },
+      {
+        "id": "B",
+        "text": "屈折"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光が元の物質側へ戻るのが反射、別の物質に進んで向きが変わるのが屈折です。",
+    "practiceGroup": "反射 / 屈折"
+  },
+  {
+    "id": "01666",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "日光を受けて人工衛星に電力を供給する装置はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "蓄電池"
+      },
+      {
+        "id": "B",
+        "text": "太陽電池"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "太陽電池は光を電気に変えます。蓄電池は充電しておけば暗い場所でも放電できます。",
+    "practiceGroup": "太陽電池 / 蓄電池"
+  },
+  {
+    "id": "01667",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星が地球の影に入ったときに蓄えた化学エネルギーを使う装置はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "蓄電池"
+      },
+      {
+        "id": "B",
+        "text": "太陽電池"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "太陽電池は光を電気に変えます。蓄電池は充電しておけば暗い場所でも放電できます。",
+    "practiceGroup": "太陽電池 / 蓄電池"
+  },
+  {
+    "id": "01668",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "真空を隔てても太陽から熱が届く仕組みはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "放射"
+      },
+      {
+        "id": "B",
+        "text": "対流"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "放射は電磁波による伝わり方で、対流には空気や水などの流れが必要です。",
+    "practiceGroup": "対流 / 放射"
+  },
+  {
+    "id": "01669",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "地表で暖められた空気が上昇して熱を運ぶ仕組みはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "対流"
+      },
+      {
+        "id": "B",
+        "text": "放射"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "放射は電磁波による伝わり方で、対流には空気や水などの流れが必要です。",
+    "practiceGroup": "対流 / 放射"
+  },
+  {
+    "id": "01670",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "雲や雨など身近な天気の変化が主に起こる層はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "対流圏"
+      },
+      {
+        "id": "B",
+        "text": "成層圏"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "対流圏の上に成層圏があり、オゾンが太陽からの紫外線を吸収します。",
+    "practiceGroup": "対流圏 / 成層圏"
+  },
+  {
+    "id": "01671",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "オゾンが多く、上ほど気温が高くなる領域をもつ層はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "対流圏"
+      },
+      {
+        "id": "B",
+        "text": "成層圏"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "対流圏の上に成層圏があり、オゾンが太陽からの紫外線を吸収します。",
+    "practiceGroup": "対流圏 / 成層圏"
+  },
+  {
+    "id": "01672",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "鉛直方向に大きく発達し雷を伴うことがある雲はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "積乱雲"
+      },
+      {
+        "id": "B",
+        "text": "巻雲"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "積乱雲は強い上昇気流で発達し、巻雲は上空の氷の結晶からできます。",
+    "practiceGroup": "巻雲 / 積乱雲"
+  },
+  {
+    "id": "01673",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "高い空に白いすじのように見える薄い雲はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "積乱雲"
+      },
+      {
+        "id": "B",
+        "text": "巻雲"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "積乱雲は強い上昇気流で発達し、巻雲は上空の氷の結晶からできます。",
+    "practiceGroup": "巻雲 / 積乱雲"
+  },
+  {
+    "id": "01674",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "宇宙から雲の広がりや動きを継続して撮影する装置はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "気象レーダー"
+      },
+      {
+        "id": "B",
+        "text": "気象衛星"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "雲があっても地上で雨が降るとは限りません。雲の画像と降水の観測を組み合わせて判断します。",
+    "practiceGroup": "気象レーダー / 気象衛星"
+  },
+  {
+    "id": "01675",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "地上から電波を送り、雨粒などから返る波を調べる装置はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "気象衛星"
+      },
+      {
+        "id": "B",
+        "text": "気象レーダー"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "雲があっても地上で雨が降るとは限りません。雲の画像と降水の観測を組み合わせて判断します。",
+    "practiceGroup": "気象レーダー / 気象衛星"
+  },
+  {
+    "id": "01676",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "太陽を構成する元素のうち質量の割合が最も大きいものはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ヘリウム"
+      },
+      {
+        "id": "B",
+        "text": "水素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水素の原子核からヘリウムの原子核ができる過程で、太陽を輝かせるエネルギーが出ます。",
+    "practiceGroup": "ヘリウム / 水素"
+  },
+  {
+    "id": "01677",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "現在の太陽の中心で水素の核融合によって主にできる元素はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "水素"
+      },
+      {
+        "id": "B",
+        "text": "ヘリウム"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "水素の原子核からヘリウムの原子核ができる過程で、太陽を輝かせるエネルギーが出ます。",
+    "practiceGroup": "ヘリウム / 水素"
+  },
+  {
+    "id": "01678",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "酸素原子2個が結びついた粒子はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "酸素分子"
+      },
+      {
+        "id": "B",
+        "text": "オゾン分子"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "同じ酸素原子でも、分子をつくる数が違えば性質も変わります。式はO₂とO₃です。",
+    "practiceGroup": "オゾン分子 / 酸素分子"
+  },
+  {
+    "id": "01679",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "酸素原子3個からなり、成層圏で紫外線を吸収する粒子はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "酸素分子"
+      },
+      {
+        "id": "B",
+        "text": "オゾン分子"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "同じ酸素原子でも、分子をつくる数が違えば性質も変わります。式はO₂とO₃です。",
+    "practiceGroup": "オゾン分子 / 酸素分子"
+  },
+  {
+    "id": "01680",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "地球の乾いた空気の体積の約78%を占める気体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "二酸化炭素"
+      },
+      {
+        "id": "B",
+        "text": "窒素"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "地球では窒素と酸素が大部分で、二酸化炭素はわずかです。惑星によって大気の組成は違います。",
+    "practiceGroup": "二酸化炭素 / 窒素"
+  },
+  {
+    "id": "01681",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "金星や火星の大気の大部分を占める気体はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "二酸化炭素"
+      },
+      {
+        "id": "B",
+        "text": "窒素"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "地球では窒素と酸素が大部分で、二酸化炭素はわずかです。惑星によって大気の組成は違います。",
+    "practiceGroup": "二酸化炭素 / 窒素"
+  },
+  {
+    "id": "01682",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "宇宙船内で植物に光を当て、二酸化炭素から有機物をつくらせる働きはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "呼吸"
+      },
+      {
+        "id": "B",
+        "text": "光合成"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "光があるときも植物は呼吸します。光合成の方が盛んなとき、全体では酸素が増えます。",
+    "practiceGroup": "光合成 / 呼吸"
+  },
+  {
+    "id": "01683",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "宇宙船内でも植物が昼夜を通して有機物からエネルギーを取り出す働きはどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "呼吸"
+      },
+      {
+        "id": "B",
+        "text": "光合成"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "光があるときも植物は呼吸します。光合成の方が盛んなとき、全体では酸素が増えます。",
+    "practiceGroup": "光合成 / 呼吸"
+  },
+  {
+    "id": "01684",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "暗い星空を見るときに大きくなる目の開口部はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "瞳孔"
+      },
+      {
+        "id": "B",
+        "text": "網膜"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "虹彩が瞳孔の大きさを調節し、目の奥の網膜に届く光の量を変えます。",
+    "practiceGroup": "瞳孔 / 網膜"
+  },
+  {
+    "id": "01685",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "biology",
+    "difficulty": 1,
+    "question": "望遠鏡をのぞいた人の目で光を刺激として受け取る膜はどちら？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "瞳孔"
+      },
+      {
+        "id": "B",
+        "text": "網膜"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "虹彩が瞳孔の大きさを調節し、目の奥の網膜に届く光の量を変えます。",
+    "practiceGroup": "瞳孔 / 網膜"
+  },
+  {
+    "id": "01862",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。速さが4km/s、時間が5秒のとき、距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25km"
+      },
+      {
+        "id": "B",
+        "text": "20km"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。距離は4×5＝20kmです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01863",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。速さが5km/s、時間が10秒のとき、距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "38km"
+      },
+      {
+        "id": "B",
+        "text": "50km"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。距離は5×10＝50kmです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01864",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。速さが6km/s、時間が2秒のとき、距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15km"
+      },
+      {
+        "id": "B",
+        "text": "12km"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。距離は6×2＝12kmです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01865",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。速さが8km/s、時間が3秒のとき、距離は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "24km"
+      },
+      {
+        "id": "B",
+        "text": "18km"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "距離＝速さ×時間です。距離は8×3＝24kmです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01866",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が8km、時間が2秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5km/s"
+      },
+      {
+        "id": "B",
+        "text": "4km/s"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。速さは8÷2＝4km/sです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01867",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が15km、時間が3秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4km/s"
+      },
+      {
+        "id": "B",
+        "text": "5km/s"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。速さは15÷3＝5km/sです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01868",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が30km、時間が5秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "7km/s"
+      },
+      {
+        "id": "B",
+        "text": "6km/s"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。速さは30÷5＝6km/sです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01869",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が80km、時間が10秒のとき、速さは？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6km/s"
+      },
+      {
+        "id": "B",
+        "text": "8km/s"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "距離＝速さ×時間です。速さは80÷10＝8km/sです。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01870",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が12km、速さが4km/sのとき、時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3秒"
+      },
+      {
+        "id": "B",
+        "text": "4秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "距離＝速さ×時間です。時間は12÷4＝3秒です。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01871",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が25km、速さが5km/sのとき、時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5秒"
+      },
+      {
+        "id": "B",
+        "text": "4秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "距離＝速さ×時間です。時間は25÷5＝5秒です。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01872",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が60km、速さが6km/sのとき、時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10秒"
+      },
+      {
+        "id": "B",
+        "text": "12秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "距離＝速さ×時間です。時間は60÷6＝10秒です。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01873",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "探査機の等速直線運動。距離が16km、速さが8km/sのとき、時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2秒"
+      },
+      {
+        "id": "B",
+        "text": "1秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "距離＝速さ×時間です。時間は16÷8＝2秒です。",
+    "practiceGroup": "探査機の等速直線運動"
+  },
+  {
+    "id": "01874",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力が5W、使用時間が4秒のとき、電力量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25J"
+      },
+      {
+        "id": "B",
+        "text": "20J"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。電力量は5×4＝20Jです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01875",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力が10W、使用時間が6秒のとき、電力量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "60J"
+      },
+      {
+        "id": "B",
+        "text": "45J"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "電力量＝電力×使用時間です。電力量は10×6＝60Jです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01876",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力が20W、使用時間が2秒のとき、電力量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "40J"
+      },
+      {
+        "id": "B",
+        "text": "50J"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "電力量＝電力×使用時間です。電力量は20×2＝40Jです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01877",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力が30W、使用時間が3秒のとき、電力量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "90J"
+      },
+      {
+        "id": "B",
+        "text": "68J"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "電力量＝電力×使用時間です。電力量は30×3＝90Jです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01878",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が10J、使用時間が2秒のとき、電力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6W"
+      },
+      {
+        "id": "B",
+        "text": "5W"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。電力は10÷2＝5Wです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01879",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が30J、使用時間が3秒のとき、電力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10W"
+      },
+      {
+        "id": "B",
+        "text": "8W"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "電力量＝電力×使用時間です。電力は30÷3＝10Wです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01880",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が80J、使用時間が4秒のとき、電力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25W"
+      },
+      {
+        "id": "B",
+        "text": "20W"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。電力は80÷4＝20Wです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01881",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が180J、使用時間が6秒のとき、電力は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "23W"
+      },
+      {
+        "id": "B",
+        "text": "30W"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。電力は180÷6＝30Wです。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01882",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が15J、電力が5Wのとき、使用時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3秒"
+      },
+      {
+        "id": "B",
+        "text": "4秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "電力量＝電力×使用時間です。使用時間は15÷5＝3秒です。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01883",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が40J、電力が10Wのとき、使用時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3秒"
+      },
+      {
+        "id": "B",
+        "text": "4秒"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。使用時間は40÷10＝4秒です。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01884",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が120J、電力が20Wのとき、使用時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "7秒"
+      },
+      {
+        "id": "B",
+        "text": "6秒"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。使用時間は120÷20＝6秒です。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01885",
+    "stage": "sky",
+    "grade": 2,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "衛星の通信機を一定電力で使用。電力量が60J、電力が30Wのとき、使用時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "1秒"
+      },
+      {
+        "id": "B",
+        "text": "2秒"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "電力量＝電力×使用時間です。使用時間は60÷30＝2秒です。",
+    "practiceGroup": "衛星の通信機を一定電力で使用"
+  },
+  {
+    "id": "01886",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。平均仕事率が2W、作動時間が6秒のとき、仕事は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15J"
+      },
+      {
+        "id": "B",
+        "text": "12J"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "仕事＝平均仕事率×作動時間です。仕事は2×6＝12Jです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01887",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。平均仕事率が4W、作動時間が8秒のとき、仕事は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "32J"
+      },
+      {
+        "id": "B",
+        "text": "24J"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。仕事は4×8＝32Jです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01888",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。平均仕事率が5W、作動時間が3秒のとき、仕事は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15J"
+      },
+      {
+        "id": "B",
+        "text": "18J"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。仕事は5×3＝15Jです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01889",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。平均仕事率が10W、作動時間が5秒のとき、仕事は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "38J"
+      },
+      {
+        "id": "B",
+        "text": "50J"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "仕事＝平均仕事率×作動時間です。仕事は10×5＝50Jです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01890",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が6J、作動時間が3秒のとき、平均仕事率は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3W"
+      },
+      {
+        "id": "B",
+        "text": "2W"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "仕事＝平均仕事率×作動時間です。平均仕事率は6÷3＝2Wです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01891",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が20J、作動時間が5秒のとき、平均仕事率は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3W"
+      },
+      {
+        "id": "B",
+        "text": "4W"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "仕事＝平均仕事率×作動時間です。平均仕事率は20÷5＝4Wです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01892",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が30J、作動時間が6秒のとき、平均仕事率は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5W"
+      },
+      {
+        "id": "B",
+        "text": "6W"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。平均仕事率は30÷6＝5Wです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01893",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が80J、作動時間が8秒のとき、平均仕事率は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10W"
+      },
+      {
+        "id": "B",
+        "text": "8W"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。平均仕事率は80÷8＝10Wです。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01894",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が10J、平均仕事率が2Wのとき、作動時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5秒"
+      },
+      {
+        "id": "B",
+        "text": "6秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。作動時間は10÷2＝5秒です。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01895",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が24J、平均仕事率が4Wのとき、作動時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6秒"
+      },
+      {
+        "id": "B",
+        "text": "5秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。作動時間は24÷4＝6秒です。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01896",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が40J、平均仕事率が5Wのとき、作動時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8秒"
+      },
+      {
+        "id": "B",
+        "text": "10秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。作動時間は40÷5＝8秒です。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01897",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "physics",
+    "difficulty": 1,
+    "question": "月面探査車のモーター。仕事が30J、平均仕事率が10Wのとき、作動時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3秒"
+      },
+      {
+        "id": "B",
+        "text": "2秒"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "仕事＝平均仕事率×作動時間です。作動時間は30÷10＝3秒です。",
+    "practiceGroup": "月面探査車のモーター"
+  },
+  {
+    "id": "01898",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。自転周期が6時間、自転回数が4回のとき、経過時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30時間"
+      },
+      {
+        "id": "B",
+        "text": "24時間"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "経過時間＝自転周期×自転回数です。経過時間は6×4＝24時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01899",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。自転周期が8時間、自転回数が5回のとき、経過時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30時間"
+      },
+      {
+        "id": "B",
+        "text": "40時間"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "経過時間＝自転周期×自転回数です。経過時間は8×5＝40時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01900",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。自転周期が10時間、自転回数が2回のとき、経過時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25時間"
+      },
+      {
+        "id": "B",
+        "text": "20時間"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "経過時間＝自転周期×自転回数です。経過時間は10×2＝20時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01901",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。自転周期が12時間、自転回数が3回のとき、経過時間は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "36時間"
+      },
+      {
+        "id": "B",
+        "text": "27時間"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。経過時間は12×3＝36時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01902",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が12時間、自転回数が2回のとき、自転周期は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "7時間"
+      },
+      {
+        "id": "B",
+        "text": "6時間"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "経過時間＝自転周期×自転回数です。自転周期は12÷2＝6時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01903",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が24時間、自転回数が3回のとき、自転周期は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8時間"
+      },
+      {
+        "id": "B",
+        "text": "6時間"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。自転周期は24÷3＝8時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01904",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が40時間、自転回数が4回のとき、自転周期は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10時間"
+      },
+      {
+        "id": "B",
+        "text": "12時間"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。自転周期は40÷4＝10時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01905",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が60時間、自転回数が5回のとき、自転周期は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "9時間"
+      },
+      {
+        "id": "B",
+        "text": "12時間"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "経過時間＝自転周期×自転回数です。自転周期は60÷5＝12時間です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01906",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が18時間、自転周期が6時間のとき、自転回数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3回"
+      },
+      {
+        "id": "B",
+        "text": "4回"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。自転回数は18÷6＝3回です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01907",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が32時間、自転周期が8時間のとき、自転回数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4回"
+      },
+      {
+        "id": "B",
+        "text": "3回"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。自転回数は32÷8＝4回です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01908",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が50時間、自転周期が10時間のとき、自転回数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5回"
+      },
+      {
+        "id": "B",
+        "text": "6回"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。自転回数は50÷10＝5回です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01909",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "架空の惑星の自転を観測。経過時間が24時間、自転周期が12時間のとき、自転回数は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2回"
+      },
+      {
+        "id": "B",
+        "text": "1回"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "経過時間＝自転周期×自転回数です。自転回数は24÷12＝2回です。",
+    "practiceGroup": "架空の惑星の自転を観測"
+  },
+  {
+    "id": "01910",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。初めの高度が10度、高度の増加分が15度のとき、観測後の高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "31度"
+      },
+      {
+        "id": "B",
+        "text": "25度"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。観測後の高度は10＋15＝25度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01911",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。初めの高度が20度、高度の増加分が20度のとき、観測後の高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30度"
+      },
+      {
+        "id": "B",
+        "text": "40度"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。観測後の高度は20＋20＝40度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01912",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。初めの高度が25度、高度の増加分が5度のとき、観測後の高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30度"
+      },
+      {
+        "id": "B",
+        "text": "37度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。観測後の高度は25＋5＝30度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01913",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。初めの高度が30度、高度の増加分が10度のとき、観測後の高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "40度"
+      },
+      {
+        "id": "B",
+        "text": "30度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。観測後の高度は30＋10＝40度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01914",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が15度、高度の増加分が5度のとき、初めの高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10度"
+      },
+      {
+        "id": "B",
+        "text": "12度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。初めの高度は15−5＝10度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01915",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が30度、高度の増加分が10度のとき、初めの高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20度"
+      },
+      {
+        "id": "B",
+        "text": "15度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。初めの高度は30−10＝20度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01916",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が40度、高度の増加分が15度のとき、初めの高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25度"
+      },
+      {
+        "id": "B",
+        "text": "31度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。初めの高度は40−15＝25度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01917",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が50度、高度の増加分が20度のとき、初めの高度は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "30度"
+      },
+      {
+        "id": "B",
+        "text": "23度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。初めの高度は50−20＝30度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01918",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が20度、初めの高度が10度のとき、高度の増加分は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "10度"
+      },
+      {
+        "id": "B",
+        "text": "12度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。高度の増加分は20−10＝10度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01919",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が35度、初めの高度が20度のとき、高度の増加分は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "15度"
+      },
+      {
+        "id": "B",
+        "text": "12度"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。高度の増加分は35−20＝15度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01920",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が45度、初めの高度が25度のとき、高度の増加分は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25度"
+      },
+      {
+        "id": "B",
+        "text": "20度"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。高度の増加分は45−25＝20度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01921",
+    "stage": "sky",
+    "grade": 3,
+    "subject": "earth",
+    "difficulty": 1,
+    "question": "東の空で昇る星の観測。観測後の高度が35度、初めの高度が30度のとき、高度の増加分は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4度"
+      },
+      {
+        "id": "B",
+        "text": "5度"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "観測後の高度＝初めの高度＋高度の増加分です。高度の増加分は35−30＝5度です。",
+    "practiceGroup": "東の空で昇る星の観測"
+  },
+  {
+    "id": "01922",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。真空の容器の質量が40g、入れた気体の質量が3gのとき、全体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "53g"
+      },
+      {
+        "id": "B",
+        "text": "43g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。全体の質量は40＋3＝43gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01923",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。真空の容器の質量が60g、入れた気体の質量が4gのとき、全体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "48g"
+      },
+      {
+        "id": "B",
+        "text": "64g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。全体の質量は60＋4＝64gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01924",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。真空の容器の質量が80g、入れた気体の質量が1gのとき、全体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "81g"
+      },
+      {
+        "id": "B",
+        "text": "101g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。全体の質量は80＋1＝81gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01925",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。真空の容器の質量が100g、入れた気体の質量が2gのとき、全体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "77g"
+      },
+      {
+        "id": "B",
+        "text": "102g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。全体の質量は100＋2＝102gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01926",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が41g、入れた気体の質量が1gのとき、真空の容器の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "50g"
+      },
+      {
+        "id": "B",
+        "text": "40g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。真空の容器の質量は41−1＝40gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01927",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が62g、入れた気体の質量が2gのとき、真空の容器の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "45g"
+      },
+      {
+        "id": "B",
+        "text": "60g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。真空の容器の質量は62−2＝60gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01928",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が83g、入れた気体の質量が3gのとき、真空の容器の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "80g"
+      },
+      {
+        "id": "B",
+        "text": "100g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。真空の容器の質量は83−3＝80gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01929",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が104g、入れた気体の質量が4gのとき、真空の容器の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "100g"
+      },
+      {
+        "id": "B",
+        "text": "75g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。真空の容器の質量は104−4＝100gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01930",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が42g、真空の容器の質量が40gのとき、入れた気体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3g"
+      },
+      {
+        "id": "B",
+        "text": "2g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。入れた気体の質量は42−40＝2gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01931",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が63g、真空の容器の質量が60gのとき、入れた気体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3g"
+      },
+      {
+        "id": "B",
+        "text": "2g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。入れた気体の質量は63−60＝3gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01932",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が84g、真空の容器の質量が80gのとき、入れた気体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4g"
+      },
+      {
+        "id": "B",
+        "text": "5g"
+      }
+    ],
+    "correctChoiceId": "A",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。入れた気体の質量は84−80＝4gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
+  },
+  {
+    "id": "01933",
+    "stage": "sky",
+    "grade": 1,
+    "subject": "chemistry",
+    "difficulty": 1,
+    "question": "真空の容器に気体を入れて密閉する実験。全体の質量が101g、真空の容器の質量が100gのとき、入れた気体の質量は？",
+    "choices": [
+      {
+        "id": "A",
+        "text": "2g"
+      },
+      {
+        "id": "B",
+        "text": "1g"
+      }
+    ],
+    "correctChoiceId": "B",
+    "explanation": "全体の質量＝真空の容器の質量＋入れた気体の質量です。入れた気体の質量は101−100＝1gです。",
+    "practiceGroup": "真空の容器に気体を入れて密閉する実験"
   }
 ]
