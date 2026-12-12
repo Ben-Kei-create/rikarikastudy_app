@@ -23,11 +23,15 @@ final class AppSettings {
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
-        func read(_ key: String) -> Bool { defaults.object(forKey: key) as? Bool ?? true }
+        // Launch arguments are strings in NSArgumentDomain; bool(forKey:) also reads
+        // those correctly while preserving native Bool values from saved settings.
+        func read(_ key: String, fallback: Bool = true) -> Bool {
+            defaults.object(forKey: key) == nil ? fallback : defaults.bool(forKey: key)
+        }
         // Carry over the old mute switch: muted meant sound effects and music were both off.
         let legacyMuted = defaults.bool(forKey: Key.legacyMute)
-        bgmEnabled = defaults.object(forKey: Key.bgm) as? Bool ?? !legacyMuted
-        sfxEnabled = defaults.object(forKey: Key.sfx) as? Bool ?? !legacyMuted
+        bgmEnabled = read(Key.bgm, fallback: !legacyMuted)
+        sfxEnabled = read(Key.sfx, fallback: !legacyMuted)
         effectsEnabled = read(Key.effects)
         hapticsEnabled = read(Key.haptics)
     }

@@ -314,14 +314,28 @@ private struct QuizContent: View {
                 // The panel is centred when it is short and scrolls when it is not (small screens, big text),
                 // so every word of the question and both choices can always be reached.
                 GeometryReader { area in
-                    ScrollView {
-                        questionPanel(engine)
+                    if geo.size.height < 740 && !typeSize.isAccessibilitySize {
+                        // On compact phones, a diagram must never push the answer buttons below
+                        // the panel. Keep both answers visible while the prompt/figure can scroll.
+                        VStack(alignment: .leading, spacing: 12) {
+                            ScrollView { questionContent(engine) }
+                                .scrollBounceBehavior(.basedOnSize)
+                                .scrollIndicators(.visible)
+                                .id(engine.index)
+                            choices(engine)
+                        }
+                        .parchmentPanel(opacity: 0.8)
+                        .frame(width: contentWidth, height: area.size.height)
+                    } else {
+                        ScrollView {
+                            questionPanel(engine)
                             .frame(width: contentWidth)
                             .frame(maxWidth: .infinity, minHeight: area.size.height)
+                        }
+                        .scrollBounceBehavior(.basedOnSize)
+                        .scrollIndicators(.visible)
+                        .id(engine.index)        // a new question always starts scrolled to its top
                     }
-                    .scrollBounceBehavior(.basedOnSize)
-                    .scrollIndicators(.visible)
-                    .id(engine.index)        // a new question always starts scrolled to its top
                 }
                 // Fixed-height feedback area: the question panel stays put when an answer is revealed.
                 feedback(engine)
@@ -364,19 +378,31 @@ private struct QuizContent: View {
 
     private func questionPanel(_ engine: QuizEngine) -> some View {
         VStack(alignment: .leading, spacing: 16) {
+            questionContent(engine)
+            choices(engine)
+        }
+        .parchmentPanel(opacity: 0.8)
+    }
+
+    private func questionContent(_ engine: QuizEngine) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
             Text(engine.current.question)
                 .font(.mplus(.title3, .bold))
                 .foregroundStyle(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("question-\(engine.current.id)")
             if let figure = engine.current.figure { FigureView(figure: figure) }
+        }
+    }
+
+    private func choices(_ engine: QuizEngine) -> some View {
+        Group {
             ForEach(engine.current.choices) { c in
                 ChoiceButton(choice: c, phase: engine.phase, correctID: engine.current.correctChoiceId) {
                     session.answer(c.id)
                 }
             }
         }
-        .parchmentPanel(opacity: 0.8)
     }
 
     @ViewBuilder

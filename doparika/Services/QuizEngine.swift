@@ -18,8 +18,8 @@ enum Resolution: Equatable {
 @MainActor
 @Observable
 final class QuizEngine {
-    static let timeLimit: Double = 15
-    static let xpPerCorrect = 20
+    nonisolated static let timeLimit: Double = 15
+    nonisolated static let xpPerCorrect = 20
 
     let questions: [Question]
     private(set) var index = 0

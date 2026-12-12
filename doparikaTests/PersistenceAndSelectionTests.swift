@@ -161,7 +161,8 @@ final class PoolFallbackTests: XCTestCase {
         let sky = env.model.repository.questions(for: .sky)
         // Answer every space question so none are left unanswered.
         for q in sky { env.model.record(question: q, correct: true) }
-        let session = env.model.makeSession()
+        // Answering the expanded bank can unlock deep sea; keep testing the selected space stage.
+        let session = env.model.makeSession(stage: .sky)
         XCTAssertEqual(session.count, env.model.sessionLength(for: .sky), "still a full session")
         XCTAssertTrue(session.contains { $0.stage == .mountain }, "borrowed Earth questions")
         XCTAssertFalse(session.contains { $0.stage == .sea }, "never the hidden deep sea")

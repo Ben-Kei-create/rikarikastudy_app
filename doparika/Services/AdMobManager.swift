@@ -40,7 +40,7 @@ final class AdMobManager: NSObject, AdManaging, FullScreenContentDelegate {
         guard AdConfig.enabled, !started else { return }
         started = true
         ConsentInformation.shared.requestConsentInfoUpdate(with: RequestParameters()) { [weak self] _ in
-            Task { @MainActor in
+            Task { @MainActor [weak self] in
                 // Shows Google's consent form only where the law requires it (e.g. EEA/UK).
                 try? await ConsentForm.loadAndPresentIfRequired(from: Self.topViewController())
                 self?.startSDKIfAllowed()
@@ -61,7 +61,7 @@ final class AdMobManager: NSObject, AdManaging, FullScreenContentDelegate {
         guard sdkStarted, interstitial == nil, !loading else { return }
         loading = true
         InterstitialAd.load(with: AdConfig.interstitialUnitID, request: Request()) { [weak self] ad, _ in
-            Task { @MainActor in
+            Task { @MainActor [weak self] in
                 guard let self else { return }
                 self.loading = false
                 ad?.fullScreenContentDelegate = self

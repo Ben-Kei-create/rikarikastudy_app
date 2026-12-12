@@ -46,6 +46,22 @@ final class SoundTests: XCTestCase {
 
 @MainActor
 final class SettingsTests: XCTestCase {
+    func testStringBooleansAreReadWithoutRewritingStoredValues() {
+        let name = "settings-arguments-\(UUID().uuidString)"
+        let d = UserDefaults(suiteName: name)!
+        defer { d.removePersistentDomain(forName: name) }
+        let keys = ["settings.bgm", "settings.sfx", "settings.effects", "settings.haptics"]
+        // NSArgumentDomain supplies the same string values; use an isolated suite so
+        // this test never changes the test host's real process-wide argument domain.
+        for key in keys { d.set("NO", forKey: key) }
+        let off = AppSettings(defaults: d)
+        XCTAssertFalse(off.bgmEnabled || off.sfxEnabled || off.effectsEnabled || off.hapticsEnabled)
+        for key in keys { XCTAssertEqual(d.object(forKey: key) as? String, "NO") }
+        for key in keys { d.set("YES", forKey: key) }
+        let on = AppSettings(defaults: d)
+        XCTAssertTrue(on.bgmEnabled && on.sfxEnabled && on.effectsEnabled && on.hapticsEnabled)
+    }
+
     func testAllSwitchesDefaultOnAndPersist() {
         let d = UserDefaults(suiteName: "settings-test-\(UUID().uuidString)")!
         let a = AppSettings(defaults: d)

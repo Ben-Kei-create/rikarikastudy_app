@@ -1,3 +1,7 @@
+# 1.1 (3) 最新素材
+
+今回の提出用画像は [screenshots/1.1/](screenshots/1.1/README.md)。以下は旧版の素材記録。今回の提出には使用しない。
+
 # App Store 提出素材
 
 [更新版の掲載文・新機能・審査メモ](../docs/release/next-ja.md)（2,005問収録版）
