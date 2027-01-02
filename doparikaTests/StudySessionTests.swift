@@ -70,6 +70,16 @@ final class StudySessionTests: XCTestCase {
 
     func testCuratedQuestionArtworkAssetsAndFallback() {
         let ids = ["00002", "00007", "00008", "00009", "00015", "00024"]
+        let repo = QuestionRepository()
+        XCTAssertGreaterThanOrEqual(QuestionArtwork.catalog.count, ids.count)
+        for (id, artwork) in QuestionArtwork.catalog {
+            XCTAssertEqual(artwork.id, id)
+            XCTAssertNotNil(repo.question(id: id), "Unknown question ID: \(id)")
+            XCTAssertNil(repo.question(id: id)?.figure, "Native figure conflict: \(id)")
+            XCTAssertFalse(artwork.accessibilityDescription.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+        }
+        // Spot-check the established six assets; the filesystem CI verifies every registered
+        // file. Do not decode and cache thousands of UIImages in a single simulator test.
         for id in ids {
             guard let artwork = QuestionArtwork.forQuestion(id) else {
                 XCTFail("Missing artwork metadata: \(id)")
@@ -81,6 +91,15 @@ final class StudySessionTests: XCTestCase {
         }
         XCTAssertNil(QuestionArtwork.forQuestion("99999"))
         XCTAssertFalse(QuestionMediaView.hasMedia(bank()[0]))
+    }
+
+    func testArtworkCatalogRejectsAmbiguousAndEmptyMetadata() {
+        let valid = QuestionArtwork(id: "00001", accessibilityDescription: "図の説明")
+        let duplicate = QuestionArtwork(id: "00001", accessibilityDescription: "別の説明")
+        let empty = QuestionArtwork(id: "00002", accessibilityDescription: "  ")
+        let invalid = QuestionArtwork(id: "../bad", accessibilityDescription: "説明")
+        XCTAssertEqual(QuestionArtwork.validatedCatalog([valid]), ["00001": valid])
+        XCTAssertTrue(QuestionArtwork.validatedCatalog([valid, duplicate, empty, invalid]).isEmpty)
     }
 
     func testEmptyAndDuplicateBanks() {

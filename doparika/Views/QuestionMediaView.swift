@@ -4,23 +4,34 @@ import UIKit
 /// Curated illustrations, never a substitute for the native data-driven diagrams.
 /// A missing image is intentionally treated as no illustration, so partial art packs
 /// and older question banks remain valid.
-struct QuestionArtwork: Equatable {
-    let assetName: String
+struct QuestionArtwork: Decodable, Equatable {
+    let id: String
     let accessibilityDescription: String
+    var assetName: String { "question_\(id)" }
 
-    static func forQuestion(_ id: String) -> Self? {
-        let description: String
-        switch id {
-        case "00002": description = "火山の断面。山の地下に、赤く光る溶けた岩石が描かれている。"
-        case "00007": description = "丸いエンドウの種子と、しわのあるエンドウの種子が並んでいる。"
-        case "00008": description = "平らな台の上にある直方体を、手で上から押している。"
-        case "00009": description = "ふたの閉じた透明な容器に、液体と気泡が見える。"
-        case "00015": description = "小腸の内壁の拡大図。指のような細かな突起が並んでいる。"
-        case "00024": description = "糸でつるされた振り子。おもりは最も低い位置にあり、左右に弧を描く軌跡がある。"
-        default: return nil
+    /// Decode once, then perform O(1) lookups; each illustration is loaded only when shown.
+    static let catalog: [String: Self] = {
+        guard let url = Bundle.main.url(forResource: "question_artwork", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let records = try? JSONDecoder().decode([Self].self, from: data) else { return [:] }
+        return validatedCatalog(records)
+    }()
+
+    static func validatedCatalog(_ records: [Self]) -> [String: Self] {
+        var catalog: [String: Self] = [:]
+        var seen = Set<String>()
+        var duplicates = Set<String>()
+        for record in records {
+            guard record.id.range(of: "^[0-9]{5}$", options: .regularExpression) != nil,
+                  !record.accessibilityDescription.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { continue }
+            if seen.insert(record.id).inserted { catalog[record.id] = record }
+            else { duplicates.insert(record.id) }
         }
-        return Self(assetName: "question_\(id)", accessibilityDescription: description)
+        for id in duplicates { catalog.removeValue(forKey: id) }
+        return catalog
     }
+
+    static func forQuestion(_ id: String) -> Self? { catalog[id] }
 }
 
 /// Shared by the timed quiz, independent study, mock exam, retry, and explanations.

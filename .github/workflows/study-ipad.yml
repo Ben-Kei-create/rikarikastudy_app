@@ -11,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s tools -p 'test_practice.py' -v
+      - run: python3 -m unittest discover -s tools -p 'test_question_artwork.py' -v
+      - run: python3 tools/validate_question_artwork.py
   ios:
     strategy:
       fail-fast: false

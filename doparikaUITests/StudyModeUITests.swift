@@ -38,10 +38,10 @@ final class StudyModeUITests: XCTestCase {
         XCTAssertTrue(app.buttons["drill-physics"].waitForExistence(timeout: 5))
     }
 
-    func testQuestionArtworkInNormalQuizAndPlainQuestionFallback() {
+    func testQuestionArtworkInNormalQuizAndNativeFigureFallback() {
         let app = XCUIApplication()
         app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "0",
-                               "-debugQuestionIDs", "00009,00001",
+                               "-debugQuestionIDs", "00009,01506",
                                "-settings.bgm", "NO", "-settings.sfx", "NO",
                                "-settings.effects", "NO", "-settings.haptics", "NO"]
         app.launch()
@@ -69,7 +69,7 @@ final class StudyModeUITests: XCTestCase {
         XCTAssertTrue(next.waitForExistence(timeout: 18))
         if !next.isHittable { app.swipeUp() }
         next.tap()
-        XCTAssertTrue(app.staticTexts["question-00001"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["question-01506"].waitForExistence(timeout: 5))
         XCTAssertFalse(art.exists)
     }
 
