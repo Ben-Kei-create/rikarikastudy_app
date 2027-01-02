@@ -116,13 +116,24 @@ final class StudyModeUITests: XCTestCase {
 
     private func finishToRetry(_ app: XCUIApplication) {
         let result = app.buttons["結果を見る"]
-        XCTAssertTrue(result.waitForExistence(timeout: 5))
-        if !result.isHittable { app.swipeUp() }
+        // On compact iPhones the immediate explanation appears below the illustration,
+        // so the action may be outside the accessibility viewport until we scroll.
+        reveal(result, in: app)
         result.tap()
         let retry = app.buttons["study-retry"]
-        XCTAssertTrue(retry.waitForExistence(timeout: 5))
-        if !retry.isHittable { app.swipeUp() }
+        reveal(retry, in: app)
         retry.tap()
         XCTAssertTrue(app.staticTexts["第1問 / 1問"].waitForExistence(timeout: 5))
+    }
+
+    private func reveal(_ element: XCUIElement, in app: XCUIApplication,
+                        file: StaticString = #filePath, line: UInt = #line) {
+        for _ in 0..<4 {
+            if element.waitForExistence(timeout: 5), element.isHittable { return }
+            app.swipeUp()
+        }
+        XCTAssertTrue(element.waitForExistence(timeout: 10) && element.isHittable,
+                      "Expected action to be visible and tappable after scrolling",
+                      file: file, line: line)
     }
 }
