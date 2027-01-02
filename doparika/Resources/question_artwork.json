@@ -828,6 +828,14 @@
     "accessibilityDescription": "肝臓と腎臓の標本模型を並べた比較図。"
   },
   {
+    "id": "01704",
+    "accessibilityDescription": "海底に伸びるアマモの葉"
+  },
+  {
+    "id": "01705",
+    "accessibilityDescription": "浅い海を泳ぐ魚とアマモ"
+  },
+  {
     "id": "01706",
     "accessibilityDescription": "水面近くの海草の葉に光が当たる光景。"
   },
@@ -852,8 +860,16 @@
     "accessibilityDescription": "小魚の群れとその近くを泳ぐ大型魚"
   },
   {
+    "id": "01712",
+    "accessibilityDescription": "藻類、巻貝、タコがいる磯の海"
+  },
+  {
     "id": "01713",
     "accessibilityDescription": "海中を泳ぐ魚と周囲のさまざまな小さな生き物。"
+  },
+  {
+    "id": "01714",
+    "accessibilityDescription": "大小の魚と海中の小さな生物"
   },
   {
     "id": "01715",
@@ -868,8 +884,24 @@
     "accessibilityDescription": "魚の表面を近くで観察する様子。"
   },
   {
+    "id": "01718",
+    "accessibilityDescription": "日差しが入る浅い海と海藻"
+  },
+  {
+    "id": "01719",
+    "accessibilityDescription": "暗い深海の熱水噴出孔と周囲の生物"
+  },
+  {
+    "id": "01720",
+    "accessibilityDescription": "岩の間にいるウニ"
+  },
+  {
     "id": "01721",
     "accessibilityDescription": "海中を泳ぐイルカの親子。"
+  },
+  {
+    "id": "01722",
+    "accessibilityDescription": "同じ種類の魚の成魚と稚魚"
   },
   {
     "id": "01723",
@@ -884,12 +916,76 @@
     "accessibilityDescription": "海中を泳ぐイルカと魚"
   },
   {
+    "id": "01726",
+    "accessibilityDescription": "海底の起伏を示した立体地形模型"
+  },
+  {
+    "id": "01727",
+    "accessibilityDescription": "海底の山地と深い谷を含む模型"
+  },
+  {
+    "id": "01728",
+    "accessibilityDescription": "陸地から深海へ続く海底の地形模型"
+  },
+  {
+    "id": "01729",
+    "accessibilityDescription": "海岸と沖合の海底の立体模型"
+  },
+  {
+    "id": "01730",
+    "accessibilityDescription": "岩石標本が二つ並ぶ様子"
+  },
+  {
+    "id": "01731",
+    "accessibilityDescription": "堆積岩の二つの標本"
+  },
+  {
+    "id": "01732",
+    "accessibilityDescription": "海岸沿いの段状の地形"
+  },
+  {
+    "id": "01733",
+    "accessibilityDescription": "陸地の間に入り込んだ海"
+  },
+  {
+    "id": "01734",
+    "accessibilityDescription": "海辺の港と防波堤"
+  },
+  {
     "id": "01735",
     "accessibilityDescription": "海面に細かな波が重なる海"
   },
   {
     "id": "01738",
     "accessibilityDescription": "晴れた昼の海岸と砂浜"
+  },
+  {
+    "id": "01739",
+    "accessibilityDescription": "夜の海岸と静かな海面"
+  },
+  {
+    "id": "01740",
+    "accessibilityDescription": "日中の広い海面"
+  },
+  {
+    "id": "01741",
+    "accessibilityDescription": "海の上に広がる霧"
+  },
+  {
+    "id": "01743",
+    "accessibilityDescription": "岩場の海岸を観察する様子"
+  },
+  {
+    "id": "01744",
+    "accessibilityDescription": "海岸の観察ノートと海"
+  },
+  {
+    "id": "01745",
+    "accessibilityDescription": "海辺に置かれた観察用の道具"
+  },
+  {
+    "id": "01746",
+    "accessibilityDescription": "船に設置された魚群探知機"
   },
   {
     "id": "01747",
@@ -908,8 +1004,16 @@
     "accessibilityDescription": "海中で静かに浮かぶ探査機"
   },
   {
+    "id": "01751",
+    "accessibilityDescription": "深海を進む有人潜水艇"
+  },
+  {
     "id": "01752",
     "accessibilityDescription": "潜水艇の丸い観察窓"
+  },
+  {
+    "id": "01753",
+    "accessibilityDescription": "潜水艇の丸い観測窓"
   },
   {
     "id": "01757",
