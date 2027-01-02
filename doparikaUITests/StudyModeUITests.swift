@@ -37,4 +37,92 @@ final class StudyModeUITests: XCTestCase {
         exit.tap()
         XCTAssertTrue(app.buttons["drill-physics"].waitForExistence(timeout: 5))
     }
+
+    func testQuestionArtworkInNormalQuizAndPlainQuestionFallback() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "0",
+                               "-debugQuestionIDs", "00009,00001",
+                               "-settings.bgm", "NO", "-settings.sfx", "NO",
+                               "-settings.effects", "NO", "-settings.haptics", "NO"]
+        app.launch()
+        let start = app.buttons["スタート"]
+        XCTAssertTrue(start.waitForExistence(timeout: 10))
+        if !start.isHittable { app.swipeUp() }
+        start.tap()
+        let art = app.buttons["question-art-00009"]
+        XCTAssertTrue(art.waitForExistence(timeout: 5))
+        if !art.isHittable { app.swipeUp() }
+        art.tap()
+        XCTAssertTrue(app.buttons["閉じる"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["2倍に拡大"].exists)
+        app.buttons["2倍に拡大"].tap()
+        XCTAssertTrue(app.buttons["全体を表示"].exists)
+        app.buttons["閉じる"].tap()
+        let next = app.buttons["次の問題へ"]
+        if !next.exists {
+            let choice = app.buttons.matching(NSPredicate(format: "label CONTAINS 'A'")).firstMatch
+            if choice.exists && choice.isEnabled {
+                if !choice.isHittable { app.swipeUp() }
+                choice.tap()
+            }
+        }
+        XCTAssertTrue(next.waitForExistence(timeout: 18))
+        if !next.isHittable { app.swipeUp() }
+        next.tap()
+        XCTAssertTrue(app.staticTexts["question-00001"].waitForExistence(timeout: 5))
+        XCTAssertFalse(art.exists)
+    }
+
+    func testDrillArtworkAndRetry() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "0",
+                               "-debugStudyQuestionIDs", "00008"]
+        app.launch()
+        openStudy(app, button: "drill-physics")
+        let art = app.buttons["question-art-00008"]
+        XCTAssertTrue(art.waitForExistence(timeout: 5))
+        let wrong = app.buttons["study-choice-A"]
+        if !wrong.isHittable { app.swipeUp() }
+        wrong.tap()
+        finishToRetry(app)
+        XCTAssertTrue(art.waitForExistence(timeout: 5))
+    }
+
+    func testMockArtworkAndRetry() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-debugNoAds", "YES", "-debugXP", "0",
+                               "-debugStudyQuestionIDs", "00009"]
+        app.launch()
+        openStudy(app, button: "mock-start")
+        let art = app.buttons["question-art-00009"]
+        XCTAssertTrue(art.waitForExistence(timeout: 5))
+        let wrong = app.buttons["study-choice-B"]
+        if !wrong.isHittable { app.swipeUp() }
+        wrong.tap()
+        finishToRetry(app)
+        XCTAssertTrue(art.waitForExistence(timeout: 5))
+    }
+
+    private func openStudy(_ app: XCUIApplication, button: String) {
+        let study = app.buttons["study-mode"]
+        XCTAssertTrue(study.waitForExistence(timeout: 10))
+        if !study.isHittable { app.swipeUp() }
+        study.tap()
+        let mode = app.buttons[button]
+        XCTAssertTrue(mode.waitForExistence(timeout: 5))
+        if !mode.isHittable { app.swipeUp() }
+        mode.tap()
+    }
+
+    private func finishToRetry(_ app: XCUIApplication) {
+        let result = app.buttons["結果を見る"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        if !result.isHittable { app.swipeUp() }
+        result.tap()
+        let retry = app.buttons["study-retry"]
+        XCTAssertTrue(retry.waitForExistence(timeout: 5))
+        if !retry.isHittable { app.swipeUp() }
+        retry.tap()
+        XCTAssertTrue(app.staticTexts["第1問 / 1問"].waitForExistence(timeout: 5))
+    }
 }
