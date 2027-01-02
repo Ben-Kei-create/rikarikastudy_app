@@ -1,0 +1,48 @@
+name: Study and iPad validation
+on:
+  push:
+    branches: ['dot/study-and-ipad']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tools -p 'test_practice.py' -v
+  ios:
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [iPhone, iPad]
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select compatible simulator
+        id: simulator
+        env:
+          DEVICE: ${{ matrix.device }}
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available -j > /tmp/devices.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          devices = json.load(open('/tmp/devices.json'))['devices']
+          for runtime in sorted(devices, reverse=True):
+              if '.iOS-' not in runtime:
+                  continue
+              for device in devices[runtime]:
+                  if device.get('isAvailable', True) and os.environ['DEVICE'] in device['name']:
+                      print('id=' + device['udid'])
+                      raise SystemExit(0)
+          raise SystemExit('No compatible simulator')
+          PY
+      - name: Run study logic and entry flow
+        run: |
+          xcodebuild -project doparika.xcodeproj -scheme doparika -configuration Debug \
+            -destination 'platform=iOS Simulator,id=${{ steps.simulator.outputs.id }}' \
+            -only-testing:doparikaTests/StudySessionTests \
+            -only-testing:doparikaUITests/StudyModeUITests \
+            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO test

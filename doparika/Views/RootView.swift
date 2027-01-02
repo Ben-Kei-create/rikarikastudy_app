@@ -1,7 +1,7 @@
 import SwiftUI
 import SwiftData
 
-enum Route: Hashable { case quiz(Stage), collection }
+enum Route: Hashable { case quiz(Stage), collection, study }
 
 struct RootView: View {
     @Environment(\.modelContext) private var context
@@ -17,6 +17,7 @@ struct RootView: View {
                             switch route {
                             case .quiz(let stage): QuizView(model: model, stage: stage, path: $path)
                             case .collection: CollectionView(model: model)
+                            case .study: StudyModeView(questions: model.repository.questions)
                             }
                         }
                 }

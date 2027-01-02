@@ -1,6 +1,7 @@
 import XCTest
+import UIKit
 
-/// The app is portrait-only: rotating the device must not change the layout.
+/// The iPhone stays portrait; iPad uses a responsive landscape layout.
 final class PortraitLockUITests: XCTestCase {
     override func setUp() { continueAfterFailure = false }
 
@@ -22,7 +23,11 @@ final class PortraitLockUITests: XCTestCase {
         XCUIDevice.shared.orientation = .landscapeLeft
         sleep(1)
         let w = app.windows.firstMatch.frame
-        XCTAssertGreaterThan(w.height, w.width, "app must stay portrait, got \(w)")
+        if UIDevice.current.userInterfaceIdiom == .pad {
+            XCTAssertGreaterThan(w.width, w.height, "iPad must rotate, got \(w)")
+        } else {
+            XCTAssertGreaterThan(w.height, w.width, "iPhone must stay portrait, got \(w)")
+        }
         attach(app, "after-rotate-attempt")
         let choiceA = app.buttons.matching(NSPredicate(format: "label CONTAINS 'A'")).firstMatch
         XCTAssertTrue(choiceA.waitForExistence(timeout: 3))
