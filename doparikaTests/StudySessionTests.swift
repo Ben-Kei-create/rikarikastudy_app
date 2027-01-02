@@ -38,6 +38,35 @@ final class StudySessionTests: XCTestCase {
         XCTAssertEqual(s.correctCount, 1)
         XCTAssertEqual(s.review.count, 19)
     }
+    func testRetryKeepsOnlyMissedQuestionsAndNarrowsAfterEachPass() {
+        let start = Date(timeIntervalSince1970: 1)
+        var mock = StudySession(kind: .mock, bank: bank(), now: start)
+        XCTAssertNil(mock.retry())
+        mock.answer("a", at: start)
+        mock.next(at: start)
+        mock.answer("b", at: start)
+        mock.expire(at: start.addingTimeInterval(900))
+        let expected = Set(mock.review.map(\.id))
+        guard var retry = mock.retry() else { return XCTFail("Retry missing") }
+        XCTAssertEqual(retry.kind, .retry)
+        XCTAssertNil(retry.deadline)
+        XCTAssertEqual(Set(retry.questions.map(\.id)), expected)
+        XCTAssertEqual(retry.questions.count, 19)
+        XCTAssertTrue(retry.answers.isEmpty)
+        let missed = retry.questions[0].id
+        for i in retry.questions.indices {
+            retry.answer(i == 0 ? "b" : "a")
+            retry.next()
+        }
+        XCTAssertTrue(retry.finished)
+        guard var final = retry.retry() else { return XCTFail("Retry missing") }
+        XCTAssertEqual(final.questions.map(\.id), [missed])
+        final.answer("a")
+        final.next()
+        XCTAssertTrue(final.finished)
+        XCTAssertNil(final.retry())
+    }
+
     func testEmptyAndDuplicateBanks() {
         XCTAssertTrue(StudySession(kind: .mock, bank: []).finished)
         let q = bank()[0]
