@@ -22,5 +22,37 @@
   {
     "id": "00024",
     "accessibilityDescription": "糸でつるされた振り子。おもりは最も低い位置にあり、左右に弧を描く軌跡がある。"
+  },
+  {
+    "id": "00150",
+    "accessibilityDescription": "青いリトマス試験紙とスポイトを使う前の様子。"
+  },
+  {
+    "id": "00163",
+    "accessibilityDescription": "支柱からつるされたばねと、おもり。"
+  },
+  {
+    "id": "00165",
+    "accessibilityDescription": "棒磁石と、銅線を巻いたコイル。"
+  },
+  {
+    "id": "00170",
+    "accessibilityDescription": "耐熱板の上で白く光る細い金属片。"
+  },
+  {
+    "id": "00173",
+    "accessibilityDescription": "滑車を通したロープと、つり下がった荷物。"
+  },
+  {
+    "id": "00182",
+    "accessibilityDescription": "水に入れる白い食塩の結晶と、ガラス容器。"
+  },
+  {
+    "id": "00190",
+    "accessibilityDescription": "直方体、電子てんびんと水の入った容器。"
+  },
+  {
+    "id": "00202",
+    "accessibilityDescription": "表面に赤茶色の変化が見られる鉄のくぎ。"
   }
 ]
