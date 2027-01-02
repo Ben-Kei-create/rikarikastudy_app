@@ -351,7 +351,7 @@ private struct QuizContent: View {
     /// Room kept for the answer/explanation. Questions with a figure get less, so the figure and both
     /// choices fit above it without scrolling on a normal phone.
     private func feedbackHeight(_ engine: QuizEngine, screen: CGFloat) -> CGFloat {
-        let hasFigure = engine.current.figure != nil
+        let hasFigure = QuestionMediaView.hasMedia(engine.current)
         let share: CGFloat = typeSize.isAccessibilitySize ? 0.3 : (hasFigure ? 0.29 : 0.42)
         return min(hasFigure ? 230 : 300, screen * share)
     }
@@ -392,7 +392,7 @@ private struct QuizContent: View {
                 .foregroundStyle(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("question-\(engine.current.id)")
-            if let figure = engine.current.figure { FigureView(figure: figure) }
+            QuestionMediaView(question: engine.current, timed: true)
         }
     }
 
