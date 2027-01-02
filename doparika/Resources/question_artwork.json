@@ -28,6 +28,10 @@
     "accessibilityDescription": "平らな台に置いた四角いおもり"
   },
   {
+    "id": "00013",
+    "accessibilityDescription": "銀色の金属片が二つ並んでいる"
+  },
+  {
     "id": "00015",
     "accessibilityDescription": "小腸の内壁の拡大図。指のような細かな突起が並んでいる。"
   },
@@ -52,12 +56,32 @@
     "accessibilityDescription": "ユリの花の中心に並ぶおしべとめしべ。"
   },
   {
+    "id": "00035",
+    "accessibilityDescription": "根・茎・葉が見える植物"
+  },
+  {
+    "id": "00036",
+    "accessibilityDescription": "銅線を巻いたコイルを電池につないだ装置"
+  },
+  {
+    "id": "00038",
+    "accessibilityDescription": "天気図に描かれた曲線"
+  },
+  {
     "id": "00040",
     "accessibilityDescription": "周期的に山と谷を繰り返す波。"
   },
   {
     "id": "00041",
     "accessibilityDescription": "透明な液体と白い沈殿が入ったビーカー。"
+  },
+  {
+    "id": "00043",
+    "accessibilityDescription": "ツツジの花とマツの枝"
+  },
+  {
+    "id": "00044",
+    "accessibilityDescription": "荷物を載せた台車を押す人物"
   },
   {
     "id": "00046",
@@ -72,6 +96,14 @@
     "accessibilityDescription": "透明な容器に入った水と氷"
   },
   {
+    "id": "00050",
+    "accessibilityDescription": "冷たいグラスの外側にできた水滴"
+  },
+  {
+    "id": "00059",
+    "accessibilityDescription": "熱そうな鍋の近くで手を引く人物"
+  },
+  {
     "id": "00060",
     "accessibilityDescription": "雪の上に置いた靴と幅広いスノーシュー"
   },
@@ -84,8 +116,16 @@
     "accessibilityDescription": "地表の下に岩盤と断層がある断面"
   },
   {
+    "id": "00064",
+    "accessibilityDescription": "スピーカーの前にある音の観察機材"
+  },
+  {
     "id": "00066",
     "accessibilityDescription": "岩石に残った貝の形の跡"
+  },
+  {
+    "id": "00067",
+    "accessibilityDescription": "景色を見る人の目"
   },
   {
     "id": "00068",
@@ -96,12 +136,64 @@
     "accessibilityDescription": "葉の表面にある小さな開口部"
   },
   {
+    "id": "00072",
+    "accessibilityDescription": "平らな床の上の箱を横から押す人物"
+  },
+  {
+    "id": "00073",
+    "accessibilityDescription": "白い食塩の粒の拡大"
+  },
+  {
+    "id": "00075",
+    "accessibilityDescription": "顕微鏡で見るゾウリムシとサクラの花"
+  },
+  {
+    "id": "00076",
+    "accessibilityDescription": "実験台に置いた二本の音さ"
+  },
+  {
     "id": "00079",
     "accessibilityDescription": "シダの葉とマツの枝"
   },
   {
+    "id": "00083",
+    "accessibilityDescription": "葉と花が付いた緑の植物"
+  },
+  {
+    "id": "00085",
+    "accessibilityDescription": "加熱した液体を冷やして別の容器に受ける実験器具"
+  },
+  {
+    "id": "00090",
+    "accessibilityDescription": "川の水が流れる岸辺と岩石"
+  },
+  {
+    "id": "00091",
+    "accessibilityDescription": "エンドウのさやと色や形が異なる種子"
+  },
+  {
     "id": "00093",
     "accessibilityDescription": "黒い粒状物質を含む液体から気泡が出るフラスコ。"
+  },
+  {
+    "id": "00095",
+    "accessibilityDescription": "親鳥と同じような羽の模様を持つひな"
+  },
+  {
+    "id": "00096",
+    "accessibilityDescription": "高い棚の上に静かに置かれた箱"
+  },
+  {
+    "id": "00098",
+    "accessibilityDescription": "地震計の記録に見える細かな揺れと大きな揺れ"
+  },
+  {
+    "id": "00110",
+    "accessibilityDescription": "小石と砂と細かい灰状の粒"
+  },
+  {
+    "id": "00111",
+    "accessibilityDescription": "机に置かれた顕微鏡"
   },
   {
     "id": "00128",
@@ -300,7 +392,35 @@
     "accessibilityDescription": "海中を泳ぐイルカと魚"
   },
   {
+    "id": "01735",
+    "accessibilityDescription": "海面に細かな波が重なる海"
+  },
+  {
+    "id": "01738",
+    "accessibilityDescription": "晴れた昼の海岸と砂浜"
+  },
+  {
+    "id": "01747",
+    "accessibilityDescription": "透明な防水ケースに入った海中カメラ"
+  },
+  {
+    "id": "01748",
+    "accessibilityDescription": "水面の近くを泳ぐ魚を岸から眺めた様子"
+  },
+  {
     "id": "01749",
     "accessibilityDescription": "穏やかな海面に映る雲"
+  },
+  {
+    "id": "01750",
+    "accessibilityDescription": "海中で静かに浮かぶ探査機"
+  },
+  {
+    "id": "01752",
+    "accessibilityDescription": "潜水艇の丸い観察窓"
+  },
+  {
+    "id": "01757",
+    "accessibilityDescription": "海水を集めた塩田に見える白い結晶"
   }
 ]
