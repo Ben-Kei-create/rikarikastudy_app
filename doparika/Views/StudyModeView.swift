@@ -2,7 +2,6 @@ import SwiftUI
 
 struct StudyModeView: View {
     let questions: [Question]
-    @Environment(\.dismiss) private var dismiss
     @Environment(\.scenePhase) private var scenePhase
     @State private var session: StudySession?
     @State private var now = Date.now
@@ -22,6 +21,9 @@ struct StudyModeView: View {
                 .frame(maxWidth: .infinity)
             }
             .scrollBounceBehavior(.basedOnSize)
+            .allowsHitTesting(!confirmExit)
+            .accessibilityHidden(confirmExit)
+            if confirmExit { exitConfirmation }
         }
         .navigationTitle(session?.kind.title ?? "分野別特訓・模試")
         .navigationBarTitleDisplayMode(.inline)
@@ -30,13 +32,10 @@ struct StudyModeView: View {
             if session?.finished == false {
                 ToolbarItem(placement: .topBarLeading) {
                     Button("中断") { confirmExit = true }
+                        .disabled(confirmExit)
                 }
             }
         }
-        .confirmationDialog("この練習を終了しますか？", isPresented: $confirmExit, titleVisibility: .visible) {
-            Button("終了", role: .destructive) { session = nil }
-            Button("続ける", role: .cancel) {}
-        } message: { Text("今回の結果は保存されません。通常プレイのXP・学習記録は変わりません。") }
         .task(id: session?.deadline) {
             guard session?.deadline != nil else { return }
             while !Task.isCancelled {
@@ -46,6 +45,40 @@ struct StudyModeView: View {
             }
         }
         .onChange(of: scenePhase) { _, phase in if phase == .active { refreshClock() } }
+        .onChange(of: session?.finished) { _, finished in
+            if finished == true { confirmExit = false }
+        }
+    }
+
+    private var exitConfirmation: some View {
+        ZStack {
+            Color.black.opacity(0.72).ignoresSafeArea()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    Text("この練習を終了しますか？").font(.mplus(.title2, .black))
+                    Text("今回の結果は保存されません。通常プレイのXP・学習記録は変わりません。")
+                        .font(.mplus(.body))
+                    Button("続ける") { confirmExit = false }
+                        .buttonStyle(PrimaryButtonStyle())
+                        .accessibilityIdentifier("study-resume")
+                    Button("終了") {
+                        confirmExit = false
+                        session = nil
+                    }
+                    .buttonStyle(PrimaryButtonStyle(tint: Theme.parchmentDark))
+                    .accessibilityIdentifier("study-exit")
+                }
+                .parchmentPanel(opacity: 1)
+                .foregroundStyle(Theme.ink)
+                .padding(20)
+                .frame(maxWidth: 460)
+                .frame(maxWidth: .infinity)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .defaultScrollAnchor(.center)
+            .accessibilityAddTraits(.isModal)
+        }
+        .accessibilityIdentifier("study-exit-confirmation")
     }
 
     private func refreshClock() {

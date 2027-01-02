@@ -27,8 +27,14 @@ final class StudyModeUITests: XCTestCase {
         }
         // The practice screen shows a protected navigation action, not an accidental dismissal.
         app.buttons["中断"].tap()
-        XCTAssertTrue(app.buttons["続ける"].waitForExistence(timeout: 4))
-        app.buttons["続ける"].tap()
-        XCTAssertTrue(app.staticTexts["第1問 / 10問"].exists)
+        let resume = app.buttons["study-resume"]
+        XCTAssertTrue(resume.waitForExistence(timeout: 10))
+        resume.tap()
+        XCTAssertTrue(app.staticTexts["第1問 / 10問"].waitForExistence(timeout: 5))
+        app.buttons["中断"].tap()
+        let exit = app.buttons["study-exit"]
+        XCTAssertTrue(exit.waitForExistence(timeout: 10))
+        exit.tap()
+        XCTAssertTrue(app.buttons["drill-physics"].waitForExistence(timeout: 5))
     }
 }
