@@ -4,6 +4,14 @@
     "accessibilityDescription": "火山の断面。山の地下に、赤く光る溶けた岩石が描かれている。"
   },
   {
+    "id": "00004",
+    "accessibilityDescription": "自転車で走る人物"
+  },
+  {
+    "id": "00005",
+    "accessibilityDescription": "ろうととろ紙、液体を受けるビーカー"
+  },
+  {
     "id": "00007",
     "accessibilityDescription": "丸いエンドウの種子と、しわのあるエンドウの種子が並んでいる。"
   },
@@ -16,8 +24,24 @@
     "accessibilityDescription": "ふたの閉じた透明な容器に、液体と気泡が見える。"
   },
   {
+    "id": "00012",
+    "accessibilityDescription": "平らな台に置いた四角いおもり"
+  },
+  {
     "id": "00015",
     "accessibilityDescription": "小腸の内壁の拡大図。指のような細かな突起が並んでいる。"
+  },
+  {
+    "id": "00017",
+    "accessibilityDescription": "白くにごった試験管の液体"
+  },
+  {
+    "id": "00018",
+    "accessibilityDescription": "火山の斜面を流れる赤い溶けた岩石"
+  },
+  {
+    "id": "00020",
+    "accessibilityDescription": "おもりを上に持ち上げる作業"
   },
   {
     "id": "00024",
@@ -44,8 +68,36 @@
     "accessibilityDescription": "スピーカーと空気中へ広がる音の波のイメージ。"
   },
   {
+    "id": "00049",
+    "accessibilityDescription": "透明な容器に入った水と氷"
+  },
+  {
+    "id": "00060",
+    "accessibilityDescription": "雪の上に置いた靴と幅広いスノーシュー"
+  },
+  {
     "id": "00061",
     "accessibilityDescription": "青い水溶液に二本の電極を入れた実験装置。"
+  },
+  {
+    "id": "00062",
+    "accessibilityDescription": "地表の下に岩盤と断層がある断面"
+  },
+  {
+    "id": "00066",
+    "accessibilityDescription": "岩石に残った貝の形の跡"
+  },
+  {
+    "id": "00068",
+    "accessibilityDescription": "作業台に設置した滑車とおもり"
+  },
+  {
+    "id": "00071",
+    "accessibilityDescription": "葉の表面にある小さな開口部"
+  },
+  {
+    "id": "00079",
+    "accessibilityDescription": "シダの葉とマツの枝"
   },
   {
     "id": "00093",
@@ -206,5 +258,49 @@
   {
     "id": "01118",
     "accessibilityDescription": "地球の上を飛ぶ国際宇宙ステーション"
+  },
+  {
+    "id": "01686",
+    "accessibilityDescription": "海中を泳ぐマグロ"
+  },
+  {
+    "id": "01687",
+    "accessibilityDescription": "海中を泳ぐイルカと小さな子ども"
+  },
+  {
+    "id": "01688",
+    "accessibilityDescription": "岩場にいるタコとイカ"
+  },
+  {
+    "id": "01689",
+    "accessibilityDescription": "海底にいるカニとエビ"
+  },
+  {
+    "id": "01691",
+    "accessibilityDescription": "アサリとホタテの殻"
+  },
+  {
+    "id": "01692",
+    "accessibilityDescription": "海中を泳ぐサメとエイ"
+  },
+  {
+    "id": "01693",
+    "accessibilityDescription": "岩礁のウニとヒトデ"
+  },
+  {
+    "id": "01695",
+    "accessibilityDescription": "海中で揺れるワカメとコンブ"
+  },
+  {
+    "id": "01723",
+    "accessibilityDescription": "同じ種類で模様が異なる貝殻"
+  },
+  {
+    "id": "01725",
+    "accessibilityDescription": "海中を泳ぐイルカと魚"
+  },
+  {
+    "id": "01749",
+    "accessibilityDescription": "穏やかな海面に映る雲"
   }
 ]
