@@ -76,9 +76,7 @@ struct StudyModeView: View {
             }
             .scrollBounceBehavior(.basedOnSize)
             .defaultScrollAnchor(.center)
-            .accessibilityAddTraits(.isModal)
         }
-        .accessibilityIdentifier("study-exit-confirmation")
     }
 
     private func refreshClock() {
