@@ -216,6 +216,10 @@
     "accessibilityDescription": "小型の電動モーターと磁石、コイルの教材。"
   },
   {
+    "id": "00108",
+    "accessibilityDescription": "一本の綱の両端をそれぞれ持っている手。"
+  },
+  {
     "id": "00110",
     "accessibilityDescription": "小石と砂と細かい灰状の粒"
   },
@@ -224,12 +228,96 @@
     "accessibilityDescription": "机に置かれた顕微鏡"
   },
   {
+    "id": "00112",
+    "accessibilityDescription": "音叉と木製の共鳴箱が理科室の机に置かれている。"
+  },
+  {
+    "id": "00114",
+    "accessibilityDescription": "すじ状の薄い雲と、空を広く覆う灰色の雲。"
+  },
+  {
+    "id": "00115",
+    "accessibilityDescription": "肝臓、胃、すい臓などの位置が見える消化器の模型。"
+  },
+  {
+    "id": "00116",
+    "accessibilityDescription": "おもりを引き上げる小型の滑車を備えた実験台。"
+  },
+  {
+    "id": "00118",
+    "accessibilityDescription": "数種類の岩石が水平な層をなしている地層断面。"
+  },
+  {
+    "id": "00122",
+    "accessibilityDescription": "きめの細かい暗色の岩石と砂粒の見える岩石。"
+  },
+  {
+    "id": "00126",
+    "accessibilityDescription": "青い海王星と赤茶色の火星の比較図。"
+  },
+  {
     "id": "00128",
     "accessibilityDescription": "水平な床を木箱を持って歩く人。"
   },
   {
+    "id": "00130",
+    "accessibilityDescription": "細胞の内部構造を立体的に表した模式図。"
+  },
+  {
+    "id": "00131",
+    "accessibilityDescription": "山を望む観測所で使う気圧計。"
+  },
+  {
+    "id": "00133",
+    "accessibilityDescription": "水をためた透明な水槽の中にある深さの異なる二つの小さな球。"
+  },
+  {
+    "id": "00135",
+    "accessibilityDescription": "ローラースケートを履いた二人が向かい合っている。"
+  },
+  {
+    "id": "00136",
+    "accessibilityDescription": "空気を入れた透明な容器と鉄の金属片。"
+  },
+  {
+    "id": "00137",
+    "accessibilityDescription": "ガラスのベルジャー内の小型ベルと真空ポンプ。"
+  },
+  {
+    "id": "00139",
+    "accessibilityDescription": "接触する面の広さが違う二つの木製ブロック。"
+  },
+  {
+    "id": "00142",
+    "accessibilityDescription": "青緑色の塩化銅の結晶と白い砂糖の粒。"
+  },
+  {
+    "id": "00143",
+    "accessibilityDescription": "水平な台の上の物体とばねばかり。"
+  },
+  {
+    "id": "00144",
+    "accessibilityDescription": "二つのガラス皿に盛られた白い結晶の粉末。"
+  },
+  {
+    "id": "00148",
+    "accessibilityDescription": "レモンと、泡立った石けん水の入った容器。"
+  },
+  {
     "id": "00150",
     "accessibilityDescription": "青いリトマス試験紙とスポイトを使う前の様子。"
+  },
+  {
+    "id": "00153",
+    "accessibilityDescription": "水面にできた穏やかな波。"
+  },
+  {
+    "id": "00155",
+    "accessibilityDescription": "ボールのそばにあるサッカー選手の足。"
+  },
+  {
+    "id": "00159",
+    "accessibilityDescription": "手で押したスポンジと、机の上の小さな台車。"
   },
   {
     "id": "00163",
@@ -240,12 +328,20 @@
     "accessibilityDescription": "棒磁石と、銅線を巻いたコイル。"
   },
   {
+    "id": "00168",
+    "accessibilityDescription": "青緑色の水溶液が入った透明ビーカー。"
+  },
+  {
     "id": "00170",
     "accessibilityDescription": "耐熱板の上で白く光る細い金属片。"
   },
   {
     "id": "00173",
     "accessibilityDescription": "滑車を通したロープと、つり下がった荷物。"
+  },
+  {
+    "id": "00176",
+    "accessibilityDescription": "透明な水と、気体の入った集気びん。"
   },
   {
     "id": "00182",
