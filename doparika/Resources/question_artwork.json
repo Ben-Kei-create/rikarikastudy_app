@@ -88,6 +88,38 @@
     "accessibilityDescription": "表面に赤茶色の変化が見られる鉄のくぎ。"
   },
   {
+    "id": "00957",
+    "accessibilityDescription": "太陽の表面に見える暗い小さな斑点"
+  },
+  {
+    "id": "00958",
+    "accessibilityDescription": "粒状の模様が広がる太陽の表面"
+  },
+  {
+    "id": "00968",
+    "accessibilityDescription": "夜空を横切る細い光の筋"
+  },
+  {
+    "id": "00969",
+    "accessibilityDescription": "大小のクレーターがある月の地表"
+  },
+  {
+    "id": "00971",
+    "accessibilityDescription": "異なる形に見える月"
+  },
+  {
+    "id": "00976",
+    "accessibilityDescription": "夜空の星が残した弧状の光跡"
+  },
+  {
+    "id": "00984",
+    "accessibilityDescription": "青白い星と赤い星"
+  },
+  {
+    "id": "00986",
+    "accessibilityDescription": "宇宙空間を進む細い光の筋"
+  },
+  {
     "id": "00995",
     "accessibilityDescription": "蒸発皿に海水を入れて加熱する装置。"
   },
@@ -130,5 +162,49 @@
   {
     "id": "01065",
     "accessibilityDescription": "木星の表面の帯状模様と大きな渦。"
+  },
+  {
+    "id": "01074",
+    "accessibilityDescription": "皆既日食で見える太陽の淡い外側の光"
+  },
+  {
+    "id": "01075",
+    "accessibilityDescription": "太陽の縁からのびる赤いアーチ"
+  },
+  {
+    "id": "01076",
+    "accessibilityDescription": "太陽の近くに設置された天体望遠鏡"
+  },
+  {
+    "id": "01078",
+    "accessibilityDescription": "明るい部分と暗い部分が見える月の表面"
+  },
+  {
+    "id": "01084",
+    "accessibilityDescription": "地球と月"
+  },
+  {
+    "id": "01087",
+    "accessibilityDescription": "太陽の光が月に隠れた日食"
+  },
+  {
+    "id": "01088",
+    "accessibilityDescription": "月の周囲に細い光の輪が見える日食"
+  },
+  {
+    "id": "01106",
+    "accessibilityDescription": "明るさが異なる複数の星"
+  },
+  {
+    "id": "01109",
+    "accessibilityDescription": "宇宙から見た地球"
+  },
+  {
+    "id": "01117",
+    "accessibilityDescription": "星空を観察する天体望遠鏡"
+  },
+  {
+    "id": "01118",
+    "accessibilityDescription": "地球の上を飛ぶ国際宇宙ステーション"
   }
 ]
