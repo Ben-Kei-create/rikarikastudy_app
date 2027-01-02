@@ -1,4 +1,5 @@
 import XCTest
+import UIKit
 @testable import doparika
 
 final class StudySessionTests: XCTestCase {
@@ -65,6 +66,21 @@ final class StudySessionTests: XCTestCase {
         final.next()
         XCTAssertTrue(final.finished)
         XCTAssertNil(final.retry())
+    }
+
+    func testCuratedQuestionArtworkAssetsAndFallback() {
+        let ids = ["00002", "00007", "00008", "00009", "00015", "00024"]
+        for id in ids {
+            guard let artwork = QuestionArtwork.forQuestion(id) else {
+                XCTFail("Missing artwork metadata: \(id)")
+                continue
+            }
+            XCTAssertEqual(artwork.assetName, "question_\(id)")
+            XCTAssertFalse(artwork.accessibilityDescription.isEmpty)
+            XCTAssertNotNil(UIImage(named: artwork.assetName), "Missing bundled artwork: \(id)")
+        }
+        XCTAssertNil(QuestionArtwork.forQuestion("99999"))
+        XCTAssertFalse(QuestionMediaView.hasMedia(bank()[0]))
     }
 
     func testEmptyAndDuplicateBanks() {
