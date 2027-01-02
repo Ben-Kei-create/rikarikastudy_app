@@ -264,6 +264,22 @@
     "accessibilityDescription": "宇宙空間を進む細い光の筋"
   },
   {
+    "id": "00991",
+    "accessibilityDescription": "海辺で採取した透明な海水の試料"
+  },
+  {
+    "id": "00992",
+    "accessibilityDescription": "海水を採取したビーカーと塩分測定器"
+  },
+  {
+    "id": "00993",
+    "accessibilityDescription": "透明な液体が入った二つの水槽"
+  },
+  {
+    "id": "00994",
+    "accessibilityDescription": "冷たい環境に置かれた二つの液体試料"
+  },
+  {
     "id": "00995",
     "accessibilityDescription": "蒸発皿に海水を入れて加熱する装置。"
   },
@@ -276,16 +292,40 @@
     "accessibilityDescription": "深さの異なる水中を進む二人の潜水者。"
   },
   {
+    "id": "00998",
+    "accessibilityDescription": "水槽の中に沈めた球状の物体"
+  },
+  {
     "id": "00999",
     "accessibilityDescription": "水の入った容器の中にある球。"
+  },
+  {
+    "id": "01000",
+    "accessibilityDescription": "水に物体を沈め、あふれた水を別容器で受ける装置"
+  },
+  {
+    "id": "01001",
+    "accessibilityDescription": "水槽の中の水中マイクと水面の外のスピーカー"
   },
   {
     "id": "01002",
     "accessibilityDescription": "水面の上から水中の魚を眺める様子。"
   },
   {
+    "id": "01003",
+    "accessibilityDescription": "海面から深い海へ続く青い水中の景色"
+  },
+  {
     "id": "01004",
     "accessibilityDescription": "研究用潜水船と内部のタンクの概略。"
+  },
+  {
+    "id": "01007",
+    "accessibilityDescription": "光の届きにくい海中を進む小型探査艇"
+  },
+  {
+    "id": "01008",
+    "accessibilityDescription": "海水の温度を測る観測装置"
   },
   {
     "id": "01012",
@@ -296,12 +336,44 @@
     "accessibilityDescription": "海上に広がる渦巻き状の雲。"
   },
   {
+    "id": "01018",
+    "accessibilityDescription": "日差しを受ける海岸と砂浜"
+  },
+  {
+    "id": "01020",
+    "accessibilityDescription": "暗い深海の岩場"
+  },
+  {
+    "id": "01021",
+    "accessibilityDescription": "顕微鏡で見られる小さなプランクトン"
+  },
+  {
+    "id": "01022",
+    "accessibilityDescription": "暗い海中で淡く光るクラゲ"
+  },
+  {
+    "id": "01023",
+    "accessibilityDescription": "深海の熱水噴出孔とまわりに生息する生物"
+  },
+  {
+    "id": "01024",
+    "accessibilityDescription": "暗い海を泳ぐ大型のイカ"
+  },
+  {
+    "id": "01025",
+    "accessibilityDescription": "暗い海中で青白く光る小型のイカ"
+  },
+  {
     "id": "01026",
     "accessibilityDescription": "クジラとイルカの全身。"
   },
   {
     "id": "01027",
     "accessibilityDescription": "水中を泳ぐ魚の側面。"
+  },
+  {
+    "id": "01028",
+    "accessibilityDescription": "色とりどりのサンゴと魚が暮らす海"
   },
   {
     "id": "01065",
@@ -368,6 +440,10 @@
     "accessibilityDescription": "海底にいるカニとエビ"
   },
   {
+    "id": "01690",
+    "accessibilityDescription": "岩に付いたフジツボと近くにいるエビ"
+  },
+  {
     "id": "01691",
     "accessibilityDescription": "アサリとホタテの殻"
   },
@@ -380,8 +456,28 @@
     "accessibilityDescription": "岩礁のウニとヒトデ"
   },
   {
+    "id": "01694",
+    "accessibilityDescription": "砂地から伸びるアマモの細長い葉"
+  },
+  {
     "id": "01695",
     "accessibilityDescription": "海中で揺れるワカメとコンブ"
+  },
+  {
+    "id": "01696",
+    "accessibilityDescription": "魚の側面とえらぶた"
+  },
+  {
+    "id": "01697",
+    "accessibilityDescription": "海面に浮上したクジラ"
+  },
+  {
+    "id": "01709",
+    "accessibilityDescription": "植物プランクトンと小さな甲殻類"
+  },
+  {
+    "id": "01711",
+    "accessibilityDescription": "小魚の群れとその近くを泳ぐ大型魚"
   },
   {
     "id": "01723",
