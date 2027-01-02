@@ -279,7 +279,7 @@ private struct QuizContent: View {
     private func quizBody(_ engine: QuizEngine) -> some View {
         GeometryReader { geo in
             // The content width is pinned to the screen: a long single line must wrap, never widen the layout.
-            let contentWidth = max(geo.size.width - 36, 100)
+            let contentWidth = min(max(geo.size.width - 36, 100), 760)
             VStack(spacing: 14) {
                 // One row normally; at large text sizes progress and timer stack so the time never wraps.
                 ViewThatFits(in: .horizontal) {
@@ -337,6 +337,7 @@ private struct QuizContent: View {
                         .id(engine.index)        // a new question always starts scrolled to its top
                     }
                 }
+                .frame(width: contentWidth)
                 // Fixed-height feedback area: the question panel stays put when an answer is revealed.
                 feedback(engine)
                     .frame(width: contentWidth, height: feedbackHeight(engine, screen: geo.size.height), alignment: .bottom)
@@ -350,7 +351,7 @@ private struct QuizContent: View {
     /// Room kept for the answer/explanation. Questions with a figure get less, so the figure and both
     /// choices fit above it without scrolling on a normal phone.
     private func feedbackHeight(_ engine: QuizEngine, screen: CGFloat) -> CGFloat {
-        let hasFigure = engine.current.figure != nil
+        let hasFigure = QuestionMediaView.hasMedia(engine.current)
         let share: CGFloat = typeSize.isAccessibilitySize ? 0.3 : (hasFigure ? 0.29 : 0.42)
         return min(hasFigure ? 230 : 300, screen * share)
     }
@@ -391,7 +392,7 @@ private struct QuizContent: View {
                 .foregroundStyle(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("question-\(engine.current.id)")
-            if let figure = engine.current.figure { FigureView(figure: figure) }
+            QuestionMediaView(question: engine.current, timed: true)
         }
     }
 

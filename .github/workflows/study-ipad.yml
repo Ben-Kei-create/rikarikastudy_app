@@ -1,0 +1,76 @@
+name: Study and iPad validation
+on:
+  push:
+    branches: ['dot/study-and-ipad']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tools -p 'test_practice.py' -v
+      - run: python3 -m unittest discover -s tools -p 'test_question_artwork.py' -v
+      - run: python3 tools/validate_question_artwork.py
+  ios:
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [iPhone, iPad]
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select compatible simulator
+        id: simulator
+        env:
+          DEVICE: ${{ matrix.device }}
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available -j > /tmp/devices.json
+          export SDK_VERSION="$(xcrun --sdk iphonesimulator --show-sdk-version)"
+          python3 - <<'PY'
+          import json, os, pathlib, re
+          def version(v):
+              return tuple((list(map(int, v.split('.'))) + [0, 0])[:3])
+          sdk = version(os.environ['SDK_VERSION'])
+          devices = json.load(open('/tmp/devices.json'))['devices']
+          runtimes = []
+          for runtime, group in devices.items():
+              match = re.search(r'\.iOS-(\d+(?:-\d+)*)$', runtime)
+              if not match:
+                  continue
+              runtime_version = match.group(1).replace('-', '.')
+              if version(runtime_version) <= sdk:
+                  runtimes.append((version(runtime_version), runtime_version, group))
+          for _, runtime_version, group in sorted(runtimes, key=lambda r: r[0], reverse=True):
+              for device in group:
+                  if device.get('isAvailable', True) and os.environ['DEVICE'] in device['name']:
+                      project = pathlib.Path('doparika.xcodeproj/project.pbxproj')
+                      original = project.read_text()
+                      targets = re.findall(r'IPHONEOS_DEPLOYMENT_TARGET = ([\d.]+);', original)
+                      if not targets:
+                          raise SystemExit('Missing deployment target')
+                      minimum = max(targets, key=version)
+                      if version(runtime_version) < version(minimum):
+                          # Change only the runner's disposable checkout, not the shipping project.
+                          project.write_text(re.sub(r'(IPHONEOS_DEPLOYMENT_TARGET = )[\d.]+;', lambda m: m.group(1) + runtime_version + ';', original))
+                          note = f'Compatibility test only: runner iOS {runtime_version}, shipping minimum iOS {minimum}. This is not an iOS {minimum} release build.'
+                      else:
+                          note = f'Shipping deployment target iOS {minimum}; testing iOS {runtime_version}.'
+                      print(note)
+                      with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+                          f.write(note + '\n')
+                      with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+                          f.write('id=' + device['udid'] + '\n')
+                      raise SystemExit(0)
+          raise SystemExit('No compatible simulator for active Xcode SDK')
+          PY
+      - name: Run study logic and entry flow
+        run: |
+          xcodebuild -project doparika.xcodeproj -scheme doparika -configuration Debug \
+            -destination 'platform=iOS Simulator,id=${{ steps.simulator.outputs.id }}' \
+            -only-testing:doparikaTests/StudySessionTests \
+            -only-testing:doparikaUITests/StudyModeUITests \
+            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO test

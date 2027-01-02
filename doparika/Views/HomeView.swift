@@ -66,6 +66,10 @@ struct HomeView: View {
                         Button("スタート") { path.append(.quiz(playStage)) }
                             .buttonStyle(PrimaryButtonStyle())
                             .disabled(model.repository.loadError != nil)
+                        Button("分野別特訓・模試") { path.append(.study) }
+                            .buttonStyle(PrimaryButtonStyle(tint: Theme.parchment))
+                            .disabled(model.repository.questions.isEmpty)
+                            .accessibilityIdentifier("study-mode")
                         Button("コレクション") { path.append(.collection) }
                             .buttonStyle(PrimaryButtonStyle(tint: Theme.parchment))
                         if let err = model.repository.loadError {
@@ -79,6 +83,8 @@ struct HomeView: View {
                     .offset(y: (1 - rest) * 36)
                 }
                 .padding(.horizontal, 20)
+                .frame(maxWidth: 680)
+                .frame(maxWidth: .infinity)
                 .padding(.bottom, 32)
             }
         }
