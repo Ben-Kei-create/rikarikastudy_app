@@ -500,8 +500,24 @@
     "accessibilityDescription": "海水の温度を測る観測装置"
   },
   {
+    "id": "01009",
+    "accessibilityDescription": "海底地形を立体的に表した観察図。"
+  },
+  {
+    "id": "01010",
+    "accessibilityDescription": "海底地形を立体的に表した模型。"
+  },
+  {
     "id": "01012",
     "accessibilityDescription": "岩の煙突状の構造から水が噴き出す海底の様子。"
+  },
+  {
+    "id": "01013",
+    "accessibilityDescription": "海に面した町と港の防災観測設備。"
+  },
+  {
+    "id": "01014",
+    "accessibilityDescription": "波の寄せる岩礁と潮だまり、海岸の観測用の棒。"
   },
   {
     "id": "01017",
@@ -668,16 +684,80 @@
     "accessibilityDescription": "海面に浮上したクジラ"
   },
   {
+    "id": "01698",
+    "accessibilityDescription": "海中を泳ぐアザラシのそばに血液の細胞を観察した顕微鏡像。"
+  },
+  {
+    "id": "01699",
+    "accessibilityDescription": "赤い円盤状の細胞と核のある白血球を観察した血液標本。"
+  },
+  {
+    "id": "01700",
+    "accessibilityDescription": "魚料理の皿と消化器の学習用模型。"
+  },
+  {
+    "id": "01701",
+    "accessibilityDescription": "胃と小腸が見える消化器の学習用模型。"
+  },
+  {
+    "id": "01702",
+    "accessibilityDescription": "肝臓と腎臓の位置が分かる人体模型。"
+  },
+  {
+    "id": "01703",
+    "accessibilityDescription": "肝臓と腎臓の標本模型を並べた比較図。"
+  },
+  {
+    "id": "01706",
+    "accessibilityDescription": "水面近くの海草の葉に光が当たる光景。"
+  },
+  {
+    "id": "01707",
+    "accessibilityDescription": "水中を泳ぐ魚と、筋肉の組織を観察した拡大像。"
+  },
+  {
+    "id": "01708",
+    "accessibilityDescription": "水を採取する観察用の容器と顕微鏡で見た植物プランクトン。"
+  },
+  {
     "id": "01709",
     "accessibilityDescription": "植物プランクトンと小さな甲殻類"
+  },
+  {
+    "id": "01710",
+    "accessibilityDescription": "海底の砂地に沈んだ葉や小魚の骨。"
   },
   {
     "id": "01711",
     "accessibilityDescription": "小魚の群れとその近くを泳ぐ大型魚"
   },
   {
+    "id": "01713",
+    "accessibilityDescription": "海中を泳ぐ魚と周囲のさまざまな小さな生き物。"
+  },
+  {
+    "id": "01715",
+    "accessibilityDescription": "川が海へ注ぐ湾の風景。"
+  },
+  {
+    "id": "01716",
+    "accessibilityDescription": "海中の生きたサンゴの群体。"
+  },
+  {
+    "id": "01717",
+    "accessibilityDescription": "魚の表面を近くで観察する様子。"
+  },
+  {
+    "id": "01721",
+    "accessibilityDescription": "海中を泳ぐイルカの親子。"
+  },
+  {
     "id": "01723",
     "accessibilityDescription": "同じ種類で模様が異なる貝殻"
+  },
+  {
+    "id": "01724",
+    "accessibilityDescription": "クジラの胸びれとヒトの腕の比較図。"
   },
   {
     "id": "01725",
