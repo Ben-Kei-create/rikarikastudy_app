@@ -20,6 +20,7 @@ struct StudyModeView: View {
                 .frame(maxWidth: 760)
                 .frame(maxWidth: .infinity)
             }
+            .id("\(session?.kind.title ?? "menu")-\(session?.index ?? 0)-\(session?.finished ?? false)")
             .scrollBounceBehavior(.basedOnSize)
             .allowsHitTesting(!confirmExit)
             .accessibilityHidden(confirmExit)
@@ -199,6 +200,12 @@ struct StudyModeView: View {
                 }
             }.parchmentPanel().foregroundStyle(Theme.ink)
             if !run.review.isEmpty {
+                Button("まちがい・未回答 \(run.review.count)問を再挑戦") {
+                    session = run.retry()
+                }.buttonStyle(PrimaryButtonStyle())
+                    .accessibilityIdentifier("study-retry")
+                Text("時間制限なしで、解けなかった問題だけを解き直します。")
+                    .font(.mplus(.footnote)).foregroundStyle(.white.opacity(0.8))
                 Text("まちがい・未回答のおさらい").font(.mplus(.headline, .heavy)).foregroundStyle(.white)
                 ForEach(run.review) { q in
                     VStack(alignment: .leading, spacing: 10) {
@@ -209,7 +216,9 @@ struct StudyModeView: View {
                     }.parchmentPanel().foregroundStyle(Theme.ink)
                 }
             }
-            Button("もう一度") { start(run.kind) }.buttonStyle(PrimaryButtonStyle())
+            if run.kind != .retry {
+                Button("もう一度") { start(run.kind) }.buttonStyle(PrimaryButtonStyle())
+            }
             Button("特訓・模試の一覧") { session = nil }.buttonStyle(PrimaryButtonStyle(tint: Theme.parchment))
         }
     }
