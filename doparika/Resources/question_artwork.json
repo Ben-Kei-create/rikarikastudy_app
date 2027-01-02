@@ -1,5 +1,9 @@
 [
   {
+    "id": "00001",
+    "accessibilityDescription": "透明な水の入ったビーカーと銅板。"
+  },
+  {
     "id": "00002",
     "accessibilityDescription": "火山の断面。山の地下に、赤く光る溶けた岩石が描かれている。"
   },
@@ -22,6 +26,10 @@
   {
     "id": "00009",
     "accessibilityDescription": "ふたの閉じた透明な容器に、液体と気泡が見える。"
+  },
+  {
+    "id": "00011",
+    "accessibilityDescription": "パンと、食事のときの口の働きを学ぶための模型。"
   },
   {
     "id": "00012",
@@ -54,6 +62,14 @@
   {
     "id": "00027",
     "accessibilityDescription": "ユリの花の中心に並ぶおしべとめしべ。"
+  },
+  {
+    "id": "00028",
+    "accessibilityDescription": "山や雲が見える場所に置かれた針式の気圧計。"
+  },
+  {
+    "id": "00032",
+    "accessibilityDescription": "水平な台の上を進むための実験用台車。"
   },
   {
     "id": "00035",
@@ -98,6 +114,10 @@
   {
     "id": "00050",
     "accessibilityDescription": "冷たいグラスの外側にできた水滴"
+  },
+  {
+    "id": "00052",
+    "accessibilityDescription": "電気実験で使う針式の測定器とリード線。"
   },
   {
     "id": "00059",
@@ -188,6 +208,14 @@
     "accessibilityDescription": "地震計の記録に見える細かな揺れと大きな揺れ"
   },
   {
+    "id": "00099",
+    "accessibilityDescription": "丸い種子としわのある種子を拡大して比べた姿。"
+  },
+  {
+    "id": "00100",
+    "accessibilityDescription": "小型の電動モーターと磁石、コイルの教材。"
+  },
+  {
     "id": "00110",
     "accessibilityDescription": "小石と砂と細かい灰状の粒"
   },
@@ -232,12 +260,32 @@
     "accessibilityDescription": "表面に赤茶色の変化が見られる鉄のくぎ。"
   },
   {
+    "id": "00956",
+    "accessibilityDescription": "太陽の光球と木星の縞模様を別々に描いた比較図。"
+  },
+  {
     "id": "00957",
     "accessibilityDescription": "太陽の表面に見える暗い小さな斑点"
   },
   {
     "id": "00958",
     "accessibilityDescription": "粒状の模様が広がる太陽の表面"
+  },
+  {
+    "id": "00960",
+    "accessibilityDescription": "雲に覆われた金星と赤茶色の火星。"
+  },
+  {
+    "id": "00962",
+    "accessibilityDescription": "火星と土星をそれぞれ観察した姿。"
+  },
+  {
+    "id": "00966",
+    "accessibilityDescription": "青い惑星と、その近くに見える小さなクレーターのある天体。"
+  },
+  {
+    "id": "00967",
+    "accessibilityDescription": "暗い星空に現れた彗星。"
   },
   {
     "id": "00968",
@@ -252,16 +300,44 @@
     "accessibilityDescription": "異なる形に見える月"
   },
   {
+    "id": "00975",
+    "accessibilityDescription": "山の稜線の上に広がる星の軌跡。"
+  },
+  {
     "id": "00976",
     "accessibilityDescription": "夜空の星が残した弧状の光跡"
+  },
+  {
+    "id": "00977",
+    "accessibilityDescription": "観察ノートと望遠鏡、窓の外の星空。"
+  },
+  {
+    "id": "00979",
+    "accessibilityDescription": "曇り空の校庭に置かれた、太陽の観察に使う棒と台。"
+  },
+  {
+    "id": "00981",
+    "accessibilityDescription": "望遠鏡の向こうに広がる北の星空。"
+  },
+  {
+    "id": "00983",
+    "accessibilityDescription": "宇宙に見える明るい天体と、別の丸い天体。"
   },
   {
     "id": "00984",
     "accessibilityDescription": "青白い星と赤い星"
   },
   {
+    "id": "00985",
+    "accessibilityDescription": "宇宙に浮かぶ二つの渦巻銀河。"
+  },
+  {
     "id": "00986",
     "accessibilityDescription": "宇宙空間を進む細い光の筋"
+  },
+  {
+    "id": "00989",
+    "accessibilityDescription": "クレーターの多い水星と赤茶色の火星。"
   },
   {
     "id": "00991",
@@ -376,8 +452,28 @@
     "accessibilityDescription": "色とりどりのサンゴと魚が暮らす海"
   },
   {
+    "id": "01058",
+    "accessibilityDescription": "岩石表面にクレーターのある水星と、明るい雲に覆われた金星。"
+  },
+  {
+    "id": "01060",
+    "accessibilityDescription": "薄明の空に見える明るい一点の光。"
+  },
+  {
+    "id": "01064",
+    "accessibilityDescription": "土星と、そのまわりに広がる細い帯のような環。"
+  },
+  {
     "id": "01065",
     "accessibilityDescription": "木星の表面の帯状模様と大きな渦。"
+  },
+  {
+    "id": "01070",
+    "accessibilityDescription": "さまざまな明るさの星が見える夜空と望遠鏡。"
+  },
+  {
+    "id": "01071",
+    "accessibilityDescription": "夜空の星を記録する観察用のノート。"
   },
   {
     "id": "01074",
@@ -394,6 +490,10 @@
   {
     "id": "01078",
     "accessibilityDescription": "明るい部分と暗い部分が見える月の表面"
+  },
+  {
+    "id": "01082",
+    "accessibilityDescription": "月の半分が照らされているように見える観察図。"
   },
   {
     "id": "01084",
