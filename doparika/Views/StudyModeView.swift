@@ -146,7 +146,7 @@ struct StudyModeView: View {
             if let q = run.current {
                 VStack(alignment: .leading, spacing: 14) {
                     Text(q.question).font(.mplus(.title3, .heavy))
-                    if let figure = q.figure { FigureView(figure: figure) }
+                    QuestionMediaView(question: q, timed: run.kind.isMock)
                     ForEach(q.choices) { choice in
                         let picked = run.answers[q.id] == choice.id
                         Button { session?.answer(choice.id) } label: {
@@ -210,7 +210,7 @@ struct StudyModeView: View {
                 ForEach(run.review) { q in
                     VStack(alignment: .leading, spacing: 10) {
                         Text(q.question).font(.mplus(.headline, .heavy))
-                        if let figure = q.figure { FigureView(figure: figure) }
+                        QuestionMediaView(question: q)
                         Text("正解：\(q.correctText)").foregroundStyle(Theme.goodDark)
                         Text(q.explanation)
                     }.parchmentPanel().foregroundStyle(Theme.ink)
