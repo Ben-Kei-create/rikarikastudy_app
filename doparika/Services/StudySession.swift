@@ -24,10 +24,12 @@ enum StudySubject: String, CaseIterable, Identifiable {
 enum StudyKind: Equatable {
     case drill(StudySubject)
     case mock
+    case retry
     var title: String {
         switch self {
         case .drill(let subject): "\(subject.title)特訓"
         case .mock: "入試ミニ模試"
+        case .retry: "まちがい再挑戦"
         }
     }
     var isMock: Bool { self == .mock }
@@ -60,6 +62,9 @@ struct StudySession {
             let rest = valid.filter { !used.contains($0.id) }.shuffled()
             questions = (initial + Array(rest.prefix(max(0, 20 - initial.count)))).shuffled()
             deadline = now.addingTimeInterval(15 * 60)
+        case .retry:
+            questions = valid.shuffled()
+            deadline = nil
         }
         finished = questions.isEmpty
     }
@@ -67,6 +72,11 @@ struct StudySession {
     var current: Question? { questions.indices.contains(index) ? questions[index] : nil }
     var correctCount: Int { questions.filter { answers[$0.id] == $0.correctChoiceId }.count }
     var review: [Question] { questions.filter { answers[$0.id] != $0.correctChoiceId } }
+    /// Retry only missed or unanswered questions; no timer or persistent progress changes.
+    func retry() -> StudySession? {
+        guard finished, !review.isEmpty else { return nil }
+        return StudySession(kind: .retry, bank: review)
+    }
     func remaining(at now: Date) -> Int {
         guard let deadline else { return 0 }
         return max(0, Int(ceil(deadline.timeIntervalSince(now))))
