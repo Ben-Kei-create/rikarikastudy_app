@@ -124,7 +124,16 @@ struct StudyModeView: View {
 
     private func start(_ kind: StudyKind) {
         now = .now
-        session = StudySession(kind: kind, bank: questions, now: now)
+        var bank = questions
+        #if DEBUG
+        // Deterministic UI QA uses real question data without changing release selection.
+        if let ids = UserDefaults.standard.string(forKey: "debugStudyQuestionIDs") {
+            let requested = Set(ids.split(separator: ",").map(String.init))
+            let selected = questions.filter { requested.contains($0.id) }
+            if !selected.isEmpty { bank = selected }
+        }
+        #endif
+        session = StudySession(kind: kind, bank: bank, now: now)
     }
 
     private func play(_ run: StudySession) -> some View {
@@ -161,6 +170,7 @@ struct StudyModeView: View {
                                         in: RoundedRectangle(cornerRadius: 12))
                             .foregroundStyle(Theme.ink)
                         }.buttonStyle(.plain).disabled(run.answers[q.id] != nil)
+                            .accessibilityIdentifier("study-choice-\(choice.id)")
                     }
                     if let choice = run.answers[q.id] {
                         if !run.kind.isMock {
